@@ -1,0 +1,40 @@
+# Navigation
+
+Argosy is designed for controllers. Touch works but isn't the focus.
+
+## Controller Basics
+
+| Button | Action |
+|--------|--------|
+| D-pad / Left Stick | Move selection |
+| A | Select / Confirm |
+| B | Back / Cancel |
+| X / Y | Quick actions (context-dependent) |
+| Start | Options / Context menu |
+| Shoulders | Tab or section navigation |
+
+Footer hints show available actions for the current screen.
+
+## Getting Around
+
+Use the **sidebar** to switch between sections. Controller: shoulder buttons or navigate left. Touch: swipe from edge or tap hamburger.
+
+## Sections
+
+### Home
+Your curated starting point. Pinned favorites, recently played, and recommendations. Launch into a game quickly without digging through your full library.
+
+### Library
+The complete view of your games, organized by platform. Browse, filter, and manage everything synced from RomM.
+
+### Collections
+Custom cross-platform groupings. Create themed lists (e.g., "RPGs to finish", "Co-op games") for quick access and batch downloads.
+
+### Downloads
+Active and completed downloads from your RomM server. Monitor progress, retry failures, manage the queue.
+
+### Apps
+Installed Android apps on your device. Launch other apps without leaving Argosy.
+
+### Settings
+Configure once, forget about it. Display options, emulator assignments, RomM connection, input mapping, and more.

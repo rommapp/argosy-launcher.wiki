@@ -1,1 +1,34 @@
-hi
+# Argosy Launcher
+
+Get set up in minutes. Access your entire game backup library on any Android device with a beautiful, familiar UI. Sync and share progress across all your devices.
+
+> **Documentation Version**: Synced with v0.18.2
+
+## Quick Start
+
+- **New here?** [Installation Guide](Installation)
+- **Ready to play?** [Playing Games](Playing-Games)
+- **Something wrong?** [Troubleshooting & FAQ](FAQ)
+
+## What is Argosy?
+
+Argosy is an Android launcher designed for emulation-focused handheld devices. It provides a console-like experience for browsing and playing your game library.
+
+**Key features:**
+- Seamless integration with [RomM](https://github.com/rommapp/romm) for library management and cloud saves
+- Built-in emulation via Libretro cores, plus support for 20+ external emulators
+- RetroAchievements integration with offline support
+- Extensive customization: themes, layouts, controller mapping
+
+## Requirements
+
+| Requirement | Details |
+|-------------|---------|
+| Android | 8.0+ minimum, **11.0+ recommended** (older devices may struggle with visual effects) |
+| Setup | RomM server connection required for initial library sync |
+| Display | Horizontal orientation with physical controller recommended |
+
+## Support & Community
+
+- [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues) - Bug reports and feature requests
+- [Discord](https://discord.gg/P5HtHnhUDH) - RomM community chat, questions, and discussion
