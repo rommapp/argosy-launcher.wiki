@@ -17,3 +17,6 @@
 - [Platform Limitations](Platform-Limitations)
 - [Emulator Compatibility](Emulator-Compatibility)
 - [FAQ & Troubleshooting](FAQ)
+
+**Emulator Guides**
+- [NetherSX2 BIOS Troubleshooting](NetherSX2-BIOS-Troubleshooting)
