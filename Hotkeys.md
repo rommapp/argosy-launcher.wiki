@@ -1,0 +1,38 @@
+# Hotkeys
+
+Hotkeys are controller button combos that trigger emulator actions during gameplay. This page covers hotkeys for the [Built-in Emulator](Built-in-Emulation).
+
+The built-in emulator ships with six actions:
+
+| Action | Default binding |
+|--------|-----------------|
+| In-Game Menu | Start + Select |
+| Fast Forward | R2 |
+| Rewind | L2 |
+| Quick Save | unbound |
+| Quick Load | unbound |
+| Quick Suspend | unbound |
+
+Defaults are applied the first time you launch a game. Anything left unbound is inactive until you assign it.
+
+## Configuring hotkeys
+
+Open **Settings > Built-in Emulator > Controls > Hotkeys**. For each action you can:
+
+- Rebind by pressing a new combo.
+- Disable without clearing the combo.
+- Clear the binding.
+
+You can also open this screen from the in-game menu so you can tweak bindings without leaving the game.
+
+## Limit hotkeys to Player 1
+
+Under **Settings > Built-in Emulator > Controls** there is a **Limit hotkeys to Player 1** toggle (on by default). When on, only the controller assigned to Player 1 can trigger hotkeys -- useful for local co-op so Player 2 doesn't accidentally save-state mid-match. Turn it off to allow any connected controller to fire hotkeys.
+
+## Action reference
+
+- **In-Game Menu** -- opens the quick menu (save/load, cheats, settings, exit).
+- **Fast Forward** -- hold to speed up emulation. Silently ignored during netplay.
+- **Rewind** -- hold to scrub backwards. Disabled during netplay and in RetroAchievements hardcore mode; see [Rewind](Rewind).
+- **Quick Save / Quick Load** -- use the per-game quick slot. Blocked in hardcore mode; guests cannot save during netplay. See [Save States](Save-States).
+- **Quick Suspend** -- auto-saves a state, flushes SRAM, and exits the game. Designed for "stop now and resume later" on the same device.

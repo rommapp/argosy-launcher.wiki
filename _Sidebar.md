@@ -9,9 +9,18 @@
 - [Playing Games](Playing-Games)
 
 **Features**
-- [Built-in Emulation](Built-in-Emulation)
 - [RetroAchievements](RetroAchievements)
 - [RomM Integration](RomM-Integration)
+- [BIOS](BIOS)
+
+**Built-in Emulator**
+- [Overview](Built-in-Emulation)
+- [Save States](Save-States)
+- [Rewind](Rewind)
+- [Hotkeys](Hotkeys)
+- [Video and Audio](Video)
+- [Custom Shader Chain](Custom-Shader-Chain)
+- [Cheats](Cheats)
 
 **Reference**
 - [Platform Limitations](Platform-Limitations)
