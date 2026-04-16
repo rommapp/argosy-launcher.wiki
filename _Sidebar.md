@@ -7,10 +7,16 @@
 **Using Argosy**
 - [Navigation](Navigation)
 - [Playing Games](Playing-Games)
+- [Collections](Collections)
+- [Variants](Variants)
 
 **Features**
 - [RetroAchievements](RetroAchievements)
 - [RomM Integration](RomM-Integration)
+- [Save Sync](Save-Sync)
+- [Netplay](Netplay)
+- [Steam Integration](Steam-Integration)
+- [Dual-Screen](Dual-Screen)
 - [BIOS](BIOS)
 
 **Built-in Emulator**
@@ -21,6 +27,10 @@
 - [Video and Audio](Video)
 - [Custom Shader Chain](Custom-Shader-Chain)
 - [Cheats](Cheats)
+
+**Settings**
+- [Storage and Paths](Storage-and-Paths)
+- [Customization](Customization)
 
 **Reference**
 - [Platform Limitations](Platform-Limitations)

@@ -1,0 +1,63 @@
+# Save Sync
+
+Argosy syncs your game saves to your [RomM](RomM-Integration) server so you can stop on one device and continue on another. Sync runs automatically in the background; most users never have to think about it.
+
+## What syncs
+
+- **Battery saves** (SRAM, game-internal saves)
+- **Quick save states** (from the quick-save hotkey)
+- **Numbered save states** (from the in-game menu)
+- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, Wii, Wii U, PS2, GameCube — format-specific handling)
+
+Save state **thumbnails** do not sync.
+
+## Which emulators sync
+
+Sync quality depends on the emulator:
+
+- **Built-in emulator** — full sync support.
+- **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
+- **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
+
+## When sync runs
+
+- **On game exit** — the current save is uploaded to RomM.
+- **On game launch** — Argosy checks for a newer save on RomM and pulls it if found.
+- **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
+- **Manual** — **Settings > Sync > Sync Now** forces an immediate run.
+- **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
+
+If you're offline, changes queue locally and upload when the connection returns.
+
+## Conflict resolution
+
+If the save on RomM differs from your local save, Argosy compares timestamps and merges automatically in most cases.
+
+### RetroAchievements hardcore conflict
+
+If you have a local save that was made outside hardcore mode and the server save was made in hardcore mode (or vice versa), Argosy stops and asks what to do:
+
+- **Keep Hardcore** — upload your local save and discard the server version. You keep earning hardcore achievements.
+- **Downgrade to Casual** — pull the server save. You'll keep your progress but achievements from this point count as casual only.
+- **Keep Local** — skip the sync for this session; play with your local save.
+
+Hardcore mode requires save integrity, so the app cannot silently merge across modes.
+
+## Path overrides
+
+Save and state paths default to sensible locations per emulator, but you can override them per platform.
+
+Go to **Settings > Platforms > [Platform] > Storage & Sync**:
+
+- **Save Path** — where battery saves live. Tap to browse for a folder. The reset button reverts to the default.
+- **State Path** — where save states live. Same behavior.
+
+An overridden path shows a "(custom)" suffix. For RetroArch platforms these fields are read-only information pulled from `retroarch.cfg`.
+
+## Sync status
+
+Each game's detail page shows its sync status (synced, pending, failed, not configured). If a sync fails you'll see a toast with the error; the next background run retries automatically.
+
+## Offline use
+
+Once a game is downloaded, you can play without a RomM connection. Local saves queue and upload the next time you're online. You can also mirror a full library offline by pre-downloading games through the [Collections](Collections) batch download.
