@@ -46,12 +46,13 @@ When Argosy needs a core, it downloads the matching ARMv8 build from the Libretr
 
 ### ARMv7 (armeabi-v7a) -- experimental
 
-A 32-bit APK (`argosy-vX.Y.Z-arm32.apk`) is published alongside each release, but support is a work in progress:
+A 32-bit APK (`argosy-vX.Y.Z-arm32.apk`) is published alongside each release. Core availability is broader than the wiki previously suggested: every Libretro core Argosy ships works for ARMv7 on the upstream buildbot **except Dolphin (GameCube / Wii)**, which is 64-bit only. Launching a GameCube or Wii game on a 32-bit device will fail with "Core is not published for armeabi-v7a."
 
-- Many cores are not published for `armeabi-v7a` by the Libretro buildbot.
-- Error messages do not currently distinguish "no 32-bit build exists" from a network failure. If a core download fails on a 32-bit device, the likely cause is that no 32-bit build is available.
-- Heavy cores -- Dolphin, PPSSPP, Parallel N64, Beetle PSX HW, Beetle Saturn, melonDS, Flycast -- are unlikely to run well on 32-bit hardware even when a build exists.
-- Recent testing on a real 32-bit device was unsuccessful.
+Caveats that keep this experimental:
+
+- **Performance** on 32-bit hardware is the main risk. Cores like PPSSPP, Parallel N64, Beetle PSX HW, Beetle Saturn, melonDS, and Flycast build and download fine for ARMv7, but target systems that may not run at full speed on older 32-bit devices.
+- **Recent testing on a real 32-bit device was unsuccessful** for reasons beyond core availability. Until a 32-bit device is re-validated end to end, treat ARMv7 as experimental.
+- When a core download does fail on a 32-bit device, the error now includes the ABI (e.g. "Core is not published for armeabi-v7a") so you can distinguish an ABI mismatch from a network failure.
 
 If you are on a 32-bit device and want to help test, install the arm32 APK and report issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues). For now, 64-bit devices are the supported path.
 
