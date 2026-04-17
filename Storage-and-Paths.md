@@ -33,6 +33,8 @@ Both have the same override pattern (browse, reset). For RetroArch platforms the
 
 **Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library — picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around or after changing a platform's ROM path.
 
+Argosy matches existing files against each synced game's RomM-reported filename, so an already-built RomM library (flat folders with `Game (USA).rvz`-style names, ES-DE-style layouts, etc.) is recognized without re-downloading. This also works when a platform's ROM path points at a custom folder outside Argosy's default tree.
+
 ## Weekly integrity check
 
 **Settings > Storage > Weekly ROM Integrity Check** (on by default) runs the same reconcile on app startup, at most once per week. It's background work — you can keep using the app while it runs. The goal is to catch "my game is showing up as downloaded but the file is gone" cases without the user having to trigger a scan manually.

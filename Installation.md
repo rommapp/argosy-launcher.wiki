@@ -16,6 +16,16 @@ Download the latest stable release:
 
 > Avoid beta releases unless you're comfortable troubleshooting experimental features.
 
+### Which APK?
+
+Each release ships three APKs:
+
+- `argosy-vX.Y.Z-arm64.apk` — 64-bit ARM devices (most modern phones and handhelds)
+- `argosy-vX.Y.Z-arm32.apk` — 32-bit ARM devices (older handhelds, some budget tablets)
+- `argosy-vX.Y.Z.apk` — universal fallback that runs on either architecture
+
+If you're not sure, the universal APK works everywhere at the cost of a larger file. Once installed, the in-app self-updater will pick the matching ABI APK automatically on subsequent updates.
+
 ## Install the APK
 
 1. Transfer the APK to your device (or download directly on device)
