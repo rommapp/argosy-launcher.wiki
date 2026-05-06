@@ -32,25 +32,22 @@ The library auto-syncs after login and has a 24-hour cooldown on repeat syncs to
 
 ## Where Steam games install
 
-Steam games land in GameNative's `steamapps/common/` folder on a removable volume — usually your SD card.
+Argosy treats Steam like any other platform: by default, downloads land at `<your ROM directory>/steam/<game>`. The default ROM directory is configured during first-run setup, and you can override the Steam path specifically.
 
-### Why Internal storage isn't an option
+### Configuring the Steam install path
 
-Argosy can write to internal storage just fine. The problem is how GameNative tracks installs there:
+In **Settings > Steam > Install Path** you can:
 
-- **SD card installs** — GameNative scans the filesystem at launch. Any complete game folder it finds is recognised, so games Argosy downloads round-trip cleanly.
-- **Internal installs** — GameNative relies on its own database and doesn't do a filesystem scan. Files Argosy writes to internal exist on disk but have no matching entry in GameNative's database, so launching them from Argosy fails even though the game is sitting right there.
+- Leave it on the default (your ROM directory + `/steam`).
+- Pick a custom folder — internal storage, SD card, USB drive, anywhere Argosy can write to.
 
-Until GameNative adds a filesystem scan for its internal path (or a public API for external launchers to register installs), Steam downloads are SD-only in Argosy.
+The "Custom" badge shows when an override is in effect; the **Reset** button restores the default.
 
-### Picking a volume
+### One-time GameNative add per download
 
-In Settings > Steam:
+GameNative no longer auto-discovers external installs through a recursive scan. After each download finishes, open GameNative once and add the new install through its UI. From that point forward Argosy launches it normally — the manual add only needs to happen once per game. We're tracking GameNative changes that would let Argosy hand installs over directly without that step.
 
-- **Auto** — Argosy uses the first removable volume where GameNative is set up.
-- **Pick a volume** — force installs to a specific SD card or USB drive.
-
-Steam games can be very large — many tens of gigabytes. Check free space before starting a download.
+Steam games can be very large — many tens of gigabytes. Check free space at the install path before starting a download.
 
 ## Downloading a game
 
@@ -67,13 +64,9 @@ If the destination runs out of space, Argosy stops with a clear message and wait
 
 ## Already-installed games
 
-If you've downloaded games through GameNative directly — either through GameNative's own interface, or before Argosy picked up Steam support — Argosy finds them on its own:
+Games you installed through GameNative directly are still discovered automatically — at app startup Argosy checks GameNative's library for matches against your Steam account.
 
-- At app startup, Argosy checks GameNative's install folder for game directories.
-- Any match against your Steam library gets linked up and marked installed.
-- You can play them from Argosy the same as games you downloaded through Argosy.
-
-There's no manual import step. Games you install through GameNative later get discovered the next time Argosy starts.
+Games downloaded **through Argosy** need that one-time manual add in GameNative's UI (see above) before they show up as installed.
 
 ## Launching a Steam game
 

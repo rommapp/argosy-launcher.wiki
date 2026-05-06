@@ -73,6 +73,8 @@ If you switch to a core that isn't installed yet, Argosy downloads it on the nex
 
 Some systems have no alternative in the built-in emulator (e.g. GameCube uses Dolphin, PSP uses PPSSPP). In those cases the platform setting only exposes the one option.
 
+Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+
 ## Platform Restrictions
 
 Not every feature is available on every system -- cheats are disabled on dynamic-memory platforms, rewind is disabled on heavy platforms, netplay is only supported for some cores. See the relevant feature pages above and [Platform Limitations](Platform-Limitations) for the cross-emulator view.

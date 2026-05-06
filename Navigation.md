@@ -38,3 +38,11 @@ Installed Android apps on your device. Launch other apps without leaving Argosy.
 
 ### Settings
 Configure once, forget about it. Display options, emulator assignments, RomM connection, input mapping, and more.
+
+## Touch Shortcuts
+
+| Gesture | Action |
+|---------|--------|
+| Double-tap empty area | Open the Quick Menu (close again with another double-tap) |
+
+The Quick Menu is the same overlay you'd reach by clicking the L3 stick on a controller — handy when you don't have a gamepad attached.
