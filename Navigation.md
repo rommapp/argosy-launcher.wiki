@@ -17,7 +17,9 @@ Footer hints show available actions for the current screen.
 
 ## Getting Around
 
-Use the **sidebar** to switch between sections. Controller: shoulder buttons or navigate left. Touch: swipe from edge or tap hamburger.
+Use the **sidebar** to switch between sections. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
+
+If you're already at the leftmost UI boundary, pressing **Left** also opens the sidebar.
 
 ## Sections
 

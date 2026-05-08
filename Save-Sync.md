@@ -19,6 +19,10 @@ Sync quality depends on the emulator:
 - **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
 - **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
 
+### PS2 folder memory cards
+
+When a PS2 emulator (AetherSX2, NetherSX2, PCSX2) is using folder memory cards, Argosy needs to know which card to sync against. With one folder card present, it's auto-selected. With two or more, you'll be prompted to pick at first launch — the selection is also editable in Settings.
+
 ## When sync runs
 
 - **On game exit** — the current save is uploaded to RomM.
@@ -26,6 +30,7 @@ Sync quality depends on the emulator:
 - **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
 - **Manual** — **Settings > Sync > Sync Now** forces an immediate run.
 - **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
+- **Switching emulators** — if you launch a game in a different emulator than last time, Argosy migrates your latest save to the new emulator's configured path before the game starts.
 
 If you're offline, changes queue locally and upload when the connection returns.
 
