@@ -36,10 +36,6 @@ This can happen after updates due to changes in how Argosy detects local files. 
 
 If games show in RomM but not Argosy after a full sync, [report the issue](https://github.com/rommapp/argosy-launcher/issues) with your device info.
 
-**Q: "Resync Platform" shows fewer games than before**
-
-The quick resync only refreshes one folder. If you have multiple RomM platforms mapping to a single Argosy platform (common with Arcade), use Settings > Sync > Sync Library for a complete refresh. Your games aren't deleted - they're just not displayed until a full sync.
-
 **Q: Download stuck at "Waiting for Storage"**
 
 The download is paused, not failed. Free up space on your device and press Resume. Argosy reserves a 50MB buffer to prevent filling your storage completely.
