@@ -32,6 +32,8 @@ From here you can download a core on demand (e.g. to swap from FCEUmm to Nestopi
 
 If a launch fails because the device is offline and the core hasn't been downloaded yet, Argosy surfaces the error and lets you retry once you're back online.
 
+For some cores, Argosy also downloads supporting assets the first time you launch the platform. PPSSPP (PSP) pulls a small bundle of fonts and helper files so in-game menu text renders. These happen automatically and silently — you'll just notice the first PSP launch takes a little longer.
+
 ## ARM Architecture (ARMv7 vs ARMv8)
 
 Argosy is built for modern 64-bit Android devices. ARMv7 (32-bit) support is **experimental and currently unreliable** -- see the note below before installing the 32-bit APK.

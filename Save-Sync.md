@@ -31,12 +31,17 @@ When a PS2 emulator (AetherSX2, NetherSX2, PCSX2) is using folder memory cards, 
 - **Manual** — **Settings > Sync > Sync Now** forces an immediate run.
 - **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
 - **Switching emulators** — if you launch a game in a different emulator than last time, Argosy migrates your latest save to the new emulator's configured path before the game starts.
+- **Manual save selection is respected** — if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.
 
 If you're offline, changes queue locally and upload when the connection returns.
 
+## Archival saves
+
+Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot — at which point it becomes part of normal cross-device sync.
+
 ## Conflict resolution
 
-If the save on RomM differs from your local save, Argosy compares timestamps and merges automatically in most cases.
+When the server supports it (RomM 4.7 and newer), Argosy uses the server's per-device sync state to decide whether your local save is the latest version, the server's is, or there's a real conflict — the launcher only prompts you when the two clearly disagree. Older RomM servers skip the pre-launch check; background sync reconciles after each session instead.
 
 ### RetroAchievements hardcore conflict
 
