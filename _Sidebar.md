@@ -7,6 +7,7 @@
 **Using Argosy**
 - [Navigation](Navigation)
 - [Playing Games](Playing-Games)
+- [Updates and DLC](Updates-and-DLC)
 - [Collections](Collections)
 - [Variants](Variants)
 
