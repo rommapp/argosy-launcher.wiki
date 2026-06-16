@@ -36,7 +36,7 @@ Trims the black or garbage edges older consoles produced around the visible imag
 
 ## Frame and Black Frame Insertion
 
-**Frame** toggles a decorative frame around the emulator viewport; opening the frame config lets you pick the asset. **Black Frame Insertion** (available on 120Hz+ displays) inserts a black frame between rendered frames to reduce motion blur.
+**Frame** toggles a decorative frame around the emulator viewport; opening the frame config lets you pick the asset. When you browse frames in-game, any asset that isn't installed yet can be downloaded on the spot with X. **Black Frame Insertion** (available on 120Hz+ displays) inserts a black frame between rendered frames to reduce motion blur.
 
 ## Fast-forward speed
 

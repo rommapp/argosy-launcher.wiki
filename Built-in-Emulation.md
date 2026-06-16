@@ -32,6 +32,8 @@ From here you can download a core on demand (e.g. to swap from FCEUmm to Nestopi
 
 If a launch fails because the device is offline and the core hasn't been downloaded yet, Argosy surfaces the error and lets you retry once you're back online.
 
+If a core crashes, Argosy notices on the next launch and offers to roll back to a previously installed version of that core. It keeps the recent core builds it has downloaded so a known-good binary is available to restore, and verifies a core's integrity when checking for updates.
+
 For some cores, Argosy also downloads supporting assets the first time you launch the platform. PPSSPP (PSP) pulls a small bundle of fonts and helper files so in-game menu text renders. These happen automatically and silently — you'll just notice the first PSP launch takes a little longer.
 
 ## ARM Architecture (ARMv7 vs ARMv8)
@@ -74,6 +76,16 @@ To switch cores:
 If you switch to a core that isn't installed yet, Argosy downloads it on the next launch.
 
 Some systems have no alternative in the built-in emulator (e.g. GameCube uses Dolphin, PSP uses PPSSPP). In those cases the platform setting only exposes the one option.
+
+## Core Options
+
+Some cores expose their own settings -- renderer, screen layout, BIOS behavior, and the like. Argosy ships curated options for the cores that support them, saved per core and persisted across launches. You can reach them in three places:
+
+- **Settings > Built-in Emulator > Core Options** -- pick a platform and core, then adjust its options.
+- **Settings > Platforms > [Platform] > Core Options** -- the same options for that platform's core.
+- **In-game** -- open the in-game settings overlay and switch to the **Core Options** tab to change the running core's options without leaving the game.
+
+Most options apply immediately; a few only take effect after the game is relaunched, and those say so in their description. The in-game tab is greyed out for cores that have no configurable options.
 
 Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
