@@ -36,3 +36,7 @@ Under **Settings > Built-in Emulator > Controls** there is a **Limit hotkeys to 
 - **Rewind** -- hold to scrub backwards. Disabled during netplay and in RetroAchievements hardcore mode; see [Rewind](Rewind).
 - **Quick Save / Quick Load** -- use the per-game quick slot. Blocked in hardcore mode; guests cannot save during netplay. See [Save States](Save-States).
 - **Quick Suspend** -- auto-saves a state, flushes SRAM, and exits the game. Designed for "stop now and resume later" on the same device.
+
+## Core hotkeys
+
+Alongside the built-in actions, you can bind a hotkey to a core's own special controls for the platform you're playing - for example flipping the Nintendo DS screens. These show under a **Core Hotkeys** section in the hotkey menu for the current core, and are scoped to that core, so they only apply while you're playing it.

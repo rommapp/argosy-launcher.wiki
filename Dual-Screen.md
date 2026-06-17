@@ -29,5 +29,6 @@ Dual-screen launch has a few rough edges tracked for fixes:
 
 - The standard loading interstitial and launch sound may not play when a game launches on the secondary display — the dual-screen path bypasses the regular launch screen.
 - Detecting when an external emulator (like RetroArch) has closed is less reliable across displays, so Argosy may take longer to notice you've exited a game on the secondary display.
+- Nintendo DS touch is tied to the DS bottom screen. melonDS only accepts stylus taps when the bottom screen is part of the active layout, so a single-screen "top only" layout disables touch - even after you swap which physical display shows it.
 
 If you hit odd behavior on a dual-screen device, report it at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues) with your device model — dual-screen support is maintained per-device.
