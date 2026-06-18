@@ -89,6 +89,15 @@ Most options apply immediately; a few only take effect after the game is relaunc
 
 Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
+## Per-Game Settings
+
+Core options and controller mappings can be overridden for a single game, leaving your global defaults untouched. The two are independent: a game can use custom controls with global core settings, or custom core settings with global controls -- neither implies the other.
+
+- **Core options** -- in the in-game settings overlay, open the **Core Options** tab and turn on **Game-specific settings**. Changing an option then forks it to this game only; options you leave alone keep inheriting your global defaults.
+- **Controller mapping** -- open the **Controls** tab and turn on **Game-specific controls**, then use **Input Mapping** to remap buttons for this game only.
+
+Per-game overrides are stored against the game and persist across relaunches. Turn the toggle off to fall back to your global settings.
+
 ## Platform Restrictions
 
 Not every feature is available on every system -- cheats are disabled on dynamic-memory platforms, rewind is disabled on heavy platforms, netplay is only supported for some cores. See the relevant feature pages above and [Platform Limitations](Platform-Limitations) for the cross-emulator view.

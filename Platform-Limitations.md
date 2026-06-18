@@ -60,6 +60,34 @@ Rewind is disabled on resource-intensive systems:
 
 Performance varies by device.
 
+### Suspend/Resume on Hardware-Rendered Cores
+
+Hardware-rendered cores cannot reliably keep a running session alive when Argosy is
+sent to the background (Home button or app switch). Android destroys the GPU (EGL)
+context while the app is backgrounded, and these cores cannot rebuild their GPU
+state on return, so Argosy reloads the game on resume instead of restoring it.
+Software-rendered cores resume normally.
+
+Affected built-in cores:
+
+- Dolphin (GameCube / Wii)
+- Flycast (Dreamcast)
+- Mupen64Plus-Next, ParaLLEl N64 (N64)
+- PPSSPP (PSP)
+- Beetle PSX HW (PS1, hardware renderer)
+
+This is a long-standing limitation across the whole libretro ecosystem, not
+specific to Argosy. The same failure (a black screen with working audio, or a
+crash, after returning from the background) is documented and still unresolved in
+RetroArch for these cores. Restarting the game on resume is the only reliable
+behavior currently available, so that is what Argosy does.
+
+Because of this, save states are disabled for these cores by default: their save
+states are unreliable and can restore audio and game logic while leaving the video
+black. An experimental toggle, **Settings > Built-in Emulation > Hardware-Core Save
+States**, re-enables them for testing on a per-core basis. Expect black screens or
+crashes when it is on.
+
 ## Emulators That Don't Support External Launch
 
 | Emulator | Issue |
