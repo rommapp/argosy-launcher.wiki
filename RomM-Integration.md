@@ -12,9 +12,7 @@ RomM is the backbone of Argosy - it provides your game library, metadata, artwor
 
 ## Connection
 
-Configure your RomM server in Settings > Sync > RomM Connection. You'll need:
-- Server URL (e.g., `http://192.168.1.100:8080`)
-- Username and password
+Configure your RomM server in Settings > Sync > RomM Connection, or during the [first-launch wizard](First-Launch). You'll need your server URL (e.g. `http://192.168.1.100:8080`). On RomM 5.0+ Argosy uses device-managed registration (approve the device by scanning a QR code); older servers use an 8-character pairing code from the RomM web UI.
 
 ## Library Sync
 
