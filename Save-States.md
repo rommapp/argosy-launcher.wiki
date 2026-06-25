@@ -4,9 +4,9 @@ Save states capture the exact emulator state at a moment in time, separate from 
 
 This page covers save states for the [Built-in Emulator](Built-in-Emulation).
 
-## Quick slot (hotkey)
+## Quick saves
 
-Use the quick-save and quick-load hotkeys (configurable -- see [Hotkeys](Hotkeys)). Quick save and quick load both use a single, per-game quick slot that overwrites on every save.
+Use the quick-save and quick-load hotkeys (configurable -- see [Hotkeys](Hotkeys)), or **Quick Save** / **Quick Load** in the in-game menu. Quick save keeps a rolling history of your recent saves instead of a single slot -- each save adds one and the oldest drops off once it's full; quick load restores the newest. To reach an older one, open the history from the timeline icon next to **Quick Load** in the in-game menu. Loading a state from the menu lists asks you to confirm first, with a screenshot and timestamp.
 
 ## Numbered slots (in-game menu)
 
