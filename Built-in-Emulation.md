@@ -66,7 +66,7 @@ If you are on a 32-bit device and want to help test, install the arm32 APK and r
 
 ## Per-Platform Cores
 
-Most systems have a default core chosen for broad compatibility. Some platforms offer alternatives -- for example, NES has FCEUmm (default) and Nestopia, SNES has Snes9x (default) and bsnes, N64 has Mupen64Plus-Next in GLES3 and GLES2 variants plus Parallel N64.
+Most systems have a default core chosen for broad compatibility. Some platforms offer alternatives -- for example, NES has FCEUmm (default) and Nestopia, SNES has Snes9x (default) and bsnes, N64 has Mupen64Plus-Next in GLES3 and GLES2 variants plus Parallel N64, and PS1 has PCSX ReARMed (default) and Beetle PSX HW.
 
 To switch cores:
 

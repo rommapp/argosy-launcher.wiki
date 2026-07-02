@@ -35,7 +35,7 @@ Built-in Libretro cores are used by default. External emulators can be assigned 
 
 Games with multiple files (regional variants, translations, multi-disc sets) prompt a picker when launched from Library or Game Details. See [Variants](Variants) for how Argosy resolves which file to use and how to pin a default.
 
-Multi-disc games show a disc picker each time you launch — selection is per-session, not persisted.
+Multi-disc games show a disc picker each time you launch (selection is per-session, not persisted), and you can switch discs mid-game from the in-game menu.
 
 ## Netplay
 
@@ -56,6 +56,7 @@ Other hotkeys (save/load, fast-forward, rewind, suspend) are bound in **Settings
 The in-game menu includes:
 
 - [Save / Load state](Save-States)
+- Swap disc (multi-disc games)
 - [Cheats](Cheats) (where supported)
 - Settings (video, audio, input, overrides)
 - Netplay controls (open session, manage connection)
