@@ -19,6 +19,10 @@ Each game launch chooses a mode:
 
 The hardcore toggle is per-launch — pick the mode when starting the game. Your choice is tied to the save channel you're using, so mode and save stay consistent.
 
+A **Default to Hardcore** setting (Settings > Built-in Emulator) makes hardcore the default launch mode for games that have achievements, so quick launches from Home or the library go straight into hardcore without the picker.
+
+Hardcore never restricts battery saves — only save states. If you launch in hardcore and only a casual save exists, the game continues from it and shows "Continuing casual save in hardcore" so you know where the progress came from.
+
 ## During gameplay
 
 Achievement notifications appear when you unlock something. Progress syncs to the RA servers in the background.

@@ -19,7 +19,9 @@ Press A to open Game Details. Library is for exploring and managing your full co
 **From Game Details:**
 Press Start to open the context menu for additional options — emulator selection, manage saves, select variant, netplay, etc.
 
-If the game isn't downloaded, Argosy downloads it first automatically.
+Game Details also shows **Related Games** — titles from the same series and franchise, plus similar games by genre and era (re-sync your library to populate it).
+
+If the game isn't downloaded, Argosy downloads it first automatically. When a save exists — locally or on your RomM server — launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
 
 ## Emulator selection
 

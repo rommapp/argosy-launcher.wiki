@@ -16,6 +16,10 @@ Open the in-game menu with the menu hotkey. **Save State** and **Load State** le
 
 If RomM save sync is enabled, quick-slot and numbered-slot states sync to the server alongside battery saves, so you can resume on another device. Sync happens on exit; if you're offline, states queue locally and upload when the connection returns.
 
+## Restores and auto-resume
+
+Restoring a save from the save manager always wins: the next launch loads exactly what you restored, and any lingering auto-resume state that would override it is cleared. Auto-resume only applies when you haven't made an explicit choice.
+
 ## Deleting states
 
 Deleting a state from the in-game menu removes it on the device, and if save sync is on, the deletion is remembered so the state doesn't reappear on the next sync. Each numbered slot holds a single state; if more than one ever lands in the same slot, Argosy keeps the newest and clears the rest.

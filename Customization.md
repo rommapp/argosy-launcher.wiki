@@ -14,6 +14,14 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 
 **Settings > Appearance > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live.
 
+## Fonts, surface tint, and backdrops
+
+The Theme section also covers the 2.0 additions:
+
+- **Font** — load your own font files and apply them app-wide (dual-screen included), with a **Font Scale** slider for size.
+- **Surface Tint** — one knob that tints panel surfaces toward your accent, visible even on the near-black dark theme.
+- **Backdrop** — subtle monochrome patterns behind the home and menu surfaces, built from your accent color.
+
 ## UI scale and grid density
 
 **Settings > Appearance** also exposes:

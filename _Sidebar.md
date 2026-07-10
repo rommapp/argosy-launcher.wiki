@@ -28,6 +28,7 @@
 - [Video and Audio](Video)
 - [Custom Shader Chain](Custom-Shader-Chain)
 - [Cheats](Cheats)
+- [Speedrun Mode](Speedrun)
 
 **Settings**
 - [Storage and Paths](Storage-and-Paths)

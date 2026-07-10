@@ -20,6 +20,15 @@ Argosy syncs your library metadata from RomM. Games appear in your Library but a
 
 Resync manually from Settings if your RomM library changes.
 
+**Region priority**: when your RomM library has the same game in multiple regions, an ordered region list (Settings > Sync) picks which copy represents the game; the rest stay accessible as variants. Games you've already downloaded are never swapped out from under you.
+
+**Platform handling**: local and RomM Android games merge into a single Android platform, and FBNeo and MAME arcade folders appear as separate platforms with their own cores and BIOS handling.
+
+## Artwork and media
+
+- **3D box art**: if your RomM scans include ScreenScraper box media (enable box2d_back and box2d_side in scan settings, then re-scan), game details and the dual-screen showcase render a rotating 3D box. A **Cache 3D Box Art** toggle lives in Settings > Sync.
+- **Screenshot uploads**: screenshots taken during play upload to your RomM gallery automatically on RomM 5.0+. Disable in Settings > Sync if unwanted.
+
 ## Downloading Games
 
 Games download on-demand when you launch them, or batch-download from Collections. Monitor progress in the Downloads section.

@@ -14,6 +14,27 @@ Behavior varies by handheld. Argosy detects available displays on startup and en
 
 Argosy enables dual-screen support automatically on supported handhelds. There is no manual "turn it on" toggle — if your device is recognized and a secondary display is connected, the relevant features appear.
 
+## The 2.0 companion experience
+
+2.0 rebuilt both screens around a showcase-and-control split:
+
+- **Top screen**: a large showcase for the selected game — box art (3D when available), artwork, and playtime stats. Menus and pickers you trigger from the bottom screen open here.
+- **Bottom screen**: the interactive carousel, collections, and library grid, driven by touch or controller.
+- **During play**: the companion screen shows session info with touch quick actions — save state, screenshot, and load state — without opening the in-game menu.
+
+## Swapping displays
+
+Which physical screen is "main" vs "companion" is configurable:
+
+- **Settings > Interface > Display Roles** — Auto, Standard, or Swapped.
+- The **R3 quick settings** panel has a Swap Displays toggle for switching on the fly.
+
+Emulators can also target a specific screen per platform via the **Display Target** option in platform settings.
+
+## Apps on the top screen
+
+On the Apps screen, **Y** launches the focused app on the top screen (leaving the bottom free), and the Select context menu offers the same plus reorder. The dual-screen home app bar behaves the same way.
+
 ## Pinning a game to the second display
 
 From a game's detail page, you can pin the game to the secondary display so launches target that screen instead of the main one. Useful for:

@@ -13,13 +13,17 @@ Argosy is designed for controllers. Touch works but isn't the focus.
 | Start | Options / Context menu |
 | Shoulders | Tab or section navigation |
 
-Footer hints show available actions for the current screen.
+The guide bar at the bottom shows available actions for the current screen and tucks away when there's nothing useful to say.
+
+In settings and menus, multi-option rows cycle with **Left/Right**, and **A** opens a full picker listing every option. **L3** opens the quick menu (search, random, recents); **R3** opens quick settings (brightness, volume, theme, and device toggles).
 
 ## Getting Around
 
-Use the **sidebar** to switch between sections. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
+Use the **sidebar** to switch between sections; it shows your profile and, when connected to Argosy Social, per-friend actions. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
 
 If you're already at the leftmost UI boundary, pressing **Left** also opens the sidebar.
+
+Settings adapt to orientation: pinned section headers in portrait, a side rail in landscape.
 
 ## Sections
 

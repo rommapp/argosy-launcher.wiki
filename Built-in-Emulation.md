@@ -12,6 +12,7 @@ Built-in emulation is separate from RetroArch. Settings, saves, and hotkeys for 
 - [Video](Video) -- shaders, filters, aspect ratio, rotation, audio toggles
 - [Custom Shader Chain](Custom-Shader-Chain) -- the chain editor and shader catalog
 - [Cheats](Cheats) -- CheatDB, variants, memory scanner
+- [Speedrun Mode](Speedrun) -- split tracking, timer panel, hotkeys
 - [BIOS](BIOS) -- RomM firmware sync and distribution
 
 ## Core Downloads

@@ -89,6 +89,25 @@ From a Steam game's detail page:
 
 Steam Cloud and Steam game save files are handled by Steam and GameNative. Argosy's Save Sync — the feature that backs up ROM and emulator saves to RomM — does **not** touch Steam game saves.
 
+## Windows games from RomM
+
+GameNative can also run non-Steam Windows games stored on your RomM server (platform `windows` or `pc`).
+
+1. Download the game from RomM in Argosy like any other title.
+2. Open GameNative and add the downloaded folder as a **Custom Game**. This is a one-time step per game — GameNative records its launch id inside the game folder.
+3. Launch from Argosy from then on. If you skip step 2, launching shows a prompt reminding you to add the game in GameNative first.
+
+Saves live inside GameNative's Wine containers and are not covered by Save Sync.
+
+## Store game imports (GOG, Epic, Amazon)
+
+Games installed inside GameNative from other storefronts can appear in Argosy as their own library shelves:
+
+1. In GameNative, open its settings and configure **Export to Frontend** for each store you use, pointing it at a folder on shared storage (the same folder for all stores is fine).
+2. In Argosy, go to **Settings > Steam > Store Game Imports** and pick that folder.
+
+Argosy scans the folder at every launch and keeps the shelves in sync as you install and uninstall in GameNative. GOG games get full metadata (cover, description, screenshots) from their store id; Epic and Amazon titles are matched by name against the Steam store for art, so store exclusives may show a plain name tile. Launching hands straight into GameNative.
+
 ## Known limitations
 
 - **Not every Steam game works.** Compatibility is defined by GameNative and its Windows runtime. Games with intrusive anti-cheat, unusual drivers, or unsupported APIs can fail to launch, crash on load, or behave badly.
