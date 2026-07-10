@@ -21,7 +21,11 @@ Sync quality depends on the emulator:
 
 ### PS2 folder memory cards
 
-When a PS2 emulator (AetherSX2, NetherSX2, PCSX2) is using folder memory cards, Argosy needs to know which card to sync against. With one folder card present, it's auto-selected. With two or more, you'll be prompted to pick at first launch — the selection is also editable in Settings.
+When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory cards, Argosy needs to know which card to sync against. With one folder card present, it's auto-selected. With two or more, you'll be prompted to pick at first launch — the selection is also editable in Settings.
+
+PS2 sync works with **folder-type** memory cards only. The default card most PS2 emulators create is a single `.ps2` file image, which Argosy cannot sync per-game — create a folder-type card in the emulator's card manager and assign it to Slot 1.
+
+**ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer.
 
 ## When sync runs
 
