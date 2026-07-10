@@ -2,7 +2,7 @@
 
 Get set up in minutes. Access your entire game backup library on any Android device with a beautiful, familiar UI. Sync and share progress across all your devices.
 
-> **Documentation Version**: Synced with v1.17.0
+> **Documentation Version**: Synced with v2.0.0
 
 ## Quick Start
 
