@@ -72,7 +72,7 @@ Most systems have a default core chosen for broad compatibility. Some platforms 
 To switch cores:
 
 - **For a whole platform** -- **Settings > Platforms > [Platform] > Core**. Affects every game on that platform that doesn't have a per-game override.
-- **For a single game** -- open the game's details, press Start for the context menu, and choose a different core. Overrides the platform default for that game only.
+- **For a single game** -- open the game's details, select **Per-Game Settings** from the left-hand menu, and change the Core row. Overrides the platform default for that game only.
 
 If you switch to a core that isn't installed yet, Argosy downloads it on the next launch.
 

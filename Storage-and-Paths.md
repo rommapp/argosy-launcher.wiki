@@ -8,6 +8,8 @@ Argosy can download gigabytes of games, saves, and emulator data. This page cove
 
 Changing the global path applies to new downloads and to platforms that don't have their own override.
 
+Single-file games download as a flat file in the platform folder. A game gets its own subfolder the first time it gains an extra file (an update, DLC, a manual); extra files inside it mirror their folder layout on the RomM server. See [Updates and DLC](Updates-and-DLC).
+
 ## Per-platform ROM path
 
 Any platform can override the global ROM path. Go to **Settings > Platforms > [Platform] > Storage & Sync > ROM Path**. Tap to pick a folder; tap the reset button to remove the override and fall back to the global path.
@@ -24,6 +26,10 @@ The same Storage & Sync page exposes:
 - **State Path** — where save states live.
 
 Both have the same override pattern (browse, reset). For RetroArch platforms these are read-only values pulled from `retroarch.cfg`. See [Save Sync](Save-Sync) for how Argosy uses these paths.
+
+## Per-game save path
+
+A single game can override the platform's save path: open the game's details and pick **Per-Game Settings > Save Path** (file-based emulators only). The per-game path wins over the platform override and the emulator default, and can be reset to inherit again. It is tied to the game's current emulator, so changing the game's emulator resets it.
 
 ## BIOS directory
 

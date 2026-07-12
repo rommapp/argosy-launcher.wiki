@@ -74,6 +74,7 @@ Some emulation handhelds have addressable RGB LEDs. On those devices, **Settings
 - **Cover Art Colors** — LEDs match a gradient pulled from the focused game's box art.
 - **Reactive Audio** — LEDs pulse to the currently playing audio.
 - **Screen Colors** — LEDs mirror the dominant colors on screen (requires screen capture permission).
+- **Achievement Flash**: flash the LEDs when a RetroAchievement unlocks. Independent of the master toggle, so it works even with ambient LEDs otherwise off.
 
 If your device doesn't have LEDs, this section is hidden.
 

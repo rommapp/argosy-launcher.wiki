@@ -14,13 +14,15 @@ RomM is the backbone of Argosy - it provides your game library, metadata, artwor
 
 Configure your RomM server in Settings > Sync > RomM Connection, or during the [first-launch wizard](First-Launch). You'll need your server URL (e.g. `http://192.168.1.100:8080`). On RomM 5.0+ Argosy uses device-managed registration (approve the device by scanning a QR code); older servers use an 8-character pairing code from the RomM web UI.
 
+The connection rides out outages on its own. A failed attempt no longer drops you to disconnected; Argosy keeps retrying on a backoff for a few minutes and reconnects the moment the network returns (for example after wifi re-associates on wake). No re-login is needed after a server restart or a spotty connection.
+
 ## Library Sync
 
 Argosy syncs your library metadata from RomM. Games appear in your Library but aren't downloaded until you choose to play them.
 
 Resync manually from Settings if your RomM library changes.
 
-**Region priority**: when your RomM library has the same game in multiple regions, an ordered region list (Settings > Sync) picks which copy represents the game; the rest stay accessible as variants. Games you've already downloaded are never swapped out from under you.
+**Regional releases**: when your RomM library has the same game in multiple regions (RomM sibling roms), sync consolidates them into one library entry. An ordered region list (Settings > Sync) picks which copy represents the game; every region stays available as a version you can pick from the game's variant picker. Games you've already downloaded are never swapped out from under you. See [Variants](Variants).
 
 **Platform handling**: local and RomM Android games merge into a single Android platform, and FBNeo and MAME arcade folders appear as separate platforms with their own cores and BIOS handling.
 

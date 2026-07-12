@@ -29,7 +29,7 @@ Which physical screen is "main" vs "companion" is configurable:
 - **Settings > Interface > Display Roles** — Auto, Standard, or Swapped.
 - The **R3 quick settings** panel has a Swap Displays toggle for switching on the fly.
 
-Emulators can also target a specific screen per platform via the **Display Target** option in platform settings.
+Emulators can also target a specific screen per platform via the **Display Target** option in platform settings, or per game via **Per-Game Settings** on the game's detail page. The dual-screen game detail OPTIONS tab exposes the same Display Target row, plus a Save Path row for viewing or resetting a per-game save path (setting a custom path is done from the main screen).
 
 ## Apps on the top screen
 

@@ -17,21 +17,25 @@ Home launches use the resolved [variant](Variants) without prompting, so the mos
 Press A to open Game Details. Library is for exploring and managing your full collection. From Game Details, press A to launch.
 
 **From Game Details:**
-Press Start to open the context menu for additional options — emulator selection, manage saves, select variant, netplay, etc.
+Press Start to open the context menu for additional options — manage saves, select variant, file management, netplay, etc. The left-hand menu also has a **Per-Game Settings** entry for emulator, core, and path overrides (see below).
 
 Game Details also shows **Related Games** — titles from the same series and franchise, plus similar games by genre and era (re-sync your library to populate it).
 
 If the game isn't downloaded, Argosy downloads it first automatically. When a save exists — locally or on your RomM server — launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
 
-## Emulator selection
+## Emulator selection and Per-Game Settings
 
-Argosy picks an emulator based on your platform settings. To use a different emulator:
+Argosy picks an emulator based on your platform settings. To override it for a single game, open Game Details and select **Per-Game Settings** from the left-hand menu. The modal covers:
 
-- Open Game Details.
-- Open the context menu (Start).
-- Change the emulator assignment.
+- **Emulator** and **Core**: override the platform assignment for this game.
+- **Save Path**: where this game's save files live (file-based emulators only).
+- **Display Target**: which screen the game launches on (dual-screen devices only).
+- **File Extension**: preferred file type when a game has multiple formats.
+- A shortcut to the platform's full settings page.
 
-Built-in Libretro cores are used by default. External emulators can be assigned per-platform in Settings, or per-game from the context menu.
+Each row shows the platform-inherited default live, so you can see what the game would use before overriding anything. Overridden rows are marked and can be reset to inherit again. Per-game overrides are tied to the game and emulator pair, so changing the game's emulator resets its other overrides.
+
+Built-in Libretro cores are used by default. External emulators can be assigned per-platform in Settings, or per-game from Per-Game Settings.
 
 ## Variants and multi-disc
 

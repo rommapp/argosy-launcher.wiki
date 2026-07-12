@@ -37,7 +37,7 @@ The complete view of your games, organized by platform. Browse, filter, and mana
 Custom cross-platform groupings. Create themed lists (e.g., "RPGs to finish", "Co-op games") for quick access and batch downloads.
 
 ### Downloads
-Active and completed downloads from your RomM server. Monitor progress, retry failures, manage the queue.
+Active and completed downloads from your RomM server. Monitor progress, retry failures, manage the queue. Multi-file games collapse into one entry with aggregate progress and a per-file breakdown.
 
 ### Apps
 Installed Android apps on your device. Launch other apps without leaving Argosy.

@@ -2,19 +2,35 @@
 
 Argosy can download game updates and DLC from your RomM server and place them next to the base game so your emulator picks them up. There is no separate "install" step inside Argosy -- once a file is downloaded into the game's folder, it is in the right place.
 
-## Downloading
+## Picking files at download time
 
-From a game's detail screen, open **Updates & DLC** in the options menu. Any files RomM has tagged as an update or DLC for that game appear in the list.
+When you download a game that has more than one file on the server -- updates, DLC, patches, manuals, and so on -- Argosy opens a file picker so you can cherry-pick exactly what to grab. Files are grouped by category with a live count and size summary, and the selection is pre-checked from your download defaults (below). Single-file games skip the prompt and download immediately.
 
-- **Download** the focused file, or **Download All** to grab every available file.
-- Files are written into the game's own folder. Already-downloaded files are marked as such.
+## Managing files later
+
+For a downloaded game, open **Files** in the More Options menu (Start). The same picker opens in manage mode: files already on disk are checked, the base game is locked, and you adjust from there.
+
+- **Check** a missing file to queue its download.
+- **Uncheck** a downloaded file to delete it from disk.
+
+The footer summarizes pending additions and removals before you apply.
+
+## Download defaults
+
+**Settings > Sync > Download Defaults** has an include toggle per file category (updates, DLC, patches, translations, mods, manuals, soundtracks, cheats, and more). These control what gets pre-selected in the picker and what silent downloads (launching an un-downloaded game from Home, batch downloads) include.
+
+Each platform can override any category: **Settings > Platforms > [Platform] > Download Defaults**. Overrides are tri-state -- inherit the global value, always include, or always exclude.
 
 ## Where files go
 
-- **Most platforms:** updates and DLC are placed in `update/` and `dlc/` subfolders alongside the game.
-- **Nintendo Switch (Eden):** files are placed in an `extcontent/` subfolder. Eden auto-discovers external content from the game's folder via its **external content from game directories** setting (on by default), so nothing else is required.
+- Extra files are written inside the game's own folder, mirroring their folder layout on the RomM server. A single-file game stays as a flat file; the per-game folder is created the first time the game gains an extra file.
+- **Nintendo Switch (Eden):** updates and DLC are placed in an `extcontent/` subfolder. Eden auto-discovers external content from the game's folder via its **external content from game directories** setting (on by default), so nothing else is required.
 
 Restart your emulator after adding content so it rescans the folder.
+
+## Download queue
+
+The Downloads section groups all transfers for one game into a single record with aggregate progress, plus a per-file breakdown underneath. Pause, resume, and cancel act on the whole group.
 
 ## Eden updates and DLC
 

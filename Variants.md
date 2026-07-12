@@ -4,6 +4,10 @@ Many retro games exist in multiple versions — region releases (USA, Japan, Eur
 
 Variants are distinct from modern multi-file systems (DLC, mods via a store). This page is about older platforms where a game may just have multiple ROMs sitting in the same folder.
 
+## Regional versions from RomM
+
+When your RomM server has the same game as separate regional releases (RomM matches them as sibling roms), Argosy consolidates them into a single library entry instead of showing duplicates. Your region priority list (Settings > Sync) decides which release fronts the entry; the others remain available as versions in the picker, each with its own save channel so progress doesn't cross regions. Libraries that synced the regions as separate games before are merged automatically on the next sync.
+
 ## How Argosy resolves a variant at launch
 
 When you launch a game, Argosy picks a file using this order:

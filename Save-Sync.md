@@ -70,6 +70,8 @@ Go to **Settings > Platforms > [Platform] > Storage & Sync**:
 
 An overridden path shows a "(custom)" suffix. For RetroArch platforms these fields are read-only information pulled from `retroarch.cfg`.
 
+A single game can also override its save path via **Per-Game Settings > Save Path** on the game's detail page (file-based emulators only). The per-game path takes precedence over the platform override, and sync reads and writes that game's saves there. It is tied to the game's current emulator; changing the game's emulator resets it.
+
 ## Sync status
 
 Each game's detail page shows its sync status (synced, pending, failed, not configured). If a sync fails you'll see a toast with the error; the next background run retries automatically.

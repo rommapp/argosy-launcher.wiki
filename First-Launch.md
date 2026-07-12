@@ -26,7 +26,7 @@ Argosy commits the URL automatically when the field loses focus or the on-screen
 - **Device-managed registration (RomM 5.0+)** — Argosy shows a QR code and short code. Scan it with your phone (or open the link) and approve the device in RomM; the wizard finishes as soon as it's approved.
 - **Pairing code (older servers)** — enter the 8-character code from the RomM web UI (Settings > Auth > Pair Device). It's single-use and expires after a short window; a wrong code clears the field so you can retry.
 
-Password-based login isn't part of the wizard anymore. If your RomM deployment requires a username and password instead, log in from **Settings > Server** after completing the wizard.
+Password-based login is no longer supported anywhere in Argosy; device-managed registration and pairing codes are the two sign-in methods.
 
 ## Skipping steps
 
