@@ -12,6 +12,13 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Redream | Fails on Android 13+ | Use Flycast instead |
 | melonDS | Version-dependent behavior | Use nightly builds |
 
+## Recently Added Platforms
+
+| Platform | Built-in Core | External Option | Notes |
+|----------|---------------|-----------------|-------|
+| Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |
+| Commodore Amiga | PUAE | RetroArch (PUAE) | Kickstart BIOS recommended (see [BIOS](BIOS)); PUAE falls back to AROS without it. Multi-disk games support `.m3u` playlists |
+
 ## Save Sync
 
 Argosy attempts to locate saves for all emulators, but some may not be supported if the emulator stores data in hidden or private directories inaccessible to other apps.

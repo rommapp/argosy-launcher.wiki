@@ -31,6 +31,12 @@ Resync manually from Settings if your RomM library changes.
 - **3D box art**: if your RomM scans include ScreenScraper box media (enable box2d_back and box2d_side in scan settings, then re-scan), game details and the dual-screen showcase render a rotating 3D box. A **Cache 3D Box Art** toggle lives in Settings > Sync.
 - **Screenshot uploads**: screenshots taken during play upload to your RomM gallery automatically on RomM 5.0+. Disable in Settings > Sync if unwanted.
 
+## Music
+
+On RomM 5.0+ servers, Argosy can browse the music your server hosts for each game. Open **Settings > Theme > Music > Browse Server Music** to browse tracks by game, stream previews, and download tracks into the background music playlist. The same browser backs the **RomM Music** option when assigning UI sounds, filtered there to short clips. On older servers these entries are hidden.
+
+Downloaded tracks land in the device's public Music folder under `Music/RomM/<Platform>/<Game>/`, where other music apps can see them. See [Storage and Paths](Storage-and-Paths).
+
 ## Downloading Games
 
 Games download on-demand when you launch them, or batch-download from Collections. Monitor progress in the Downloads section.

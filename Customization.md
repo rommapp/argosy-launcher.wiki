@@ -1,6 +1,6 @@
 # Customization
 
-Argosy is built for handhelds, so most of the default styling is already tuned for small screens and controllers. This page covers the options you can change under **Settings > Appearance** and **Settings > Interface**.
+Argosy is built for handhelds, so most of the default styling is already tuned for small screens and controllers. This page covers the options you can change under **Settings > Appearance**, **Settings > Theme**, and **Settings > Interface**.
 
 ## Theme
 
@@ -43,7 +43,7 @@ There is no separate font picker; text follows the Material 3 type scale at the 
 
 ## Sound effects
 
-**Settings > Interface > UI Sounds** lets you pick a tone for each interaction:
+**Settings > Theme > Sounds** lets you pick a sound for each interaction:
 
 - Navigate, Section Change, Select, Back
 - Open Modal, Close Modal
@@ -51,18 +51,22 @@ There is no separate font picker; text follows the Material 3 type scale at the 
 - Download Start / Complete / Cancel
 - Error, Toggle, Volume Preview, Launch Game
 
-Each event has a dropdown with 15+ preset tones (Tap Light, Pop Confirm, Buzz Error, Swipe Back, etc.) plus Silent. You can leave any event silent.
+Each event is set to one of four sources: **Default** (the built-in tone), **RomM Music** (a short clip from your server's music library — RomM 5.0+ only, hidden on older servers), **Custom File** (any local audio file), or **Silent**. Rows with a RomM track assigned show the track name with its platform and game.
+
+With a sound row focused, press **X** to sample the assigned sound and **Y** to reset it to the default. When browsing RomM music for a sound, results are filtered to short clips; the maximum duration is adjustable in the filter menu (1–5 seconds, default 3).
 
 ## Background music
 
-**Settings > Interface > Background Music** (or **Settings > Sounds > Background Music**):
+**Settings > Theme > Music**:
 
-- **Enable / disable** the toggle.
+- **Background Music** — enable / disable toggle.
 - **Volume** — five levels from 2% to 35%.
-- **Music file** — pick a single audio file, or a folder of music.
-- **Shuffle** — enabled when a folder is selected.
+- **Music Playlist** — manage your tracks: reorder, toggle individual tracks on or off, and see cover art.
+- **Browse Server Music** — preview and download tracks from your RomM server (5.0+ only; hidden on older servers).
+- **Browse Local Music** — add local files or folders to the playlist.
+- **Shuffle** — randomize playback order across all tracks.
 
-The now-playing track is shown when a folder is in use.
+Everything plays from the playlist. Standalone tracks can be removed from it. A folder added via Browse Local Music becomes a synced source instead: its contents (subfolders included) appear in the playlist as individual tracks, new files show up automatically, and files deleted from the folder drop off. Folder-managed tracks are toggled off in place rather than removed.
 
 ## Ambient LED (supported handhelds only)
 

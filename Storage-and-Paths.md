@@ -35,6 +35,12 @@ A single game can override the platform's save path: open the game's details and
 
 **Settings > BIOS > BIOS Directory** controls where downloaded BIOS files live. Details are on the [BIOS](BIOS) page.
 
+## Music directory
+
+Downloaded soundtracks — tracks fetched from the music browser, and soundtrack files included in multi-file ROM downloads — are stored in the device's public Music folder as `Music/RomM/<Platform>/<Game>/NN - Title.ext`, where other music apps can see them.
+
+Deleting a game never removes its music. To delete a downloaded soundtrack file, deselect it in the game's file picker — that removes the file from disk.
+
 ## Scan for files
 
 **Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library — picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around or after changing a platform's ROM path.
