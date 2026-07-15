@@ -65,6 +65,8 @@ With a sound row focused, press **X** to sample the assigned sound and **Y** to 
 - **Browse Server Music** — preview and download tracks from your RomM server (5.0+ only; hidden on older servers).
 - **Browse Local Music** — add local files or folders to the playlist.
 - **Shuffle** — randomize playback order across all tracks.
+- **Game Themes** — when on, opening a game's detail page plays its title theme in place of the playlist (fading back on exit), if the game has soundtrack data on your RomM server (5.0+).
+- **Music Location** — choose where downloaded soundtracks are stored; changing it offers to relocate existing files.
 
 Everything plays from the playlist. Standalone tracks can be removed from it. A folder added via Browse Local Music becomes a synced source instead: its contents (subfolders included) appear in the playlist as individual tracks, new files show up automatically, and files deleted from the folder drop off. Folder-managed tracks are toggled off in place rather than removed.
 

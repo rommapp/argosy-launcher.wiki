@@ -39,7 +39,7 @@ A single game can override the platform's save path: open the game's details and
 
 Downloaded soundtracks — tracks fetched from the music browser, and soundtrack files included in multi-file ROM downloads — are stored in the device's public Music folder as `Music/RomM/<Platform>/<Game>/NN - Title.ext`, where other music apps can see them.
 
-Deleting a game never removes its music. To delete a downloaded soundtrack file, deselect it in the game's file picker — that removes the file from disk.
+Deleting a game never removes its music by default. To delete downloaded soundtracks, either deselect them in the game's file picker, delete the Soundtrack category from **Storage > Games**, or choose "Delete game and soundtrack" when removing the whole game.
 
 ## Scan for files
 
@@ -49,13 +49,35 @@ Argosy matches existing files against each synced game's RomM-reported filename,
 
 ## Weekly integrity check
 
-**Settings > Storage > Weekly ROM Integrity Check** (on by default) runs the same reconcile on app startup, at most once per week. It's background work — you can keep using the app while it runs. The goal is to catch "my game is showing up as downloaded but the file is gone" cases without the user having to trigger a scan manually.
+**Settings > Storage > Games > Weekly ROM Integrity Check** (on by default) runs the same reconcile on app startup, at most once per week. It's background work — you can keep using the app while it runs. The goal is to catch "my game is showing up as downloaded but the file is gone" cases without the user having to trigger a scan manually.
 
-## Storage status
+## The Storage hub
 
-- The Storage section shows total downloaded count and total size across your library.
-- Each platform's detail page shows a downloaded count for that platform.
-- The global ROM path display shows free space on the volume.
+**Settings > Storage** is a management hub built around a live usage breakdown.
+
+- **Usage meters** at the top show each volume (internal, SD card) filled by category —
+  Games, Steam & PC, Apps, Caches & System, Music, and "Other apps & files" — with a
+  legend listing each size. Figures come from a cached snapshot and appear instantly; the
+  **Recompute** row re-checks them (hold to force a full re-scan of large PC-game folders).
+- **Games** drills into a per-platform, then per-game breakdown. Each game splits its
+  downloaded content into Base game, Updates, DLC, Hacks, and Soundtrack, with sizes.
+  Highlight a category and delete just that — updates, DLC, and soundtracks re-download
+  from your library — while deleting the Base game removes the whole game, with the option
+  to keep or also remove its soundtrack.
+- **Caches & System** lists every cache (cover art, save/state, screenshots, extracted
+  ROMs, shaders, BIOS, cores, Steam staging) with a clear action for each. Clearing the
+  save cache is blocked while you have saves waiting to upload.
+
+Each platform's detail page also shows a downloaded count, and the global ROM path display
+shows free space on the volume.
+
+## Hard Reset
+
+**Settings > Storage > Danger Zone > Hard Reset** wipes all downloaded games, the library
+database, and every cache, while keeping your settings and sign-ins. It requires a
+5-second hold to confirm and is blocked while saves are pending upload — use it to start
+fresh without redoing setup. The separate **Reset Library** clears the database and image
+cache but leaves your downloaded ROM files on disk.
 
 ## External SD card and USB OTG
 

@@ -43,3 +43,7 @@ Until that is fixed, to use updates/DLC with Eden you can either:
 - Install the update/DLC to NAND from within Eden (**File > Install Files to NAND**).
 
 Argosy will continue to download files into the right place either way, so once the Eden fix ships, frontend launches will pick them up automatically with no change on your side.
+
+## Removing updates and DLC
+
+To free space without deleting a whole game, open **Settings > Storage > Games**, pick the platform and game, highlight the Updates, DLC, or Soundtrack category, and delete just that. Add-on content re-downloads from your library whenever you want it back. See [Storage and Paths](Storage-and-Paths#the-storage-hub).
