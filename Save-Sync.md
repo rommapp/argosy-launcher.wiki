@@ -27,6 +27,13 @@ PS2 sync works with **folder-type** memory cards only. The default card most PS2
 
 **ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer.
 
+## Secure Saves
+
+**Secure Saves** sits next to Save Sync in **Settings > Game Data** and is **on by default**. It controls how Argosy handles the saves it syncs:
+
+- **On (default)** — Argosy manages and enforces save files through its own save cache. This is the right mode when Argosy is your primary launcher.
+- **Off** — Argosy stops enforcing its cache and instead detects and syncs save files **in place**, wherever they are written. Turn it off if you want to use Argosy purely as a downloader and save manager while you launch and play from a different frontend.
+
 ## When sync runs
 
 - **On game exit** — the current save is uploaded to RomM.

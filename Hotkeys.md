@@ -25,6 +25,12 @@ Open **Settings > Built-in Emulator > Controls > Hotkeys**. For each action you 
 
 You can also open this screen from the in-game menu so you can tweak bindings without leaving the game.
 
+## Per-platform bindings
+
+Hotkey bindings are **per platform** — each system keeps its own combos, so you can bind Fast Forward one way on Game Boy and another on PS2. When you open the hotkeys screen for a game, you are editing that platform's set.
+
+Each console also uses its **own button set and labels**, matching the layout that console is known for. Argosy warns you when a hotkey combo is shadowed by a button that console already uses on that platform, so you don't bind over a control you need in-game.
+
 ## Limit hotkeys to Player 1
 
 Under **Settings > Built-in Emulator > Controls** there is a **Limit hotkeys to Player 1** toggle (on by default). When on, only the controller assigned to Player 1 can trigger hotkeys -- useful for local co-op so Player 2 doesn't accidentally save-state mid-match. Turn it off to allow any connected controller to fire hotkeys.

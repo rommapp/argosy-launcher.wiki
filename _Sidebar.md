@@ -15,6 +15,7 @@
 - [RetroAchievements](RetroAchievements)
 - [RomM Integration](RomM-Integration)
 - [Save Sync](Save-Sync)
+- [QuayPass](QuayPass)
 - [Netplay](Netplay)
 - [Steam Integration](Steam-Integration)
 - [Dual-Screen](Dual-Screen)

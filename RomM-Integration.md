@@ -30,6 +30,7 @@ Resync manually from Settings if your RomM library changes.
 
 - **3D box art**: if your RomM scans include ScreenScraper box media (enable box2d_back and box2d_side in scan settings, then re-scan), game details and the dual-screen showcase render a rotating 3D box. A **Cache 3D Box Art** toggle lives in Settings > Sync.
 - **Screenshot uploads**: screenshots taken during play upload to your RomM gallery automatically on RomM 5.0+. Disable in Settings > Sync if unwanted.
+- **Custom cover art**: from a game's details you can search **SteamGridDB** for alternative cover art and set a per-game override, replacing whatever art RomM provided.
 
 ## Music
 
