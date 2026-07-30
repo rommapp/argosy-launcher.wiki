@@ -26,7 +26,7 @@ Most external emulators should be opened at least once to complete their own set
 
 ## BIOS Distribution
 
-Argosy can auto-distribute BIOS files to supported emulators from Settings > BIOS.
+Argosy can auto-distribute BIOS files to supported emulators from Settings > BIOS Files.
 
 **Supported:**
 - RetroArch, DuckStation, NetherSX2, melonDS, Flycast, Redream, Pizza Boy GBA
@@ -35,6 +35,7 @@ Argosy can auto-distribute BIOS files to supported emulators from Settings > BIO
 - Switch emulators (keys, not BIOS)
 - Dolphin, PPSSPP, 3DS emulators (no BIOS needed)
 - Arcade emulators (ROM-specific)
+- Xbox 360 (XenDroid, AX360E) -- no BIOS needed
 
 ## Built-in Emulator Limitations
 
@@ -84,9 +85,9 @@ behavior currently available, so that is what Argosy does.
 
 Because of this, save states are disabled for these cores by default: their save
 states are unreliable and can restore audio and game logic while leaving the video
-black. An experimental toggle, **Settings > Built-in Emulation > Hardware-Core Save
-States**, re-enables them for testing on a per-core basis. Expect black screens or
-crashes when it is on.
+black. An experimental toggle, **Settings > Built-in Emulator > A/V & Performance >
+Hardware-Core Save States**, re-enables them for testing on a per-core basis. Expect
+black screens or crashes when it is on.
 
 ## Emulators That Don't Support External Launch
 

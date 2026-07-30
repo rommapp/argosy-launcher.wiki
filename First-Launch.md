@@ -4,7 +4,7 @@ Argosy's first-run wizard walks you through everything it needs to get from a fr
 
 ## Wizard steps
 
-1. **RomM login** — enter your server URL. Argosy probes the server and picks the sign-in method: on RomM 5.0+ it uses **device-managed registration** and shows a QR code to scan and approve from the RomM web UI; older servers fall back to an 8-character pairing code. Either way it finishes the handshake and shows your library stats.
+1. **RomM login** — enter your server URL. Argosy probes the server and picks the sign-in method: on RomM 5.0+ it uses **device-managed registration** and shows a QR code to scan and approve from the RomM web UI; older servers fall back to an 8-character pairing code. Either way it finishes the handshake and shows your library stats. This sets up the first account on the device; you can pair additional RomM accounts later without repeating the wizard, see [Accounts](Accounts).
 2. **Permissions** — grant the permissions Argosy needs in one consolidated step: Storage (to manage ROM files and saves), Notifications (download and sync progress), Display Over Other Apps (in-game save detection), and Usage Access (accurate play time tracking and resume). Tap each row to open the Android settings page; granted rows show a checkmark. You can skip any permission and grant it later from **Settings > Permissions**.
 3. **Games path** — pick the folder where downloaded ROMs should land. See [Storage and Paths](Storage-and-Paths) for how this interacts with per-platform overrides.
 4. **Image cache** (optional) — by default artwork lives in the app's internal cache. If your device has limited internal storage, pick an external folder to hold an `argosy_images` subfolder.

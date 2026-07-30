@@ -17,7 +17,7 @@ The footer summarizes pending additions and removals before you apply.
 
 ## Download defaults
 
-**Settings > Sync > Download Defaults** has an include toggle per file category (updates, DLC, patches, translations, mods, manuals, soundtracks, cheats, and more). These control what gets pre-selected in the picker and what silent downloads (launching an un-downloaded game from Home, batch downloads) include.
+**Settings > RomM > Sync Settings > Download Defaults** has an include toggle per file category (updates, DLC, patches, translations, mods, manuals, soundtracks, cheats, and more). These control what gets pre-selected in the picker and what silent downloads (launching an un-downloaded game from Home, batch downloads) include.
 
 Each platform can override any category: **Settings > Platforms > [Platform] > Download Defaults**. Overrides are tri-state -- inherit the global value, always include, or always exclude.
 

@@ -8,7 +8,7 @@ When you sync your library, RomM returns firmware metadata (filename, size, hash
 
 ## Downloading BIOS
 
-Go to **Settings > BIOS**. You'll see:
+Go to **Settings > BIOS Files**. You'll see:
 
 - A summary card with totals ("N of M BIOS files downloaded") and top-level **Download Missing** and **Distribute** actions.
 - A per-platform list showing "downloaded / total" counts. Platforms with all files present get a green checkmark; incomplete ones show a memory-chip icon.
@@ -21,14 +21,14 @@ Tap **Download Missing** (global or per-platform) to fetch BIOS from your RomM s
 Once downloaded, BIOS has to be placed where each emulator looks for it:
 
 - **Built-in emulator** -- Argosy copies required BIOS into the built-in libretro system directory every time you launch a game. You don't have to do anything.
-- **External emulators that scan a BIOS folder** (e.g. RetroArch) -- tap **Distribute** in Settings > BIOS. Argosy writes BIOS into each emulator's known folder path; the emulator picks them up the next time it scans. Filename mapping is handled automatically (RetroArch, for example, expects specific names and Argosy maps them by hash).
+- **External emulators that scan a BIOS folder** (e.g. RetroArch) -- tap **Distribute** in Settings > BIOS Files. Argosy writes BIOS into each emulator's known folder path; the emulator picks them up the next time it scans. Filename mapping is handled automatically (RetroArch, for example, expects specific names and Argosy maps them by hash).
 - **External emulators that import BIOS through their own UI** (NetherSX2 is the common example -- see [NetherSX2 BIOS Troubleshooting](NetherSX2-BIOS-Troubleshooting)) -- Argosy cannot inject files into these apps. You need to point them at the Argosy BIOS folder from inside that emulator's own import flow.
 
 ## Where BIOS is stored
 
 By default, downloaded BIOS lives in Argosy's internal app directory, which is private to Argosy and not visible to other apps. That is fine for the built-in emulator and for emulators that accept a distributed copy.
 
-If you use an emulator that imports BIOS through its own UI, change **Settings > BIOS > BIOS Directory** to a location that emulator can read (typically shared external storage). Argosy migrates existing downloads to the new location and future downloads land there. You can then point the other emulator at that directory from its import flow.
+If you use an emulator that imports BIOS through its own UI, change **Settings > BIOS Files > BIOS Directory** to a location that emulator can read (typically shared external storage). Argosy migrates existing downloads to the new location and future downloads land there. You can then point the other emulator at that directory from its import flow.
 
 ## Platforms that need BIOS in the built-in emulator
 

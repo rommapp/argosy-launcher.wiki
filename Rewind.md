@@ -14,7 +14,7 @@ Rewind is on by default. On heavier systems the continuous cost of serializing s
 - PSP, NDS, DSi
 - 3DO, Jaguar, Jaguar CD
 
-To try rewind on one of these anyway, set a per-platform override in **Settings > Platforms > [Platform] > Built-in Overrides**.
+To try rewind on one of these anyway, set a per-platform override in **Settings > Platforms > [Platform] > Built-in A/V & Performance**.
 
 ## Configuration
 

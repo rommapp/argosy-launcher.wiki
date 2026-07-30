@@ -1,10 +1,10 @@
 # Customization
 
-Argosy is built for handhelds, so most of the default styling is already tuned for small screens and controllers. This page covers the options you can change under **Settings > Appearance**, **Settings > Theme**, and **Settings > Interface**.
+Argosy is built for handhelds, so most of the default styling is already tuned for small screens and controllers. This page covers the options you can change under **Settings > Theme** and **Settings > Interface**.
 
 ## Theme
 
-**Settings > Appearance > Theme** cycles through:
+**Settings > Theme > Mode** cycles through:
 
 - **Light**
 - **Dark**
@@ -12,7 +12,7 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 
 ## Accent and secondary color
 
-**Settings > Appearance > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live.
+**Settings > Theme > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live.
 
 ## Fonts, surface tint, and backdrops
 
@@ -24,10 +24,11 @@ The Theme section also covers the 2.0 additions:
 
 ## UI scale and grid density
 
-**Settings > Appearance** also exposes:
+**Settings > Interface** exposes:
 
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
-- **Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
+
+**Settings > Interface > Library > Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
 
 There is no separate font picker; text follows the Material 3 type scale at the chosen UI scale.
 
@@ -43,7 +44,7 @@ There is no separate font picker; text follows the Material 3 type scale at the 
 
 ## Sound effects
 
-**Settings > Theme > Sounds** lets you pick a sound for each interaction:
+**Settings > Audio > Sounds** lets you pick a sound for each interaction:
 
 - Navigate, Section Change, Select, Back
 - Open Modal, Close Modal
@@ -57,7 +58,7 @@ With a sound row focused, press **X** to sample the assigned sound and **Y** to 
 
 ## Background music
 
-**Settings > Theme > Music**:
+**Settings > Audio > Music**:
 
 - **Background Music** — enable / disable toggle.
 - **Volume** — five levels from 2% to 35%.
@@ -72,13 +73,14 @@ Everything plays from the playlist. Standalone tracks can be removed from it. A 
 
 ## Ambient LED (supported handhelds only)
 
-Some emulation handhelds have addressable RGB LEDs. On those devices, **Settings > Appearance > LED Control** exposes:
+Some emulation handhelds have addressable RGB LEDs. On those devices, **Settings > Displays > LED Control** exposes:
 
 - **Enable** — master toggle.
 - **Brightness** — 0–100%.
 - **Custom Default Color** — pick a hue for the idle state.
 - **Cover Art Colors** — LEDs match a gradient pulled from the focused game's box art.
-- **Reactive Audio** — LEDs pulse to the currently playing audio.
+- **Audio Brightness** — LEDs pulse brightness with the currently playing audio.
+- **Audio Colors** — color intensity shifts between bands with the audio.
 - **Screen Colors** — LEDs mirror the dominant colors on screen (requires screen capture permission).
 - **Achievement Flash**: flash the LEDs when a RetroAchievement unlocks. Independent of the master toggle, so it works even with ambient LEDs otherwise off.
 
@@ -86,7 +88,7 @@ If your device doesn't have LEDs, this section is hidden.
 
 ## Button icon swaps
 
-**Settings > Controls** has toggles for:
+**Settings > Navigation** has toggles for:
 
 - **Swap A/B** — swaps the confirm and cancel buttons both functionally and visually. The footer hints update to match, so prompts show the right icon for your physical layout.
 - **Swap X/Y**

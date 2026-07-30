@@ -6,7 +6,7 @@ Variants are distinct from modern multi-file systems (DLC, mods via a store). Th
 
 ## Regional versions from RomM
 
-When your RomM server has the same game as separate regional releases (RomM matches them as sibling roms), Argosy consolidates them into a single library entry instead of showing duplicates. Your region priority list (Settings > Sync) decides which release fronts the entry; the others remain available as versions in the picker, each with its own save channel so progress doesn't cross regions. Libraries that synced the regions as separate games before are merged automatically on the next sync.
+When your RomM server has the same game as separate regional releases (RomM matches them as sibling roms), Argosy consolidates them into a single library entry instead of showing duplicates. Your region priority list (Settings > Saves > Metadata Filters) decides which release fronts the entry; the others remain available as versions in the picker, each with its own save channel so progress doesn't cross regions. Libraries that synced the regions as separate games before are merged automatically on the next sync.
 
 ## How Argosy resolves a variant at launch
 
@@ -42,4 +42,6 @@ Argosy scans the platform's ROM folder live when opening the picker so user-adde
 
 ## Multi-disc games
 
-Multi-disc PS1, Saturn, Sega CD, etc. games are handled separately from variants. Argosy shows a disc picker at launch when the game has more than one disc image. Disc picker selections don't pin — they're per-session.
+Multi-disc games are handled separately from variants, and not by the same per-file save isolation described above. RomM organizes a multi-disc game one of two ways: as separate sibling roms each tagged "Disc 1", "Disc 2", and so on, or as a single rom whose folder holds every disc together. Argosy consolidates either shape into one library entry with a registered disc list as soon as your library syncs -- no extra step needed, and no picker at launch.
+
+Launching starts on disc 1. On platforms that build a disc playlist (PS1, Saturn, Dreamcast, Amiga), the whole set of discs launches as one playlist, and you switch discs at any point from the in-game menu's **Swap Disc** option rather than relaunching. Because the game runs from that one playlist, all its discs share a single save file and set of save states -- swapping discs mid-session doesn't touch save data, the same as it wouldn't on original hardware. A disc that hasn't been downloaded yet triggers a prompt to fetch the missing disc(s) before the game will launch.

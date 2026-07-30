@@ -38,7 +38,7 @@ Under **Settings > Built-in Emulator > Controls** there is a **Limit hotkeys to 
 ## Action reference
 
 - **In-Game Menu** -- opens the quick menu (save/load, cheats, settings, exit).
-- **Fast Forward** -- speeds up emulation. Choose **hold** (default -- release to stop) or **toggle** (press once to start, again to stop) under **Settings > Built-in Emulator > A/V & Performance > Fast Forward Mode**. Silently ignored during netplay.
+- **Fast Forward** -- speeds up emulation. Choose **hold** (default -- release to stop) or **toggle** (press once to start, again to stop) with the **Toggle Fast Forward** switch under **Settings > Built-in Emulator > Controls > Hotkeys**. Silently ignored during netplay.
 - **Rewind** -- hold to scrub backwards. Disabled during netplay and in RetroAchievements hardcore mode; see [Rewind](Rewind).
 - **Quick Save / Quick Load** -- use the per-game quick-save history; quick load restores the newest. Blocked in hardcore mode; guests cannot save during netplay. See [Save States](Save-States).
 - **Quick Suspend** -- auto-saves a state, flushes SRAM, and exits the game. Designed for "stop now and resume later" on the same device.

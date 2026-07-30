@@ -15,7 +15,7 @@ RA integration is only active for games played on the built-in emulator. Externa
 Each game launch chooses a mode:
 
 - **Casual** — achievements unlock normally. Save states, cheats, rewind, and fast-forward all work without restriction.
-- **Hardcore** — stricter rules for leaderboard eligibility. Save states and rewind are blocked. Cheats are silently not applied, and enabling one taints the session so you know a subsequent unlock wouldn't count.
+- **Hardcore** — stricter rules for leaderboard eligibility. Save states and rewind aren't offered. Cheats are silently not applied, and enabling one taints the session so you know a subsequent unlock wouldn't count.
 
 The hardcore toggle is per-launch — pick the mode when starting the game. Your choice is tied to the save channel you're using, so mode and save stay consistent.
 
@@ -39,7 +39,7 @@ Game Details shows achievement count and completion percentage for RA-supported 
 
 ## Interactions
 
-- **Save states** — blocked in hardcore; see [Save States](Save-States).
+- **Save states** — not offered in hardcore, including from a paired companion screen; see [Save States](Save-States).
 - **Rewind** — blocked in hardcore; see [Rewind](Rewind).
 - **Cheats** — blocked in hardcore; enabling one taints the session. See [Cheats](Cheats).
 - **Save sync** — a hardcore save can't be silently merged with a casual save. When there's a cross-mode conflict, Argosy shows a Keep Hardcore / Downgrade to Casual / Keep Local modal. See [Save Sync](Save-Sync).

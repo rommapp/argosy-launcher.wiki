@@ -21,9 +21,9 @@ Cores are not bundled with the APK. Argosy downloads the appropriate core from t
 
     https://buildbot.libretro.com/nightly/android/latest/<abi>/
 
-If you launch a game for a platform that has no core installed yet, Argosy downloads the default core for that platform automatically before the game starts. You can also opt into bulk core downloads during first-run setup, or fetch cores ahead of time from **Settings > Built-in Emulator > Core Management**.
+If you launch a game for a platform that has no core installed yet, Argosy downloads the default core for that platform automatically before the game starts. You can also opt into bulk core downloads during first-run setup, or fetch cores ahead of time from **Settings > Built-in Emulator > Manage Cores**.
 
-In Core Management, each core shows:
+In Manage Cores, each core shows:
 
 - Install status (installed vs. available)
 - Whether an update is available
@@ -95,9 +95,15 @@ Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like eve
 Core options and controller mappings can be overridden for a single game, leaving your global defaults untouched. The two are independent: a game can use custom controls with global core settings, or custom core settings with global controls -- neither implies the other.
 
 - **Core options** -- in the in-game settings overlay, open the **Core Options** tab and turn on **Game-specific settings**. Changing an option then forks it to this game only; options you leave alone keep inheriting your global defaults.
-- **Controller mapping** -- open the **Controls** tab and turn on **Game-specific controls**, then use **Input Mapping** to remap buttons for this game only.
+- **Controller mapping** -- open the **Controls** tab and turn on **Game-specific controls**, then use **Input Mapping** to remap buttons for this game only. The same toggle also scopes the per-port controller type below.
 
 Per-game overrides are stored against the game and persist across relaunches. Turn the toggle off to fall back to your global settings.
+
+## Controller Type per Port
+
+Some cores let a single port accept more than one kind of controller -- a PlayStation core offering standard pad, analog, or Multitap, or an N64 core offering controller vs. mouse. Where a port has more than one option, the in-game settings overlay's **Controls** tab shows a **Player N Controller** row for it. The choices and their labels come straight from that core's own advertised device list, so they vary by core, and the row does not appear at all for a port where the running core only advertises one device.
+
+Changing a port's controller type is stored the same way as the rest of your emulator settings: globally by default, or per-game when **Game-specific controls** is on (see [Per-Game Settings](#per-game-settings) above). It persists across launches now instead of resetting each session. Reassigning a running core's input device can hang some cores, so a change made in-game is saved but shows **Applies next time you launch** -- it takes effect on the next launch rather than immediately.
 
 ## Platform Restrictions
 

@@ -14,6 +14,7 @@
 **Features**
 - [RetroAchievements](RetroAchievements)
 - [RomM Integration](RomM-Integration)
+- [Accounts](Accounts)
 - [Save Sync](Save-Sync)
 - [QuayPass](QuayPass)
 - [Netplay](Netplay)

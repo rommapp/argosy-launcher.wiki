@@ -4,6 +4,8 @@ Save states capture the exact emulator state at a moment in time, separate from 
 
 This page covers save states for the [Built-in Emulator](Built-in-Emulation).
 
+Not every core can produce one -- some cores can't serialize their state at all. Argosy checks this per game, and when a core can't, **Quick Save**, **Quick Load**, and **Manage States** don't appear in the in-game menu rather than failing when tapped.
+
 ## Quick saves
 
 Use the quick-save and quick-load hotkeys (configurable -- see [Hotkeys](Hotkeys)), or **Quick Save** / **Quick Load** in the in-game menu. Quick save keeps a rolling history of your recent saves instead of a single slot -- each save adds one and the oldest drops off once it's full; quick load restores the newest. To reach an older one, open the history from the timeline icon next to **Quick Load** in the in-game menu. Loading a state from the menu lists asks you to confirm first, with a screenshot and timestamp.
@@ -26,7 +28,7 @@ Deleting a state from the in-game menu removes it on the device, and if save syn
 
 ## RetroAchievements interaction
 
-Loading a save state in **hardcore mode** is blocked -- hardcore requires a clean run. Casual mode has no restriction.
+Hardcore mode requires a clean run, so **Quick Save**, **Quick Load**, and **Manage States** are removed from the in-game menu entirely rather than just blocked when selected. On a dual-screen device, the companion screen's quick save/load shortcuts are hidden the same way during a hardcore session. Casual mode has no restriction.
 
 ## Netplay interaction
 

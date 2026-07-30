@@ -27,9 +27,15 @@ PS2 sync works with **folder-type** memory cards only. The default card most PS2
 
 **ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer.
 
+## Ownership across accounts
+
+If [multiple RomM accounts](Accounts) are paired on this device, the bytes at a save or save-state path carry no account information by themselves, since the path comes from the ROM and is the same no matter who is playing it. Argosy stamps who last wrote a save internally and will not let a different account silently adopt it: switching accounts archives the outgoing account's saves and states off disk before placing the incoming account's own copies back, so progress is never mixed even though both accounts use the same on-disk path.
+
+Save Sync itself and its settings (below) are shared across every account on the device; it is the saves and their sync bookkeeping that are kept apart. See [Accounts](Accounts) for the full breakdown of what is shared and what is not, and what switching does when it is interrupted mid-run.
+
 ## Secure Saves
 
-**Secure Saves** sits next to Save Sync in **Settings > Game Data** and is **on by default**. It controls how Argosy handles the saves it syncs:
+**Secure Saves** sits next to Save Sync in **Settings > Saves** and is **on by default**. It controls how Argosy handles the saves it syncs:
 
 - **On (default)** — Argosy manages and enforces save files through its own save cache. This is the right mode when Argosy is your primary launcher.
 - **Off** — Argosy stops enforcing its cache and instead detects and syncs save files **in place**, wherever they are written. Turn it off if you want to use Argosy purely as a downloader and save manager while you launch and play from a different frontend.
@@ -39,7 +45,7 @@ PS2 sync works with **folder-type** memory cards only. The default card most PS2
 - **On game exit** — the current save is uploaded to RomM.
 - **On game launch** — Argosy checks for a newer save on RomM and pulls it if found.
 - **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
-- **Manual** — **Settings > Sync > Sync Now** forces an immediate run.
+- **Manual** — **Settings > Saves > Save Caches** lists saves waiting to upload with a button to sync them now.
 - **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
 - **Switching emulators** — if you launch a game in a different emulator than last time, Argosy migrates your latest save to the new emulator's configured path before the game starts.
 - **Manual save selection is respected** — if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.

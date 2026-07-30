@@ -33,7 +33,7 @@ A single game can override the platform's save path: open the game's details and
 
 ## BIOS directory
 
-**Settings > BIOS > BIOS Directory** controls where downloaded BIOS files live. Details are on the [BIOS](BIOS) page.
+**Settings > BIOS Files > BIOS Directory** controls where downloaded BIOS files live. Details are on the [BIOS](BIOS) page.
 
 ## Music directory
 

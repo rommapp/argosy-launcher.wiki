@@ -16,7 +16,7 @@ Splits are driven entirely by hotkeys so you never have to leave the game:
 - **Toggle timer** — pause and resume the clock
 - **Reset timer** — clear the run and start over
 
-Bind these under **Settings > Controls > Hotkeys** like any other hotkey. See [Hotkeys](Hotkeys) for binding rules and the Player 1 limit.
+Bind these under **Settings > Built-in Emulator > Controls > Hotkeys** like any other hotkey. See [Hotkeys](Hotkeys) for binding rules and the Player 1 limit.
 
 ## Notes
 

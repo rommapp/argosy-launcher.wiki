@@ -31,7 +31,7 @@ You can't bulk-download directly from a platform view. This is intentional - we 
 This can happen after updates due to changes in how Argosy detects local files. Try:
 
 1. Go to a game you know is downloaded and press "Download" anyway - this often triggers immediate detection
-2. Use Settings > Sync > Sync Library (full sync, not Quick Actions > Resync Platform)
+2. Use Settings > RomM > Sync Library (full sync, not Quick Actions > Resync Platform)
 3. Check that your storage path in Settings matches where games are actually stored
 
 If games show in RomM but not Argosy after a full sync, [report the issue](https://github.com/rommapp/argosy-launcher/issues) with your device info.
@@ -50,7 +50,7 @@ The downloaded archive is preserved. Try "Retry" first - this often works if it 
 
 RetroArch organizes saves by core (e.g., `saves/snes9x/`, `saves/gambatte/`). If you pointed Argosy at a specific core folder instead of the root saves folder, it will only sync that one core.
 
-**Fix:** Settings > Emulators > RetroArch > Save Path should point to `RetroArch/saves/` (the parent folder), not `RetroArch/saves/gambatte/` (a specific core).
+**Fix:** Settings > Platforms > [Platform] > Save Path (for the platform assigned to RetroArch) should point to `RetroArch/saves/` (the parent folder), not `RetroArch/saves/gambatte/` (a specific core).
 
 **Q: Sync conflict with "Hardcore" prompt**
 

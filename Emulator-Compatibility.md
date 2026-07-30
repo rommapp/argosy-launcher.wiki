@@ -11,6 +11,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Lemuroid | No intent launching | Open Lemuroid manually |
 | Redream | Fails on Android 13+ | Use Flycast instead |
 | melonDS | Version-dependent behavior | Use nightly builds |
+| XenDroid (Xbox 360) | Launch handoff from Argosy has not been confirmed on real hardware yet | Try launching normally and report whether the game starts; AX360E is available as a fallback |
 
 ## Recently Added Platforms
 
@@ -19,6 +20,18 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
 | Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |
 | Commodore Amiga | PUAE | RetroArch (PUAE or PUAE 2021) | Kickstart BIOS recommended (see [BIOS](BIOS)); PUAE falls back to AROS without it. Multi-disk games support `.m3u` playlists |
+| Xbox 360 | None | XenDroid, or AX360E | New in v2.5.0. No built-in core; the launch handoff to XenDroid has not been confirmed on real hardware yet -- please report whether your games actually start |
+| Apple II | None | RetroArch (AppleWin) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Macintosh | None | RetroArch (Mini vMac) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Enterprise | None | RetroArch (ep128emu) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| TI-83 | None | RetroArch (Numero) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Java ME | None | RetroArch (SquirrelJME) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Commodore Plus/4 | None | RetroArch (VICE xplus4) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Commodore 128 | None | RetroArch (VICE x128) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Commodore PET | None | RetroArch (VICE xpet) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| PC-8800 | None | RetroArch (QUASI88) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| Mega Duck | None | RetroArch (SameDuck) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| CD-i | None | RetroArch (SAME CDi) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 
 ## Save Sync
 
