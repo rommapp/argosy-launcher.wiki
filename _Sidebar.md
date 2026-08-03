@@ -35,6 +35,7 @@
 **Settings**
 - [Storage and Paths](Storage-and-Paths)
 - [Customization](Customization)
+- [Home Screen Layouts](Home-Screen-Layouts)
 
 **Reference**
 - [Platform Limitations](Platform-Limitations)

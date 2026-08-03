@@ -28,7 +28,7 @@ Settings adapt to orientation: pinned section headers in portrait, a side rail i
 ## Sections
 
 ### Home
-Your curated starting point. Pinned favorites, recently played, and recommendations. Launch into a game quickly without digging through your full library.
+Your starting point, built to get you into a game without digging through your full library. Home is not one fixed presentation: pick between the carousel, an auto grid that fills itself from your library, and a custom grid you arrange yourself. See [Home Screen Layouts](Home-Screen-Layouts).
 
 ### Library
 The complete view of your games, organized by platform. Browse, filter, and manage everything synced from RomM.

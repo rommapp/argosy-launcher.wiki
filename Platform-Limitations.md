@@ -29,13 +29,14 @@ Most external emulators should be opened at least once to complete their own set
 Argosy can auto-distribute BIOS files to supported emulators from Settings > BIOS Files.
 
 **Supported:**
-- RetroArch, DuckStation, NetherSX2, melonDS, Flycast, Redream, Pizza Boy GBA
+- RetroArch, DuckStation, NetherSX2, melonDS, Flycast, Redream, Pizza Boy GBA, Saturn.emu, Eden
 
 **Manual setup required:**
 - Switch emulators (keys, not BIOS)
 - Dolphin, PPSSPP, 3DS emulators (no BIOS needed)
 - Arcade emulators (ROM-specific)
 - Xbox 360 (XenDroid, AX360E) -- no BIOS needed
+- Original Xbox (hakuX) -- BIOS is required but cannot be distributed to it; copy the files to a folder yourself and point hakuX's setup wizard at that folder (see [BIOS](BIOS))
 
 ## Built-in Emulator Limitations
 

@@ -14,6 +14,8 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 
 **Settings > Theme > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live.
 
+**Settings > Theme > Accent Color Footer** tints the footer hint bar with your accent color.
+
 ## Fonts, surface tint, and backdrops
 
 The Theme section also covers the 2.0 additions:
@@ -32,15 +34,23 @@ The Theme section also covers the 2.0 additions:
 
 There is no separate font picker; text follows the Material 3 type scale at the chosen UI scale.
 
-## Home screen background
+## Home screen
 
-**Settings > Interface > Home Screen** controls the home screen backdrop:
+**Settings > Interface > Home Screen** is split into Layout, Content, and Background.
 
-- **Installed Games Only** — hide games you don't have downloaded, so the home screen reflects what you can actually play right now.
-- **Background** — use the focused game's box art, or pick a custom image.
+**Layout** picks between the carousel, the auto grid, and the custom grid, and exposes the options belonging to whichever one is selected. See [Home Screen Layouts](Home-Screen-Layouts).
+
+**Content**:
+
+- **Installed Games Only** — hide games you don't have downloaded, so the home screen reflects what you can actually play right now. Hidden under the custom grid, where you place every tile yourself.
+
+**Background** and **Video Wallpaper** only appear under the carousel layout; a grid fills the screen with covers, leaving nothing behind it to tune.
+
+- **Background** — cycles between Game Art and the backdrop Pattern. Only shown while the Theme backdrop is on; with it off the art layer always draws.
+- **Game Artwork** — use the focused game's cover as the background.
+- **Custom Image** — pick your own image instead (shown when Game Artwork is off).
 - **Blur**, **Saturation**, **Opacity** — sliders to tune the backdrop so foreground text stays readable.
-- **Video Wallpaper** — play a short video preview behind the focused tile. Includes a delay (0–5 seconds) before playback starts and a mute toggle.
-- **Accent Color Footer** — tint the footer hint bar with your accent color.
+- **Show Video Wallpaper** — play a short video preview behind the focused tile. **Delay Before Playback** is Instant, 1, 3, 5, or 10 seconds, and **Muted Playback** silences it.
 
 ## Sound effects
 

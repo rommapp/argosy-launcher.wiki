@@ -24,6 +24,22 @@ Once downloaded, BIOS has to be placed where each emulator looks for it:
 - **External emulators that scan a BIOS folder** (e.g. RetroArch) -- tap **Distribute** in Settings > BIOS Files. Argosy writes BIOS into each emulator's known folder path; the emulator picks them up the next time it scans. Filename mapping is handled automatically (RetroArch, for example, expects specific names and Argosy maps them by hash).
 - **External emulators that import BIOS through their own UI** (NetherSX2 is the common example -- see [NetherSX2 BIOS Troubleshooting](NetherSX2-BIOS-Troubleshooting)) -- Argosy cannot inject files into these apps. You need to point them at the Argosy BIOS folder from inside that emulator's own import flow.
 
+## Original Xbox (hakuX)
+
+Original Xbox needs three files, and all three are required before a game will boot:
+
+| File | What it is |
+|------|------------|
+| `mcpx.bin` | Xbox MCPX boot ROM |
+| `flash.bin` | Xbox flash ROM / BIOS |
+| `hdd.img` | Xbox hard disk image |
+
+They appear in Settings > BIOS Files under the Xbox platform and download from RomM like any other firmware.
+
+**Distribute cannot reach hakuX.** hakuX imports its system files through its own setup wizard and keeps them in private storage, so Argosy has no folder to place them in and the Distribute button will not reach it.
+
+Copy them out instead: open **Settings > Platforms > Xbox**, choose **Copy to...**, and pick a folder you can browse to. Then run hakuX's setup wizard and select each file from that folder in turn. The wizard renames them as it imports, so the names above only matter on the Argosy side.
+
 ## Where BIOS is stored
 
 By default, downloaded BIOS lives in Argosy's internal app directory, which is private to Argosy and not visible to other apps. That is fine for the built-in emulator and for emulators that accept a distributed copy.

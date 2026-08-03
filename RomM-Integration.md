@@ -24,7 +24,7 @@ Argosy syncs your library metadata from RomM. Games appear in your Library but a
 
 Resync manually from **Settings > RomM > Sync Library** if your RomM library changes.
 
-**Regional releases**: when your RomM library has the same game in multiple regions (RomM sibling roms), sync consolidates them into one library entry. An ordered region list (Settings > RomM > Sync Settings) picks which copy represents the game; every region stays available as a version you can pick from the game's variant picker. Games you've already downloaded are never swapped out from under you. See [Variants](Variants). The region list and its exclude filters are per RomM account; which platforms sync at all (Platform Filters) is shared by every account on the device.
+**Regional releases**: when your RomM library has the same game in multiple regions (RomM sibling roms), sync consolidates them into one library entry. By default every region is accepted and none is preferred; an ordered region list (Settings > RomM > Sync Settings) picks which copy represents the game once you set one. Every region stays available as a version you can pick from the game's variant picker. Games you've already downloaded are never swapped out from under you. See [Variants](Variants). The region list and its exclude filters are per RomM account; which platforms sync at all (Platform Filters) is shared by every account on the device.
 
 **Platform handling**: local and RomM Android games merge into a single Android platform, and FBNeo and MAME arcade folders appear as separate platforms with their own cores and BIOS handling.
 

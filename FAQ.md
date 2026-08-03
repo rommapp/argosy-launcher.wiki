@@ -6,7 +6,7 @@
 
 This is expected. In Library, the first tap highlights the game; the second opens Game Details. This mirrors the gamepad behavior where you navigate to a game, then press A to open it.
 
-Home works differently - single tap/press launches directly for quick access to your curated games.
+Home works differently - it is built for getting into a game quickly, so confirming acts on what you have focused rather than opening Game Details first.
 
 Argosy is designed gamepad-first for handheld devices. Touch works but isn't the primary interaction model.
 

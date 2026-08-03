@@ -12,11 +12,13 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Redream | Fails on Android 13+ | Use Flycast instead |
 | melonDS | Version-dependent behavior | Use nightly builds |
 | XenDroid (Xbox 360) | Launch handoff from Argosy has not been confirmed on real hardware yet | Try launching normally and report whether the game starts; AX360E is available as a fallback |
+| hakuX (Original Xbox) | Launch handoff from Argosy has not been confirmed on real hardware yet | Try launching normally and report whether the game starts. hakuX also needs its own BIOS files -- see [BIOS](BIOS) |
 
 ## Recently Added Platforms
 
 | Platform | Built-in Core | External Option | Notes |
 |----------|---------------|-----------------|-------|
+| Original Xbox | None | hakuX | New in v2.6.0. No built-in core; the launch handoff to hakuX has not been confirmed on real hardware yet -- please report whether your games actually start. Needs an MCPX boot ROM, a flash BIOS, and a hard disk image (see [BIOS](BIOS)) |
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
 | Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |
 | Commodore Amiga | PUAE | RetroArch (PUAE or PUAE 2021) | Kickstart BIOS recommended (see [BIOS](BIOS)); PUAE falls back to AROS without it. Multi-disk games support `.m3u` playlists |

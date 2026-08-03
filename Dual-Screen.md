@@ -19,8 +19,16 @@ Argosy enables dual-screen support automatically on supported handhelds. There i
 2.0 rebuilt both screens around a showcase-and-control split:
 
 - **Top screen**: a large showcase for the selected game — box art (3D when available), artwork, and playtime stats. Menus and pickers you trigger from the bottom screen open here.
-- **Bottom screen**: the interactive carousel, collections, and library grid, driven by touch or controller.
+- **Bottom screen**: the interactive home, collections, and library grid, driven by touch or controller.
 - **During play**: the companion screen shows session info with touch quick actions — save state, screenshot, and load state — without opening the in-game menu.
+
+## The lower screen's home
+
+The lower screen currently runs the same home as a single-display device: it follows whichever layout you picked in **Settings > Interface > Home Screen**, with the same options and the same controls. There is one layout setting shared by both displays, not one per screen. See [Home Screen Layouts](Home-Screen-Layouts).
+
+On top of that it adds the app bar along the bottom for launching installed apps, and buttons for jumping straight to Collections and to the library grid.
+
+The companion home shows the same sections as the main screen — Continue, Recommendations, Favorites, Android, Steam, each platform, and your pinned collections — with a breadcrumb across the top for moving between them. The breadcrumb is not drawn under the custom grid, which navigates by page rather than by section.
 
 ## Swapping displays
 

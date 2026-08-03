@@ -90,6 +90,20 @@ Most options apply immediately; a few only take effect after the game is relaunc
 
 Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
+## In-Game Status Bar
+
+A small status bar can sit over the game while you play. It is off by default and configured at the root of **Settings > Built-in Emulator**:
+
+- **In-Game Status Bar** -- the master toggle. The rows below only appear while it is on.
+- **Status Bar Corner** -- Top Left, Top Right, Bottom Left, or Bottom Right.
+- **Show Battery**
+- **Show Clock**
+- **Show Session Time** -- time since this session started.
+- **Show FPS** -- presented frames per second, hidden while fast-forwarding.
+- **Show Last Save State** -- how long ago a save state was written.
+
+New in v2.6.0 and untested on hardware, so report it if the bar overlaps game content or does not appear at all.
+
 ## Per-Game Settings
 
 Core options and controller mappings can be overridden for a single game, leaving your global defaults untouched. The two are independent: a game can use custom controls with global core settings, or custom core settings with global controls -- neither implies the other.

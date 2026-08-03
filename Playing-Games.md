@@ -3,15 +3,16 @@
 ## Starting a game
 
 **From Home:**
-Press A to launch immediately. Home surfaces games you're likely to want:
+Home is built for getting into a game quickly, so pressing A acts on what you have focused instead of opening Game Details first. It surfaces games you're likely to want:
 
 - Recently played
 - Favorites
 - Recommendations based on your play and download history
-- Popular titles (high community ratings)
 - Pinned collections
 
-Home launches use the resolved [variant](Variants) without prompting, so the most recent thing you played picks up where you left off.
+Depending on your [home layout](Home-Screen-Layouts) the focused thing may not be a game at all, so exactly what A does follows from what you're pointing at.
+
+Launching a game from Home uses the resolved [variant](Variants) without prompting, so the most recent thing you played picks up where you left off.
 
 **From Library:**
 Press A to open Game Details. Library is for exploring and managing your full collection. From Game Details, press A to launch.
@@ -33,7 +34,7 @@ Argosy picks an emulator based on your platform settings. To override it for a s
 - **File Extension**: preferred file type when a game has multiple formats.
 - A shortcut to the platform's full settings page.
 
-Each row shows the platform-inherited default live, so you can see what the game would use before overriding anything. Overridden rows are marked and can be reset to inherit again. Per-game overrides are tied to the game and emulator pair, so changing the game's emulator resets its other overrides.
+Each row shows the platform-inherited default live, so you can see what the game would use before overriding anything. Overridden rows are marked and can be reset to inherit again. Changing the game's emulator resets its core to that emulator's default and clears its save location, since neither carries across emulators; the file extension, display target, and controller type overrides carry over.
 
 Built-in Libretro cores are used by default. External emulators can be assigned per-platform in Settings, or per-game from Per-Game Settings.
 
