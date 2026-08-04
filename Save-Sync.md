@@ -58,7 +58,7 @@ Saves uploaded from older clients (before slot-based syncing) appear in the save
 
 ## Conflict resolution
 
-When the server supports it (RomM 4.7 and newer), Argosy uses the server's per-device sync state to decide whether your local save is the latest version, the server's is, or there's a real conflict — the launcher only prompts you when the two clearly disagree. Older RomM servers skip the pre-launch check; background sync reconciles after each session instead.
+When the server supports it (RomM 4.9 and newer), Argosy uses the server's per-device sync state to decide whether your local save is the latest version, the server's is, or there's a real conflict — the launcher only prompts you when the two clearly disagree. Older RomM servers skip the pre-launch check; background sync reconciles after each session instead.
 
 When a conflict prompt does appear, you pick the winning save directly from the list of candidates rather than a blind keep/overwrite choice.
 

@@ -20,19 +20,21 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 
 The Theme section also covers the 2.0 additions:
 
-- **Font** — load your own font files and apply them app-wide (dual-screen included), with a **Font Scale** slider for size.
+- **Font** — load your own font files and apply them app-wide (dual-screen included), with separate **Display Scale** and **Body Scale** sliders for headings and body text.
 - **Surface Tint** — one knob that tints panel surfaces toward your accent, visible even on the near-black dark theme.
 - **Backdrop** — subtle monochrome patterns behind the home and menu surfaces, built from your accent color.
 
-## UI scale and grid density
+## Interface
 
 **Settings > Interface** exposes:
 
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
+- **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
+- **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait. When it is on, **Reserved Height** sets how much to keep clear, 5% to 40% in 5% steps.
+
+Controller Grip only applies in portrait, and only on the device's own screen — a connected display or the dual-screen companion is never shifted.
 
 **Settings > Interface > Library > Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
-
-There is no separate font picker; text follows the Material 3 type scale at the chosen UI scale.
 
 ## Home screen
 

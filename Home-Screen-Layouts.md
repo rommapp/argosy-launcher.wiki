@@ -38,7 +38,6 @@ A grid that fills itself from your library, one home section at a time. Nothing 
 |--------|--------|--------------|
 | **Scroll Direction** | Vertical / Horizontal | Which way the grid scrolls |
 | **Columns** / **Rows** | 2-8 | How many lanes run across the axis you are *not* scrolling along. The row is labeled **Columns** when scrolling vertically and **Rows** when scrolling horizontally |
-| **Section Style** | Headings / Flat | Whether the section's name is drawn above the grid |
 | **Show Titles** | On / Off | Show the focused game's title above the grid |
 
 The D-pad moves within the section. The **shoulder buttons** switch sections, and so does pressing past the last lane on either side.

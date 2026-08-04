@@ -43,9 +43,15 @@ Deleting a game never removes its music by default. To delete downloaded soundtr
 
 ## Scan for files
 
-**Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library — picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around or after changing a platform's ROM path.
+**Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library — picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around. Changing a platform's ROM path rescans it for you, so you don't have to run this afterwards.
 
-Argosy matches existing files against each synced game's RomM-reported filename, so an already-built RomM library (flat folders with `Game (USA).rvz`-style names, ES-DE-style layouts, etc.) is recognized without re-downloading. This also works when a platform's ROM path points at a custom folder outside Argosy's default tree.
+Argosy matches existing files against each synced game's RomM-reported filename, so an already-built RomM library (flat folders with `Game (USA).rvz`-style names, ES-DE-style layouts, etc.) is recognized without re-downloading. Games that live in a folder rather than a single file — Wii U, PS3, and similar — are matched by folder name the same way. This also works when a platform's ROM path points at a custom folder outside Argosy's default tree.
+
+## Scan for games (Android)
+
+The Android platform is always present, whether or not your RomM server has an Android platform of its own. **Settings > Platforms > Android > Scan for Games** looks through your installed apps for anything that declares itself a game and adds it to your library, pulling its name and artwork from its Play Store listing.
+
+Running it again also fills in anything missing from apps it added earlier, so a game that came in without a cover or description picks them up on a later scan. Apps you added by hand from the app drawer are left alone, and so are Android games that came from RomM.
 
 ## Weekly integrity check
 

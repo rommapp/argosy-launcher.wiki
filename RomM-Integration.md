@@ -10,6 +10,10 @@ RomM is the backbone of Argosy - it provides your game library, metadata, artwor
 - Save file synchronization
 - Collections synced from RomM
 
+## Supported RomM versions
+
+Argosy targets the latest three RomM releases. Older servers may still work, but expect compatibility issues the further back you are — features gate themselves on the server version, so an older RomM quietly gives you less rather than failing outright.
+
 ## Connection
 
 Configure your RomM server in **Settings > RomM > Rom Manager**, or during the [first-launch wizard](First-Launch). You'll need your server URL (e.g. `http://192.168.1.100:8080`). On RomM 5.0+ Argosy uses device-managed registration (approve the device by scanning a QR code); older servers use an 8-character pairing code from the RomM web UI.

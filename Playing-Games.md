@@ -7,7 +7,7 @@ Home is built for getting into a game quickly, so pressing A acts on what you ha
 
 - Recently played
 - Favorites
-- Recommendations based on your play and download history
+- Picks, chosen from your play and download history
 - Pinned collections
 
 Depending on your [home layout](Home-Screen-Layouts) the focused thing may not be a game at all, so exactly what A does follows from what you're pointing at.

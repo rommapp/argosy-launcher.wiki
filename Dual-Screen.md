@@ -28,7 +28,7 @@ The lower screen currently runs the same home as a single-display device: it fol
 
 On top of that it adds the app bar along the bottom for launching installed apps, and buttons for jumping straight to Collections and to the library grid.
 
-The companion home shows the same sections as the main screen — Continue, Recommendations, Favorites, Android, Steam, each platform, and your pinned collections — with a breadcrumb across the top for moving between them. The breadcrumb is not drawn under the custom grid, which navigates by page rather than by section.
+The companion home shows the same sections as the main screen — Continue, Picks, Favorites, Android, Steam, each platform, and your pinned collections — with a breadcrumb across the top for moving between them. The breadcrumb is not drawn under the custom grid, which navigates by page rather than by section.
 
 ## Swapping displays
 

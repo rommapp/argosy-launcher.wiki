@@ -45,7 +45,9 @@ The "Custom" badge shows when an override is in effect; the **Reset** button res
 
 ### One-time GameNative add per download
 
-GameNative no longer auto-discovers external installs through a recursive scan. After each download finishes, open GameNative once and add the new install through its UI. From that point forward Argosy launches it normally — the manual add only needs to happen once per game. We're tracking GameNative changes that would let Argosy hand installs over directly without that step.
+GameNative no longer auto-discovers external installs through a recursive scan. After each download finishes, open GameNative once and add the new install through its UI. From that point forward Argosy launches it normally — the manual add only needs to happen once per game.
+
+Once it's added there, [Frontend Sync](#frontend-sync-which-games-are-installed) is what tells Argosy the game is installed.
 
 Steam games can be very large — many tens of gigabytes. Check free space at the install path before starting a download.
 
@@ -62,11 +64,19 @@ Only one Steam download runs at a time. If you've also got ROM downloads queued,
 
 If the destination runs out of space, Argosy stops with a clear message and waits for you to free room before retrying.
 
-## Already-installed games
+## Frontend Sync: which games are installed
 
-Games you installed through GameNative directly are still discovered automatically — at app startup Argosy checks GameNative's library for matches against your Steam account.
+GameNative can export a marker file for every game it has installed. Argosy reads those markers to decide which of your Steam games show as installed, so the list stays honest in both directions — install something in GameNative and it appears as installed here, remove it there and Argosy stops claiming you have it.
 
-Games downloaded **through Argosy** need that one-time manual add in GameNative's UI (see above) before they show up as installed.
+1. In GameNative, open its settings and configure **Export to Frontend**. Each store gets its own folder, and Steam is one of them.
+2. In Argosy, go to **Settings > Steam > GameNative Library**, choose **Folders**, and point each store at the matching folder. Pointing several stores at one folder works too — the markers are distinguishable.
+3. Choose **Scan**. Argosy reports what it found per store.
+
+Steam markers only ever change whether a game is marked installed. They never add or remove games from your library, because your Steam library comes from your Steam account. A marker for a game your account doesn't own is reported as "not in library" and otherwise ignored.
+
+Argosy also rescans at startup, so the list keeps itself current without you visiting settings. Games already sitting in GameNative's install folder are still detected directly, as before.
+
+If you pinned a game to a specific launcher yourself, a scan won't override that choice.
 
 ## Launching a Steam game
 
@@ -101,12 +111,11 @@ Saves live inside GameNative's Wine containers and are not covered by Save Sync.
 
 ## Store game imports (GOG, Epic, Amazon)
 
-Games installed inside GameNative from other storefronts can appear in Argosy as their own library shelves:
+Games installed inside GameNative from other storefronts can appear in Argosy as their own library shelves. They use the same **GameNative Library > Folders** setup described above — GOG, Epic and Amazon each get their own folder.
 
-1. In GameNative, open its settings and configure **Export to Frontend** for each store you use, pointing it at a folder on shared storage (the same folder for all stores is fine).
-2. In Argosy, go to **Settings > Steam > Store Game Imports** and pick that folder.
+Unlike Steam, these three have no separate library to sync against, so their markers *are* the library: a marker appears and the game is added, a marker disappears and the game is removed. Point them at the right folders and leave them there.
 
-Argosy scans the folder at every launch and keeps the shelves in sync as you install and uninstall in GameNative. GOG games get full metadata (cover, description, screenshots) from their store id; Epic and Amazon titles are matched by name against the Steam store for art, so store exclusives may show a plain name tile. Launching hands straight into GameNative.
+Argosy scans at every launch and keeps the shelves in sync as you install and uninstall in GameNative. GOG games get full metadata (cover, description, screenshots) from their store id; Epic and Amazon titles are matched by name against the Steam store for art, so store exclusives may show a plain name tile. Launching hands straight into GameNative.
 
 ## Known limitations
 
