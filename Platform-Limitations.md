@@ -74,9 +74,6 @@ Affected built-in cores:
 
 - Dolphin (GameCube / Wii)
 - Flycast (Dreamcast)
-- Mupen64Plus-Next, ParaLLEl N64 (N64)
-- PPSSPP (PSP)
-- Beetle PSX HW (PS1, hardware renderer)
 
 This is a long-standing limitation across the whole libretro ecosystem, not
 specific to Argosy. The same failure (a black screen with working audio, or a
@@ -84,11 +81,15 @@ crash, after returning from the background) is documented and still unresolved i
 RetroArch for these cores. Restarting the game on resume is the only reliable
 behavior currently available, so that is what Argosy does.
 
-Because of this, save states are disabled for these cores by default: their save
-states are unreliable and can restore audio and game logic while leaving the video
-black. An experimental toggle, **Settings > Built-in Emulator > A/V & Performance >
-Hardware-Core Save States**, re-enables them for testing on a per-core basis. Expect
-black screens or crashes when it is on.
+Because of this, save states are disabled by default for Dolphin and Flycast:
+their save states are unreliable and can restore audio and game logic while
+leaving the video black. An experimental toggle, **Settings > Built-in Emulator >
+A/V & Performance > Dolphin and Flycast Save States**, re-enables them for
+testing. Expect black screens or crashes when it is on.
+
+Other hardware-rendered cores, including Mupen64Plus-Next, ParaLLEl N64 and
+PPSSPP, keep their save states and resume normally. Beetle PSX HW renders in
+software on Android despite the name.
 
 ## Emulators That Don't Support External Launch
 
