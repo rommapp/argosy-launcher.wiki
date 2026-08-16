@@ -18,6 +18,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 
 | Platform | Built-in Core | External Option | Notes |
 |----------|---------------|-----------------|-------|
+| Nintendo 3DS | Azahar | Azahar, Citra, Citra MMJ | New in v2.8.0. 64-bit devices only. Games must be decrypted. Alongside `.3ds`, `.cci`, `.cia`, `.cxi` and `.app`, the compressed dumps `.z3ds`, `.zcci` and `.zcxi` are recognised. No BIOS or firmware needed |
 | Original Xbox | None | hakuX | New in v2.6.0. No built-in core; the launch handoff to hakuX has not been confirmed on real hardware yet -- please report whether your games actually start. Needs an MCPX boot ROM, a flash BIOS, and a hard disk image (see [BIOS](BIOS)) |
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
 | Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |

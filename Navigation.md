@@ -31,7 +31,9 @@ Settings adapt to orientation: pinned section headers in portrait, a side rail i
 Your starting point, built to get you into a game without digging through your full library. Home is not one fixed presentation: pick between the carousel, an auto grid that fills itself from your library, and a custom grid you arrange yourself. See [Home Screen Layouts](Home-Screen-Layouts).
 
 ### Library
-The complete view of your games, organized by platform. Browse, filter, and manage everything synced from RomM.
+The complete view of your games, organized by platform. It opens on a grid of your platforms rather than every game at once, so a large library starts with a short list; pick a platform to browse, filter, and manage what is in it. Connected media libraries appear here too, alongside your consoles -- see [Media](Media).
+
+Search covers games and media together, so one query finds both.
 
 ### Collections
 Custom cross-platform groupings. Create themed lists (e.g., "RPGs to finish", "Co-op games") for quick access and batch downloads.

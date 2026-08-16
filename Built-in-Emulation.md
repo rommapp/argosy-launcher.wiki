@@ -51,7 +51,7 @@ When Argosy needs a core, it downloads the matching ARMv8 build from the Libretr
 
 ### ARMv7 (armeabi-v7a) -- experimental
 
-A 32-bit APK (`argosy-vX.Y.Z-arm32.apk`) is published alongside each release. Core availability is broader than the wiki previously suggested: every Libretro core Argosy ships works for ARMv7 on the upstream buildbot **except Dolphin (GameCube / Wii)**, which is 64-bit only. Launching a GameCube or Wii game on a 32-bit device will fail with "Core is not published for armeabi-v7a."
+A 32-bit APK (`argosy-vX.Y.Z-arm32.apk`) is published alongside each release. Core availability is broader than the wiki previously suggested: every Libretro core Argosy ships works for ARMv7 on the upstream buildbot **except Dolphin (GameCube / Wii) and Azahar (3DS)**, which are 64-bit only. Launching a GameCube, Wii, or 3DS game on a 32-bit device will fail with "Core is not published for armeabi-v7a."
 
 Caveats that keep this experimental:
 

@@ -30,7 +30,15 @@ The Theme section also covers the 2.0 additions:
 
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
 - **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
-- **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait. When it is on, **Reserved Height** sets how much to keep clear, 5% to 40% in 5% steps.
+- **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
+
+Opening Controller Grip gives it three settings:
+
+| Setting | What it does |
+|---------|--------------|
+| **Mode** | **Off** never shifts, **On** always shifts in portrait, and **Automatic** shifts only while one of your chosen controllers is connected |
+| **Controllers** | Which controllers **Automatic** watches for. Pick them from the ones your device has seen |
+| **Reserved Height** | How much to keep clear, 5% to 40% in 5% steps |
 
 Controller Grip only applies in portrait, and only on the device's own screen — a connected display or the dual-screen companion is never shifted.
 

@@ -52,6 +52,12 @@ Save Sync itself and its settings (below) are shared across every account on the
 
 If you're offline, changes queue locally and upload when the connection returns.
 
+## Save slots
+
+A game can carry more than one save. **Save As** in the save manager names a new slot and switches to it, and the slot list lets you move between them.
+
+A slot you create is kept from the moment you make it, before anything has been written into it, so the name stays in the list and your next save lands in it. Empty slots are local to the device -- there is nothing to sync until something is saved.
+
 ## Archival saves
 
 Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot — at which point it becomes part of normal cross-device sync.

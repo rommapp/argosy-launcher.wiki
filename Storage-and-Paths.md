@@ -41,6 +41,12 @@ Downloaded soundtracks — tracks fetched from the music browser, and soundtrack
 
 Deleting a game never removes its music by default. To delete downloaded soundtracks, either deselect them in the game's file picker, delete the Soundtrack category from **Storage > Games**, or choose "Delete game and soundtrack" when removing the whole game.
 
+## Media directory
+
+Downloaded films and shows are kept in Argosy's own app storage by default. **Settings > Media > Media Location** points them somewhere else -- an SD card is the usual reason. Media is stored apart from your games and does not follow the ROM path.
+
+Downloaded media counts toward the Storage hub the same way games do, so you can see what it is using and clear it from there. See [Media](Media).
+
 ## Scan for files
 
 **Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library — picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around. Changing a platform's ROM path rescans it for you, so you don't have to run this afterwards.

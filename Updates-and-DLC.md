@@ -28,6 +28,16 @@ Each platform can override any category: **Settings > Platforms > [Platform] > D
 
 Restart your emulator after adding content so it rescans the folder.
 
+## Combine Content (Switch)
+
+**Settings > Platforms > Nintendo Switch > Combine Content** switches the Switch folder to a flat layout: every game sits directly in the platform folder, and all updates and DLC pool into a single shared `extcontent/` beside them. Manuals, cheats and other extras stay in the game's own folder, and soundtracks still go to your Music folder.
+
+It is off by default and appears only when Eden is the platform's emulator. Files are not moved when you flip it -- games are converted as you launch them, and new downloads follow the layout straight away.
+
+Because Eden reads the whole shared folder at once, this pairs well with the intent-launch limitation below: everything is visible in Eden's own content manager, so you can pick what is active there.
+
+Turning it off asks whether to move games with updates or DLC back into their own folders. Decline and they stay flat -- nothing is lost either way.
+
 ## Download queue
 
 The Downloads section groups all transfers for one game into a single record with aggregate progress, plus a per-file breakdown underneath. Pause, resume, and cancel act on the whole group.

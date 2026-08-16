@@ -44,7 +44,7 @@ The D-pad moves within the section. The **shoulder buttons** switch sections, an
 
 ## Custom Grid
 
-A grid you arrange yourself, in pages of cells. A cell can hold a game, a collection, or an installed app, and a tile can be grown to cover more than one cell.
+A grid you arrange yourself, in pages of cells. A cell can hold a game, a collection, an installed app, or a piece of media, and a tile can be grown to cover more than one cell.
 
 ### Options
 
@@ -58,9 +58,11 @@ A grid you arrange yourself, in pages of cells. A cell can hold a game, a collec
 
 ### Filling a page
 
-Move the cursor to an empty cell and press **A** to open the **Add to Grid** picker. It has three tabs -- **Games**, **Collections**, **Apps** -- switched with the **shoulder buttons**. **Y** opens search, **A** places the entry on the cell you came from, **B** closes.
+Move the cursor to an empty cell and press **A** to open the **Add to Grid** picker. It has four tabs -- **Games**, **Collections**, **Apps**, **Media** -- switched with the **shoulder buttons**. **Y** opens search, **A** places the entry on the cell you came from, **B** closes.
 
 Only installed games are offered. A grid you curate is somewhere you reach for something to play rather than something to fetch.
+
+The **Media** tab appears once you have connected a media server, or on a device that can play a video file you already have. See [Media](Media).
 
 ### What a tile does
 
@@ -69,8 +71,32 @@ Pressing **A** on a filled tile depends on what it points at:
 - **Game** -- launches it.
 - **Collection** -- opens that collection.
 - **App** -- launches the app.
+- **Media** -- takes hold of the tile so it plays with sound. See below.
 
 A tile whose target has since been deleted stays where it is and shows as missing rather than quietly closing the gap on a page you arranged by hand.
+
+### Media tiles
+
+A media tile is at least two cells by two, and plays where it sits: silently, on a loop, as part of the page. Every media tile on the page you are looking at plays at once, and turning the page lets them go.
+
+You can point one at:
+
+- a single video or GIF on the device
+- a film from your media server
+- a show, played as **a random episode**, **in order**, **a chosen season**, or **episodes you pick**
+
+Pinned media is played from the device, not streamed, so anything you choose that is not already downloaded is fetched when you place it. The picker says so before you commit, and warns you with a total size when you have chosen more than a few. A tile set to walk a show only plays the episodes you actually hold, and loops back to the first of them at the end.
+
+Pressing **A** on a tile that is playing takes hold of it: sound comes on, and the D-pad belongs to the tile until you let go. On a tile with nothing on the device yet, **A** opens the title instead.
+
+- **A** pauses and resumes
+- **Left/Right** seek
+- **X** opens it in the full player, for anything from your library
+- **B** hands the grid back
+
+Where a tile had reached is remembered, so turning the page and coming back picks up where you left rather than starting again.
+
+**Select** and **Move or resize** still work as they do on any other tile, whether or not it is playing.
 
 ### Moving and resizing
 

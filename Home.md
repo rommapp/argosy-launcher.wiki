@@ -2,7 +2,7 @@
 
 Get set up in minutes. Access your entire game backup library on any Android device with a beautiful, familiar UI. Sync and share progress across all your devices.
 
-> **Documentation Version**: Synced with v2.6.3
+> **Documentation Version**: Synced with v2.8.0-beta.1
 
 ## Quick Start
 
@@ -18,6 +18,7 @@ Argosy is an Android launcher designed for emulation-focused handheld devices. I
 - Seamless integration with [RomM](https://github.com/rommapp/romm) for library management and cloud saves
 - Built-in emulation via Libretro cores, plus support for 60 external emulators
 - RetroAchievements integration with offline support
+- Optional [Jellyfin](Media) connection, putting your films and shows beside your games
 - Extensive customization: themes, layouts, controller mapping
 
 ## Requirements
