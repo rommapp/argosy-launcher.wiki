@@ -90,6 +90,8 @@ Most options apply immediately; a few only take effect after the game is relaunc
 
 Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
+PC-FX (Mednafen PC-FX), Philips CD-i (SAME CDi) and Atari Jaguar (Virtual Jaguar) were added in v2.8.0. As with every newly added libretro core, treat them as **unstable** until they have been through real-device testing, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+
 ## In-Game Status Bar
 
 A small status bar can sit over the game while you play. It is off by default and configured at the root of **Settings > Built-in Emulator**:

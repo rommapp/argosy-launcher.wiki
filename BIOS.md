@@ -60,6 +60,10 @@ BIOS is required for cores covering these platforms:
 - **Amiga**, **Amiga CD32**, **CDTV**
 - **Channel F**
 - **Pokemon mini**
+- **PC-FX**
+- **Philips CD-i**
+
+CD-i is the one platform whose core does not read the system root: SAME CDi looks for its romsets in `same_cdi/bios/` (`cdimono1.zip` required, `cdimono2.zip` and `cdibios.zip` optional). Argosy distributes them there for you.
 
 The per-platform BIOS page in Settings is the authoritative list of exactly which files each platform needs and whether you currently have them.
 

@@ -16,7 +16,7 @@ Open the in-game menu with the menu hotkey. **Save State** and **Load State** le
 
 ## Save state sync
 
-If RomM save sync is enabled, quick-slot and numbered-slot states sync to the server alongside battery saves, so you can resume on another device. Sync happens on exit; if you're offline, states queue locally and upload when the connection returns.
+If RomM save sync is enabled, quick-slot and numbered-slot states sync to the server alongside battery saves, so you can resume on another device. Sync happens on exit; if you're offline, states queue locally and upload when the connection returns. The newest quick save is also carried as the auto state, so your most recent moment travels with your saves rather than only the numbered slots.
 
 ## Restores and auto-resume
 
@@ -24,7 +24,11 @@ Restoring a save from the save manager always wins: the next launch loads exactl
 
 ## Deleting states
 
-Deleting a state from the in-game menu removes it on the device, and if save sync is on, the deletion is remembered so the state doesn't reappear on the next sync. Each numbered slot holds a single state; if more than one ever lands in the same slot, Argosy keeps the newest and clears the rest.
+Deleting a state from the in-game menu removes it on the device, and if save sync is on, the deletion is remembered so the state doesn't reappear on the next sync. Deleting a state removes the server's copy too, not just the one on this device. Each numbered slot holds a single state; if more than one ever lands in the same slot, Argosy keeps the newest and clears the rest.
+
+## Managing states from the second screen
+
+On a dual-screen device, a game's detail page carries a STATES tab on the lower screen: a grid of slots showing the screenshot each state was taken at, for the save channel currently in use. A on a slot opens a menu to copy that state into another slot, confirming first if that slot already holds one, or to delete it.
 
 ## RetroAchievements interaction
 
