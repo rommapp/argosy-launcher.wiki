@@ -27,6 +27,7 @@ The original home screen: one rail of covers per section, with the focused game 
 | **Push Neighbours** | On / Off | Whether the covers beside the focused one are pushed aside by it |
 | **Platform Badge** | On / Off | Show the platform badge on covers |
 | **Reverse Order** | On / Off | Reverse the reading order of the rail |
+| **3D Box Art** | On / Off | Draw games that have a spine as a box, and the rest as flat covers |
 
 Left/Right moves between games, Up/Down between platforms and sections.
 
@@ -39,6 +40,9 @@ A grid that fills itself from your library, one home section at a time. Nothing 
 | **Scroll Direction** | Vertical / Horizontal | Which way the grid scrolls |
 | **Columns** / **Rows** | 2-8 | How many lanes run across the axis you are *not* scrolling along. The row is labeled **Columns** when scrolling vertically and **Rows** when scrolling horizontally |
 | **Show Titles** | On / Off | Show the focused game's title above the grid |
+| **3D Box Art** | On / Off | Draw games that have a spine as a box, and the rest as flat covers |
+
+**3D Box Art** needs both a front cover and spine art, which comes from ScreenScraper box media. If no game in your library has spine art the row says so, since the toggle still turns on and still changes nothing. See [RomM Integration](RomM-Integration) for the scan settings that supply it.
 
 The D-pad moves within the section. The **shoulder buttons** switch sections, and so does pressing past the last lane on either side.
 
@@ -116,7 +120,10 @@ By touch: tap a cell to move the cursor there, tap again to act on it. Long-pres
 **Select** opens the menu for whatever the cursor is on:
 
 - **Move or resize**
+- **Change what it plays** -- offered on a media tile, to repoint it without rebuilding it.
 - **Remove from grid** -- takes the tile off the page. The game itself stays on the device.
+- **Make game queue**, **Set the active game** and **Finish/skip game** -- offered on a collection tile, to play it one game at a time.
+- **Backdrop for this page** and **Music for this page** -- see [Page backdrop and music](#page-backdrop-and-music).
 - **Delete Page** -- offered on any cell, since it acts on the page rather than the tile. The same action sits at the bottom of the Add to Grid picker.
 
 ### Pages
@@ -125,11 +132,31 @@ Dots below the grid show how many pages there are and which one you're on. The *
 
 The last position in the set is an **Add a page** stub; confirming there moves you onto a new page. The page becomes real once something is placed on it, unless **Keep Blank Pages** is on. The last remaining page cannot be deleted.
 
+### Page backdrop and music
+
+Each Custom Grid page carries its own backdrop and its own music, so a page of racing games can look and sound different from a page of RPGs. Both are set from the tile menu and both follow the page rather than its position, so reordering pages keeps each one's decoration with it.
+
+**Backdrop for this page** offers:
+
+| Choice | What it does |
+|--------|--------------|
+| **Artwork from a game** | Pick a game, then pick which of its artwork to use |
+| **A file on this device** | Any image you have |
+| **No backdrop** | Clears it |
+
+**Music for this page** offers:
+
+| Choice | What it does |
+|--------|--------------|
+| **Launcher music** | The global background music, same as everywhere else |
+| **This page's video** | The audio from a video tile on this page, if one is placed |
+| **Your soundtracks** | Any track from your soundtrack library |
+
 ## Options that depend on the layout
 
 Not every row on the Home Screen settings page applies to every layout:
 
-- **Background** and **Video Wallpaper** (game artwork, custom image, blur, saturation, opacity, playback delay, mute) only appear under **Carousel**. A grid fills the screen with covers, so there is nothing behind it for those rows to tune.
+- **Background** and **Video Wallpaper** (game artwork, custom image, blur, saturation, opacity, playback delay, mute) only appear under **Carousel**. An Auto Grid fills the screen with covers, so there is nothing behind it for those rows to tune. A Custom Grid page sets its backdrop per page instead, from the tile menu.
 - **Content > Installed Games Only** is hidden under **Custom Grid**, because you place every tile yourself and the picker already lists installed games only.
 
 See [Customization](Customization) for the background rows themselves.
