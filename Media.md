@@ -89,7 +89,7 @@ On a dual-screen handheld, video plays on one screen while the other stays usefu
 
 The controller stays with playback rather than following your browsing, so the shoulder buttons keep skipping through the film while the second screen is doing something else. The second screen takes touch.
 
-If the second screen sits untouched during playback it dims, and then goes dark, so it is not shining at you in a dark room. Touching it brings it back without pressing whatever was under your finger.
+If the second screen sits untouched during playback it dims to 40% after 30 seconds, and goes fully dark after a minute, so it is not shining at you in a dark room. Touching it brings it back without pressing whatever was under your finger.
 
 ## Privacy
 

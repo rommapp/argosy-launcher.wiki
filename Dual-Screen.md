@@ -37,7 +37,7 @@ Your [Jellyfin](Media) libraries appear on the lower screen's home beside your g
 
 Video opens on the larger of the two screens unless a game already holds it. While something plays, the other screen browses that library: a show lists its seasons and episodes and marks the one playing, so you can jump to a different episode without leaving what you are watching. Episodes otherwise continue on their own.
 
-The controller stays with playback rather than with the browsing, so skipping and pausing keep working while the second screen is on something else. That screen takes touch instead. Left idle during playback it dims and then goes dark, and a touch wakes it without acting on whatever it lands on.
+The controller stays with playback rather than with the browsing, so skipping and pausing keep working while the second screen is on something else. That screen takes touch instead. Left idle during playback it dims to 40% after 30 seconds and goes fully dark after a minute, and a touch wakes it without acting on whatever it lands on.
 
 ## Swapping displays
 
