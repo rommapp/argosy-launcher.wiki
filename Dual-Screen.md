@@ -7,6 +7,7 @@ Some emulation handhelds have a secondary display (a top screen, a companion min
 - **Library browsing** on the second screen while a game plays on the main screen — you can queue up your next game without pausing the current one.
 - **Game detail** view on the second screen for reference during play.
 - **The console's own second screen** for DS, DSi and 3DS games on the built-in emulator, touch included.
+- **Watching a film or show** on one screen while the other browses the library it came from.
 
 Behavior varies by handheld. Argosy detects available displays on startup and enables the matching features.
 
@@ -29,6 +30,14 @@ The lower screen currently runs the same home as a single-display device: it fol
 On top of that it adds the app bar along the bottom for launching installed apps. Collections and the library grid are reached from the nav drawer rather than from buttons on the screen itself.
 
 The companion home shows the same sections as the main screen — Continue, Picks, Favorites, Android, Steam, each platform, and your pinned collections — with a breadcrumb across the top for moving between them. The breadcrumb is not drawn under the custom grid, which navigates by page rather than by section.
+
+## Media on both screens
+
+Your [Jellyfin](Media) libraries appear on the lower screen's home beside your games, as a row for each library, and play from there the same way a game launches.
+
+Video opens on the larger of the two screens unless a game already holds it. While something plays, the other screen browses that library: a show lists its seasons and episodes and marks the one playing, so you can jump to a different episode without leaving what you are watching. Episodes otherwise continue on their own.
+
+The controller stays with playback rather than with the browsing, so skipping and pausing keep working while the second screen is on something else. That screen takes touch instead. Left idle during playback it dims and then goes dark, and a touch wakes it without acting on whatever it lands on.
 
 ## Swapping displays
 

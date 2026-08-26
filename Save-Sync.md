@@ -7,7 +7,7 @@ Argosy syncs your game saves to your [RomM](RomM-Integration) server so you can 
 - **Battery saves** (SRAM, game-internal saves)
 - **Quick save states** (from the quick-save hotkey)
 - **Numbered save states** (from the in-game menu)
-- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, Wii, Wii U, PS2, GameCube — format-specific handling)
+- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, Wii, Wii U, PS2, GameCube, Dreamcast — format-specific handling)
 
 Save state **thumbnails** do not sync.
 
@@ -26,6 +26,10 @@ When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory
 PS2 sync works with **folder-type** memory cards only. The default card most PS2 emulators create is a single `.ps2` file image, which Argosy cannot sync per-game — create a folder-type card in the emulator's card manager and assign it to Slot 1.
 
 **ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer.
+
+### Dreamcast VMU saves
+
+Dreamcast sync works through the **built-in emulator**, which gives each game its own memory card.
 
 ## Ownership across accounts
 

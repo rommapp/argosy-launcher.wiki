@@ -2,7 +2,7 @@
 
 Argosy can connect to a [Jellyfin](https://jellyfin.org) server and put your films and shows alongside your games -- on the home screen, in search, and in the library.
 
-Everything on this page is new in v2.8.0 and has had limited testing outside the developers' own servers. If something misbehaves, [report it](https://github.com/rommapp/argosy-launcher/issues).
+Media arrived in v2.8.0 and reached the second screen in v2.9.0. It has had limited testing outside the developers' own servers, so if something misbehaves, [report it](https://github.com/rommapp/argosy-launcher/issues).
 
 Media is entirely optional. Argosy works exactly as before if you never connect a server, and the media rows and tabs stay hidden until you do.
 
@@ -48,6 +48,10 @@ Playback uses Argosy's own player rather than handing off to another app.
 
 A capped tier is skipped when the file is already smaller than the cap, so a 720p file is not re-encoded to reach a 1080p ceiling.
 
+The setting is a starting point, not a lock. **Quality** in the player changes resolution, frame rate and bitrate for the title you are watching, without stopping playback. Only the combinations your server can actually produce are offered.
+
+**Prompt Before Leaving Player** (Settings > Media) asks you to confirm when you back out of something you are watching. It does not interrupt a title that ends on its own or a series that runs out of episodes.
+
 **Audio Language** and **Subtitles** pick which tracks are chosen first when a title carries more than one. **Burn In Image Subtitles** covers picture-based subtitle formats, which have to be drawn into the video rather than laid over it.
 
 ## Downloading
@@ -73,6 +77,19 @@ Media reaches the home screen three ways:
 - **Favourites** -- a favourited film or show sits in your favourites row with your games.
 
 You can also pin a title to the **Custom Grid**, where it can play in the tile itself. See [Home Screen Layouts](Home-Screen-Layouts).
+
+## On the second screen
+
+On a dual-screen handheld, video plays on one screen while the other stays useful. See [Dual-Screen](Dual-Screen) for how the two screens divide up in general.
+
+- Video opens on the larger of the two screens, unless a game is already running there, in which case it takes the other one.
+- While a film or show plays, the second screen browses the same library. For a show it lists seasons and episodes, marks the one playing, and starts any episode you pick without going back to the detail page.
+- Episodes of a show play one after another on their own. You can jump around from the second screen at any point instead of waiting.
+- Swapping which screen leads carries the video with it.
+
+The controller stays with playback rather than following your browsing, so the shoulder buttons keep skipping through the film while the second screen is doing something else. The second screen takes touch.
+
+If the second screen sits untouched during playback it dims, and then goes dark, so it is not shining at you in a dark room. Touching it brings it back without pressing whatever was under your finger.
 
 ## Privacy
 
