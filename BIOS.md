@@ -6,6 +6,8 @@ Some platforms need proprietary BIOS files to boot. Argosy syncs BIOS from your 
 
 When you sync your library, RomM returns firmware metadata (filename, size, hash) for each platform alongside the game list. Argosy uses that metadata to show which BIOS files are available for your platforms and lets you download them on demand.
 
+Every platform your server holds firmware for is listed, including platforms you have turned game sync off for. Bulk download still covers only the platforms you sync; anything else is offered rather than fetched, so a large library you keep untracked does not pull its BIOS unasked.
+
 ## Downloading BIOS
 
 Go to **Settings > BIOS Files**. You'll see:
@@ -30,15 +32,25 @@ Original Xbox needs three files, and all three are required before a game will b
 
 | File | What it is |
 |------|------------|
-| `mcpx.bin` | Xbox MCPX boot ROM |
-| `flash.bin` | Xbox flash ROM / BIOS |
-| `hdd.img` | Xbox hard disk image |
+| `Complex_4627.bin` | Flash ROM / BIOS. Also ships as `Complex_4627v1.03.bin` |
+| `mcpx_1.0.bin` | Xbox MCPX boot ROM |
+| `xbox_hdd.qcow2` | Xbox hard disk image. Any compatible 8GB prebuilt image also works |
+
+A retail Xbox BIOS will not boot games here. hakuX inherits xemu's unimplemented DRM handling, which is why the modified Complex 4627 build is the one to use.
 
 They appear in Settings > BIOS Files under the Xbox platform and download from RomM like any other firmware.
 
 **Distribute cannot reach hakuX.** hakuX imports its system files through its own setup wizard and keeps them in private storage, so Argosy has no folder to place them in and the Distribute button will not reach it.
 
 Copy them out instead: open **Settings > Platforms > Xbox**, choose **Copy to...**, and pick a folder you can browse to. Then run hakuX's setup wizard and select each file from that folder in turn. The wizard renames them as it imports, so the names above only matter on the Argosy side.
+
+## PS3 (aPS3e)
+
+PS3 needs one file, `PS3UPDAT.PUP`, the system software update Sony publishes. Commercial games will not run without it.
+
+It appears in Settings > BIOS Files under the PS3 platform and downloads from RomM like any other firmware.
+
+**Distribute cannot reach aPS3e either.** The emulator unpacks the update into its own storage rather than reading the file where it sits, so it has to be imported from inside aPS3e. Set a BIOS download location you can browse to, then use aPS3e's firmware installer and select the file from there.
 
 ## Where BIOS is stored
 

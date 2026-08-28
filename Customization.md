@@ -28,6 +28,7 @@ The Theme section also covers the 2.0 additions:
 
 **Settings > Interface** exposes:
 
+- **Language** — English, French, Spanish, German, Simplified Chinese, Traditional Chinese, Russian and Hindi. See [Languages](#languages) below.
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
 - **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
@@ -43,6 +44,14 @@ Opening Controller Grip gives it three settings:
 Controller Grip only applies in portrait, and only on the device's own screen — a connected display or the dual-screen companion is never shifted.
 
 **Settings > Interface > Library > Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
+
+## Languages
+
+Argosy is available in English, French, Spanish, German, Simplified Chinese, Traditional Chinese, Russian and Hindi. Pick one under **Settings > Interface > Language**. Argosy follows your device language by default.
+
+The non-English translations are machine-produced and have not been reviewed by native speakers. Expect some awkward phrasing, and corrections are genuinely welcome: the language files live in `app/src/main/res/values-<code>/` and a pull request changing a line of one is a completely reasonable first contribution. Requests for languages not listed here are welcome as issues.
+
+A few things stay in English on purpose. Core options for the built-in emulator come from the emulator cores themselves, and platform, emulator and core names are identifiers rather than labels, so translating them would break the settings they belong to.
 
 ## Home screen
 

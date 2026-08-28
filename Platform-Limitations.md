@@ -36,7 +36,8 @@ Argosy can auto-distribute BIOS files to supported emulators from Settings > BIO
 - Dolphin, PPSSPP, 3DS emulators (no BIOS needed)
 - Arcade emulators (ROM-specific)
 - Xbox 360 (XenDroid, AX360E) -- no BIOS needed
-- Original Xbox (hakuX) -- BIOS is required but cannot be distributed to it; copy the files to a folder yourself and point hakuX's setup wizard at that folder (see [BIOS](BIOS))
+- Original Xbox (hakuX) -- BIOS is required but cannot be distributed to it; copy the files to a folder yourself and point hakuX's setup wizard at that folder (see [BIOS](BIOS)). Saves do not sync, because hakuX keeps them inside the hard disk image rather than as files on the device (see [Save Sync](Save-Sync))
+- PS3 (aPS3e) -- needs `PS3UPDAT.PUP` firmware, imported through the emulator's own installer (see [BIOS](BIOS))
 
 ## Built-in Emulator Limitations
 

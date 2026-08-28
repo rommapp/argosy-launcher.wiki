@@ -7,7 +7,7 @@ Argosy syncs your game saves to your [RomM](RomM-Integration) server so you can 
 - **Battery saves** (SRAM, game-internal saves)
 - **Quick save states** (from the quick-save hotkey)
 - **Numbered save states** (from the in-game menu)
-- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, Wii, Wii U, PS2, GameCube, Dreamcast — format-specific handling)
+- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, PS3, Wii, Wii U, PS2, Xbox 360, GameCube, Dreamcast — format-specific handling)
 
 Save state **thumbnails** do not sync.
 
@@ -30,6 +30,10 @@ PS2 sync works with **folder-type** memory cards only. The default card most PS2
 ### Dreamcast VMU saves
 
 Dreamcast sync works through the **built-in emulator**, which gives each game its own memory card.
+
+### Original Xbox saves
+
+Original Xbox saves do not sync. hakuX writes them inside the Xbox hard disk image you supply, rather than to files on the device, so there is no per-game save for Argosy to read or upload. Games still save normally and your progress is kept in that disk image; back the image up yourself if you want a copy. Xbox 360 is unaffected and syncs normally.
 
 ## Ownership across accounts
 
