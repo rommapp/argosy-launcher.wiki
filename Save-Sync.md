@@ -27,6 +27,10 @@ PS2 sync works with **folder-type** memory cards only. The default card most PS2
 
 **ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer.
 
+### Core companion files
+
+Some cores keep more than one file per game: Game Boy, Game Boy Color and SNES clock data, Sega CD and Saturn backup RAM, PlayStation memory cards, DS saves and arcade NVRAM. Argosy syncs those with the save as one unit for the built-in emulator and RetroArch.
+
 ### Dreamcast VMU saves
 
 Dreamcast sync works through the **built-in emulator**, which gives each game its own memory card.
