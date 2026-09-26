@@ -80,7 +80,7 @@ You can also pin a title to the **Custom Grid**, where it can play in the tile i
 
 ## On the second screen
 
-On a dual-screen handheld, video plays on one screen while the other stays useful. See [Dual-Screen](Dual-Screen) for how the two screens divide up in general.
+On a dual-screen handheld, video plays on one screen while the other stays useful. See [Multi-Screen](Dual-Screen) for how screens divide up in general.
 
 - Video opens on the larger of the two screens, unless a game is already running there, in which case it takes the other one.
 - While a film or show plays, the second screen browses the same library. For a show it lists seasons and episodes, marks the one playing, and starts any episode you pick without going back to the detail page.

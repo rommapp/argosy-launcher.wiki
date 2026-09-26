@@ -12,7 +12,7 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 
 ## Accent and secondary color
 
-**Settings > Theme > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live.
+**Settings > Theme > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live, lifted where needed so they stay readable in both light and dark themes.
 
 **Settings > Theme > Accent Color Footer** tints the footer hint bar with your accent color.
 
@@ -32,6 +32,8 @@ The Theme section also covers the 2.0 additions:
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
 - **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
+- **Status Bar** — show or hide the **Clock**, **Battery** and **Network** indicators.
+- **Presentation** — how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
 
 Opening Controller Grip gives it three settings:
 

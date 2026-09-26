@@ -6,7 +6,7 @@ Variants are distinct from modern multi-file systems (DLC, mods via a store). Th
 
 ## Regional versions from RomM
 
-When your RomM server has the same game as separate regional releases (RomM matches them as sibling roms), Argosy consolidates them into a single library entry instead of showing duplicates. Every region is accepted and no region is preferred by default; set an order under Settings > RomM > Sync Settings > Metadata Filters to decide which release fronts the entry. The others remain available as versions in the picker, each with its own save channel so progress doesn't cross regions. Libraries that synced the regions as separate games before are merged automatically on the next sync.
+When your RomM server has the same game as separate regional releases (RomM matches them as sibling roms), each release is its own game in your library rather than a variant of one entry. Use the Library's **Region** filter to show the regions you want. Variants cover the versions inside a single RomM rom: revisions, hacks, translations, and extra files RomM lists for it.
 
 ## How Argosy resolves a variant at launch
 

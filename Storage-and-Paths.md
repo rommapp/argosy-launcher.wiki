@@ -8,7 +8,9 @@ Argosy can download gigabytes of games, saves, and emulator data. This page cove
 
 Changing the global path applies to new downloads and to platforms that don't have their own override.
 
-Single-file games download as a flat file in the platform folder. A game gets its own subfolder the first time it gains an extra file (an update, DLC, a manual); extra files inside it mirror their folder layout on the RomM server. See [Updates and DLC](Updates-and-DLC).
+Single-file games download as a flat file in the platform folder. A game with several files gets its own folder that keeps the layout it has on the RomM server. **Name Folders After the ROM** in **Settings > Storage** names that folder after the game's main ROM file, extension included, so other frontends recognise it; it applies to new downloads. See [Updates and DLC](Updates-and-DLC).
+
+Every custom folder -- the ROM paths, image cache, music location and BIOS folder -- has a reset button that returns it to Argosy's default.
 
 ## Per-platform ROM path
 

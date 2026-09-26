@@ -57,7 +57,7 @@ Save Sync itself and its settings (below) are shared across every account on the
 - **On game exit** — the current save is uploaded to RomM.
 - **On game launch** — Argosy checks for a newer save on RomM and pulls it if found.
 - **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
-- **Manual** — **Settings > Saves > Save Caches** lists saves waiting to upload with a button to sync them now.
+- **Manual** — the **Save Sync** screen (in the menu, or **Settings > Saves > Manage Save Sync**) lists your games' saves with a button to sync now.
 - **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
 - **Switching emulators** — if you launch a game in a different emulator than last time, Argosy migrates your latest save to the new emulator's configured path before the game starts.
 - **Manual save selection is respected** — if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.
@@ -79,6 +79,8 @@ Saves uploaded from older clients (before slot-based syncing) appear in the save
 When the server supports it (RomM 4.9 and newer), Argosy uses the server's per-device sync state to decide whether your local save is the latest version, the server's is, or there's a real conflict — the launcher only prompts you when the two clearly disagree. Older RomM servers skip the pre-launch check; background sync reconciles after each session instead.
 
 When a conflict prompt does appear, you pick the winning save directly from the list of candidates rather than a blind keep/overwrite choice.
+
+The **Save Sync** screen shows one card per game with every save slot for that game on it. Conflicts stay in their own list at the top until you resolve them.
 
 ### RetroAchievements hardcore conflict
 

@@ -20,7 +20,7 @@
 - [QuayPass](QuayPass)
 - [Netplay](Netplay)
 - [Steam Integration](Steam-Integration)
-- [Dual-Screen](Dual-Screen)
+- [Multi-Screen](Dual-Screen)
 - [BIOS](BIOS)
 
 **Built-in Emulator**

@@ -28,11 +28,11 @@ Deleting a state from the in-game menu removes it on the device, and if save syn
 
 ## Managing states from the second screen
 
-On a dual-screen device, a game's detail page carries a STATES tab on the lower screen: a grid of slots showing the screenshot each state was taken at, for the save channel currently in use. A on a slot opens a menu to copy that state into another slot, confirming first if that slot already holds one, or to delete it.
+On a multi-screen setup, the in-game dashboard on the other screen shows the game's recent states with their screenshots, and has a **Save State** button. Tap a state twice to load it. See [Multi-Screen](Dual-Screen#during-play).
 
 ## RetroAchievements interaction
 
-Hardcore mode requires a clean run, so **Quick Save**, **Quick Load**, and **Manage States** are removed from the in-game menu entirely rather than just blocked when selected. On a dual-screen device, the companion screen's quick save/load shortcuts are hidden the same way during a hardcore session. Casual mode has no restriction.
+Hardcore mode requires a clean run, so **Quick Save**, **Quick Load**, and **Manage States** are removed from the in-game menu entirely rather than just blocked when selected. On a multi-screen setup, the in-game dashboard's state actions are hidden the same way during a hardcore session. Casual mode has no restriction.
 
 ## Netplay interaction
 

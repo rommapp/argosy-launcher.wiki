@@ -28,13 +28,13 @@ Argosy syncs your library metadata from RomM. Games appear in your Library but a
 
 Resync manually from **Settings > RomM > Sync Library** if your RomM library changes.
 
-**Regional releases**: when your RomM library has the same game in multiple regions (RomM sibling roms), sync consolidates them into one library entry. By default every region is accepted and none is preferred; an ordered region list (Settings > RomM > Sync Settings) picks which copy represents the game once you set one. Every region stays available as a version you can pick from the game's variant picker. Games you've already downloaded are never swapped out from under you. See [Variants](Variants). The region list and its exclude filters are per RomM account; which platforms sync at all (Platform Filters) is shared by every account on the device.
+**Regional releases**: when your RomM library has the same game in several regions (RomM sibling roms), each region is its own game in your library. Narrow the list with the **Region** filter in the Library. **Settings > RomM > Sync Settings > Metadata Filters** can include or exclude regions from sync; these filters are per RomM account, while which platforms sync at all (Platform Filters) is shared by every account on the device. Libraries that an earlier version merged are split on the first sync after updating, and downloaded files, saves and play history move to the copy they belong to.
 
 **Platform handling**: local and RomM Android games merge into a single Android platform, and FBNeo and MAME arcade folders appear as separate platforms with their own cores and BIOS handling.
 
 ## Artwork and media
 
-- **3D box art**: if your RomM scans include ScreenScraper box media (enable box2d_back and box2d_side in scan settings, then re-scan), game details and the dual-screen showcase render a rotating 3D box. A **Cache 3D Box Art** toggle lives in **Settings > RomM > Sync Settings**.
+- **3D box art**: if your RomM scans include ScreenScraper box media (enable box2d_back and box2d_side in scan settings, then re-scan), game details render a rotating 3D box. A **Cache 3D Box Art** toggle lives in **Settings > RomM > Sync Settings**.
 - **Screenshot uploads**: screenshots taken during play upload to your RomM gallery automatically on RomM 5.0+. Disable in **Settings > RomM > Sync Settings** if unwanted.
 - **Custom cover art**: from a game's details you can search **SteamGridDB** for alternative cover art and set a per-game override, replacing whatever art RomM provided.
 

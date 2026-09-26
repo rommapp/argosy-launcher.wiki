@@ -30,7 +30,7 @@ Argosy picks an emulator based on your platform settings. To override it for a s
 
 - **Emulator** and **Core**: override the platform assignment for this game.
 - **Save Path**: where this game's save files live (file-based emulators only).
-- **Display Target**: which screen the game launches on (dual-screen devices only).
+- **Display Target**: which screen the game launches on (devices with more than one screen).
 - **File Extension**: preferred file type when a game has multiple formats.
 - A shortcut to the platform's full settings page.
 
@@ -48,9 +48,13 @@ Multi-disc games are a separate case and don't show a picker at launch: Argosy r
 
 To host or join a session with a friend, see the [Netplay](Netplay) page. Netplay is only supported for certain cores on the [Built-in Emulator](Built-in-Emulation).
 
-## Dual-screen devices
+## Manuals and walkthroughs
 
-On supported handhelds with a secondary display, you can pin a game to the second screen from its detail page. See [Dual-Screen](Dual-Screen).
+If RomM has a manual or walkthrough for a game, it downloads with the game and opens in a page-turning reader from the game's detail page. Manuals show as two-page spreads you can swipe through and pinch to zoom. In a walkthrough, long-press a passage to highlight it and tap the bookmark to change its colour. Your place and highlights are remembered across devices.
+
+## Multiple screens
+
+On a device with more than one screen, **Display Target** picks which screen a game opens on, per platform or per game. See [Multi-Screen](Dual-Screen).
 
 ## In-game (built-in emulator)
 
@@ -67,7 +71,8 @@ The in-game menu includes:
 - [Cheats](Cheats) (where supported)
 - Settings (video, audio, input, overrides)
 - Netplay controls (open session, manage connection)
-- Exit
+- **View Manual** and **View Walkthrough**, and on wide screens **Walkthrough Beside Game**, which moves the game over and keeps the walkthrough open next to it while you play
+- Quit Game
 
 ## In-game (external emulators)
 

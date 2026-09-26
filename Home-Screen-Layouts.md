@@ -10,7 +10,7 @@ Everything on this page is new in v2.6.0 and has had limited testing on hardware
 
 Two things worth knowing before you start:
 
-- There is one layout setting, not one per screen. On a dual-screen handheld both the main and the companion home use whichever layout you pick. See [Dual-Screen](Dual-Screen).
+- There is one layout setting, not one per screen. On a multi-screen setup, Home follows whichever layout you pick on whichever screen holds the controls. See [Multi-Screen](Dual-Screen).
 - Each layout keeps its own options. Switching to Auto Grid and back to Carousel does not discard how you had the carousel set up.
 
 The rows underneath the selector change with the layout, so you only ever see the options that apply to the one you're using.
