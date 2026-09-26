@@ -1,6 +1,6 @@
 # Variants
 
-Many retro games exist in multiple versions — region releases (USA, Japan, Europe), revisions (rev 1, rev 2), hacks, translations, or multi-disc sets. Argosy tracks these as **variants** of a single logical game, and lets you pick which one to actually launch.
+Many retro games exist in multiple versions — revisions (rev 1, rev 2), hacks, translations, or multi-disc sets. When these sit inside one RomM rom, Argosy tracks them as **variants** of a single game and lets you pick which one to launch. Regional releases that RomM stores as separate roms are no longer merged: each is its own game (see below).
 
 Variants are distinct from modern multi-file systems (DLC, mods via a store). This page is about older platforms where a game may just have multiple ROMs sitting in the same folder.
 
@@ -14,7 +14,7 @@ When you launch a game, Argosy picks a file using this order:
 
 1. **Pinned variant** — if you've chosen a default variant for this game, use it.
 2. **Last played variant** — otherwise, use whatever you played last.
-3. **Primary file** — fall back to the canonical ROM (typically the USA release, or the first file Argosy matched).
+3. **Primary file** — fall back to the rom's main file.
 
 This means the common "just press A, play the thing I played yesterday" flow keeps working without prompting.
 
