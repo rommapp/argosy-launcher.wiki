@@ -54,7 +54,8 @@ A grid you arrange yourself, in pages of cells. A cell can hold a game, a collec
 
 | Option | Values | What it does |
 |--------|--------|--------------|
-| **Cells across** | 2-8 | How many cells run across a page's short side. The count along the other side follows the shape of the display, so a page keeps its proportions on a tall handheld and a wide TV |
+| **Columns** | a number, ∞ or <-∞-> | A number fixes how many columns a page has. ∞ fits as many as the display holds at the size the other axis sets. <-∞-> turns the grid into one long strip that scrolls sideways instead of paging |
+| **Rows** | a number, ∞ or <-∞-> | The same choices for rows. <-∞-> scrolls up and down. Only one axis can scroll at a time |
 | **Show Blank Slots** | On / Off | Outline the cells nothing sits on |
 | **Auto-fit Cells** | On / Off | Move or shrink tiles a placement lands on, instead of refusing it |
 | **Keep Blank Pages** | On / Off | An added page stays even while it holds nothing |
@@ -125,6 +126,7 @@ By touch: tap a cell to move the cursor there, tap again to act on it. Long-pres
 - **Make game queue**, **Set the active game** and **Finish/skip game** -- offered on a collection tile, to play it one game at a time.
 - **Backdrop for this page** and **Music for this page** -- see [Page backdrop and music](#page-backdrop-and-music).
 - **Delete Page** -- offered on any cell, since it acts on the page rather than the tile. The same action sits at the bottom of the Add to Grid picker.
+- **Hidden tiles** -- offered when a smaller grid left tiles with nowhere to sit. Argosy keeps those tiles instead of deleting them, and a "hidden" count shows on the grid. Pick one from the list to place it back on the page.
 
 ### Pages
 

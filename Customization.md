@@ -45,7 +45,13 @@ Opening Controller Grip gives it three settings:
 
 Controller Grip only applies in portrait, and only on the device's own screen — a connected display or the dual-screen companion is never shifted.
 
-**Settings > Interface > Library > Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
+## Library
+
+**Settings > Interface > Library**:
+
+- **Layout** — Grid or List. List shows one row per game with its cover on the right, play time against HowLongToBeat, achievements, friends playing, save and download state, and a footer with platform, year, genre and ratings. Collections use the same rows.
+- **Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
+- **Default Region** and **Default Players** — the filters the Library opens with.
 
 ## Languages
 

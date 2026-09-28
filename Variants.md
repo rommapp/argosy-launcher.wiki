@@ -1,12 +1,29 @@
 # Variants
 
-Many retro games exist in multiple versions — revisions (rev 1, rev 2), hacks, translations, or multi-disc sets. When these sit inside one RomM rom, Argosy tracks them as **variants** of a single game and lets you pick which one to launch. Regional releases that RomM stores as separate roms are no longer merged: each is its own game (see below).
+Many retro games exist in multiple versions: regional releases, revisions (rev 1, rev 2), translations, demos, prototypes, or multi-disc sets. Argosy shows each game once in your library and lets you choose which copy you play.
 
-Variants are distinct from modern multi-file systems (DLC, mods via a store). This page is about older platforms where a game may just have multiple ROMs sitting in the same folder.
+Variants are distinct from modern multi-file systems (DLC, mods via a store). This page is about older platforms where a game may just have multiple ROMs.
 
-## Regional versions from RomM
+## Copies of one game on RomM
 
-When your RomM server has the same game as separate regional releases (RomM matches them as sibling roms), each release is its own game in your library rather than a variant of one entry. Use the Library's **Region** filter to show the regions you want. Variants cover the versions inside a single RomM rom: revisions, hacks, translations, and extra files RomM lists for it.
+When your RomM server has the same game as separate roms, such as the USA, Europe and Japan releases, Argosy groups them into one Library entry. Two roms belong together when RomM matched them to the same game on the same platform. Translations, demos and prototypes join the group the same way.
+
+- **Choosing a copy.** Downloading a grouped game opens a picker listing every copy with its region. The copy you pick becomes the game's **Active Variant** and downloads.
+- **Switching later.** Hold **A** on the game in the Library, or open **Active Variant** from the game's options in Game Details. The Library entry, Game Details and the other screen all follow the change.
+- **Saves stay apart.** Each copy keeps its own saves and states, on the device and on RomM. Switching the Active Variant never mixes one copy's save into another.
+- **Which copy shows first.** Before you have chosen, Argosy shows the copy marked as the main version in RomM. Without one, it picks a full release over a translation or prototype, then the region highest in **Settings > RomM > Sync Settings > Region Priority**.
+
+Your choice is kept on this device only. Another device signed in to the same RomM account keeps its own choice.
+
+A romhack stays its own Library entry even when RomM matched it to the same game. Argosy treats a rom as a hack when it carries a "Hack" or "patched-" tag in RomM.
+
+## Hack and mod folders
+
+Files in a platform's `hack` and `mod` folders are patch files (IPS, BPS, xdelta and similar) meant to be applied to a game, not games you can launch. Argosy never launches them. Keep only the raw patch files in those folders. A patched game you want to play belongs in the platform's normal ROM folder, where it shows up as its own game.
+
+## Versions inside one RomM rom
+
+Variants also cover the versions that sit inside a single RomM rom: revisions, translations, and extra files RomM lists for it. The rest of this page is about those.
 
 ## How Argosy resolves a variant at launch
 
