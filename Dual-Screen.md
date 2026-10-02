@@ -38,6 +38,8 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 - **Cover Art** — the cover, or the title only.
 - **Stats** — which details appear: developer, release year, players, genre, ratings, difficulty, play time, time to beat, achievements, and friends playing.
 
+The presentation screen follows Home, Library and Collections, showing the focused game or collection. On the **Save Sync** screen it shows the highlighted game's play history instead: a calendar with the days you saved, when in the week you usually play, and how much you've played it on each device.
+
 ## Choosing where games and apps open
 
 **Display Target** sets which screen a game opens on: Default, Primary Screen, Presentation Screen, or App Screen. Set it per platform in platform settings, or per game from the game's options on its detail page or the Home game menu.

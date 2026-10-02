@@ -17,6 +17,7 @@ Sync quality depends on the emulator:
 
 - **Built-in emulator** — full sync support.
 - **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
+- **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
 - **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
 
 ### PS2 folder memory cards
@@ -52,14 +53,16 @@ Save Sync itself and its settings (below) are shared across every account on the
 - **On (default)** — Argosy manages and enforces save files through its own save cache. This is the right mode when Argosy is your primary launcher.
 - **Off** — Argosy stops enforcing its cache and instead detects and syncs save files **in place**, wherever they are written. Turn it off if you want to use Argosy purely as a downloader and save manager while you launch and play from a different frontend.
 
+Either way, Argosy backs up the save on disk before it writes over it, and cancels the write if the backup fails.
+
 ## When sync runs
 
 - **On game exit** — the current save is uploaded to RomM.
-- **On game launch** — Argosy checks for a newer save on RomM and pulls it if found.
+- **On game launch** — Argosy first compares the save on disk with your active version. With Secure Saves on, a save changed outside Argosy is backed up and your active version is put back; with it off, the save on disk becomes your new version. Then Argosy asks RomM for a newer save and pulls it if found.
 - **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
 - **Manual** — the **Save Sync** screen (in the menu, or **Settings > Saves > Manage Save Sync**) lists your games' saves with a button to sync now.
 - **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
-- **Switching emulators** — if you launch a game in a different emulator than last time, Argosy migrates your latest save to the new emulator's configured path before the game starts.
+- **Switching emulators** — if the emulator you launch with has no save for the game, Argosy places your active version at that emulator's save path before the game starts.
 - **Manual save selection is respected** — if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.
 
 If you're offline, changes queue locally and upload when the connection returns.

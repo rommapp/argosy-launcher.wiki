@@ -41,6 +41,8 @@ A single game can override the platform's save path: open the game's details and
 
 Downloaded soundtracks — tracks fetched from the music browser, and soundtrack files included in multi-file ROM downloads — are stored in the device's public Music folder as `Music/RomM/<Platform>/<Game>/NN - Title.ext`, where other music apps can see them.
 
+Deleting a game's download keeps every save and save state that exists only on this device. Versions RomM already holds are removed from the cache and come back when you download the game again.
+
 Deleting a game never removes its music by default. To delete downloaded soundtracks, either deselect them in the game's file picker, delete the Soundtrack category from **Storage > Games**, or choose "Delete game and soundtrack" when removing the whole game.
 
 ## Media directory

@@ -78,6 +78,8 @@ The in-game menu includes:
 
 Argosy launches the game, but the emulator handles controls and menus from there. Argosy detects when the emulator exits and returns to the library.
 
+**Settings > Emulators > Close Emulator When Returning to Argosy** closes the emulator once its save has synced, so it doesn't keep running in the background. It is off by default, because progress you haven't saved in the emulator is lost when it closes.
+
 ## After playing
 
 Saves sync to RomM automatically when you exit, if [Save Sync](Save-Sync) is enabled. If you're offline, saves queue locally and upload when the connection returns.

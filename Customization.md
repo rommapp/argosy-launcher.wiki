@@ -34,6 +34,7 @@ The Theme section also covers the 2.0 additions:
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
 - **Status Bar** — show or hide the **Clock**, **Battery** and **Network** indicators.
 - **Presentation** — how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
+- **Lock Screen Art** — while Argosy is your home app, the lock screen shows a mosaic of your library, or the game you left running. It replaces your lock screen wallpaper for good.
 
 Opening Controller Grip gives it three settings:
 
@@ -92,6 +93,14 @@ A few things stay in English on purpose. Core options for the built-in emulator 
 Each event is set to one of four sources: **Default** (the built-in tone), **RomM Music** (a short clip from your server's music library — RomM 5.0+ only, hidden on older servers), **Custom File** (any local audio file), or **Silent**. Rows with a RomM track assigned show the track name with its platform and game.
 
 With a sound row focused, press **X** to sample the assigned sound and **Y** to reset it to the default. When browsing RomM music for a sound, results are filtered to short clips; the maximum duration is adjustable in the filter menu (1–5 seconds, default 3).
+
+## Haptics
+
+**Settings > Navigation > Feedback** turns haptic feedback on or off and sets its strength. Argosy plays the device's own click and thud effects rather than timed buzzes, with a distinct feel for opening, going back, toggling, hitting the end of a list, downloads, launching a game and errors.
+
+## Music player
+
+The quick panel's **Music** page is a player for your RomM playlists and game soundtracks. Pick a playlist or a game's soundtrack, and the track list stays beside the controls. On RomM 5.1 and newer, the page may ask you to sign in again before server playlists appear.
 
 ## Background music
 

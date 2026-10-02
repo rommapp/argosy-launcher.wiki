@@ -11,15 +11,20 @@ Argosy is designed for controllers. Touch works but isn't the focus.
 | B | Back / Cancel |
 | X / Y | Quick actions (context-dependent) |
 | Start | Options / Context menu |
-| Shoulders | Tab or section navigation |
+| LB / RB | Switch pages through the floating nav bar |
+| LT / RT | Switch tabs within a screen |
 
 The guide bar at the bottom shows available actions for the current screen and tucks away when there's nothing useful to say.
 
-In settings and menus, multi-option rows cycle with **Left/Right**, and **A** opens a full picker listing every option. **L3** opens the quick menu (search, random, recents); **R3** opens quick settings (brightness, volume, theme, and device toggles).
+In settings and menus, multi-option rows cycle with **Left/Right**, and **A** opens a full picker listing every option. **L3** opens the quick menu (search, random, recents); **R3** opens the quick panel. Holding **Back** opens the quick panel too.
 
 ## Getting Around
 
-Use the **sidebar** to switch between sections; it shows your profile and, when connected to Argosy Social, per-friend actions. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
+**LB/RB** move between pages through a floating nav bar that appears while you switch and hides again. Choose and order its pages, Downloads included, in **Settings > Navigation > Nav Bar Pages**. The same section lets you assign spare buttons, such as M1/M2, to **Open Navigation** and **Open Quick Panel**.
+
+The **quick panel** has a page rail: Friends, Quick (brightness, volume, theme and device toggles), Screens, Performance and Music. Your friends list lives on its Friends page; **A** opens a friend's profile and **Y** marks a favorite.
+
+Use the **sidebar** to switch between sections; it shows your profile. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
 
 If you're already at the leftmost UI boundary, pressing **Left** also opens the sidebar.
 
@@ -32,6 +37,8 @@ Your starting point, built to get you into a game without digging through your f
 
 ### Library
 The complete view of your games, organized by platform. It opens on a grid of your platforms rather than every game at once, so a large library starts with a short list; pick a platform to browse, filter, and manage what is in it. The filter tabs (source, platform, genre, region, players, series) scroll sideways, and filters combine: several regions or genres match any of them, while different categories must all match. Connected media libraries appear here too, alongside your consoles -- see [Media](Media).
+
+Inside a platform, the triggers switch to the previous or next platform, and an A-Z rail on the side jumps to a letter.
 
 Search covers games and media together, so one query finds both.
 
