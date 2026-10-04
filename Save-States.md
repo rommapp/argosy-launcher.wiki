@@ -22,6 +22,8 @@ If RomM save sync is enabled, quick-slot and numbered-slot states sync to the se
 
 Restoring a save from the save manager always wins: the next launch loads exactly what you restored, and any lingering auto-resume state that would override it is cleared. Auto-resume only applies when you haven't made an explicit choice.
 
+A newer save from another device wins too. When a launch downloads a save that is newer than this device's auto-resume state, Argosy clears the older state, so the game boots on the downloaded save instead of resuming from before it. Turn off **Prefer Newer Server Save** (Built-in Emulator > Saving, or per platform) to keep resuming the local state.
+
 ## Deleting states
 
 Deleting a state from the in-game menu removes it on the device, and if save sync is on, the deletion is remembered so the state doesn't reappear on the next sync. Deleting a state removes the server's copy too, not just the one on this device. Each numbered slot holds a single state; if more than one ever lands in the same slot, Argosy keeps the newest and clears the rest.

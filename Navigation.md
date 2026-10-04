@@ -22,6 +22,8 @@ In settings and menus, multi-option rows cycle with **Left/Right**, and **A** op
 
 **LB/RB** move between pages through a floating nav bar that appears while you switch and hides again. Choose and order its pages, Downloads included, in **Settings > Navigation > Nav Bar Pages**. The same section lets you assign spare buttons, such as M1/M2, to **Open Navigation** and **Open Quick Panel**.
 
+Prefer the older controls? Turn off **Quick Navigation** in **Settings > Controls**. With it off there is no floating nav bar: LB/RB switch platforms and tabs, and LT/RT jump between letters, as they did before the nav bar.
+
 The **quick panel** has a page rail: Friends, Quick (brightness, volume, theme and device toggles), Screens, Performance and Music. Your friends list lives on its Friends page; **A** opens a friend's profile and **Y** marks a favorite.
 
 Use the **sidebar** to switch between sections; it shows your profile. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.

@@ -29,7 +29,9 @@ Most external emulators should be opened at least once to complete their own set
 Argosy can auto-distribute BIOS files to supported emulators from Settings > BIOS Files.
 
 **Supported:**
-- RetroArch, DuckStation, NetherSX2, melonDS, Flycast, Redream, Pizza Boy GBA, Saturn.emu, Eden
+- RetroArch, DuckStation, NetherSX2, ARMSX2, ARMSX1, melonDS, Flycast, Redream, Pizza Boy GBA, Saturn.emu, Eden
+
+ARMSX1 boots the BIOS for the console model selected in its own settings, so after distributing, pick the model whose BIOS you have (for example SCPH-5501 for US games).
 
 **Manual setup required:**
 - Switch emulators (keys, not BIOS)

@@ -24,6 +24,8 @@ Game Details also shows **Related Games** — titles from the same series and fr
 
 If the game isn't downloaded, Argosy downloads it first automatically. When a save exists — locally or on your RomM server — launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
 
+While a game starts, a progress overlay shows each step: checking and syncing your save, downloading the core, preparing system files, and launching. Press **B** or tap **Cancel** to stop the launch. A save or core already downloading finishes in the background, so nothing is left half-written. If you launch again right away, Argosy waits for the cancelled launch to finish first.
+
 ## Emulator selection and Per-Game Settings
 
 Argosy picks an emulator based on your platform settings. To override it for a single game, open Game Details and select **Per-Game Settings** from the left-hand menu. The modal covers:

@@ -18,6 +18,8 @@ Sync quality depends on the emulator:
 - **Built-in emulator** — full sync support.
 - **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
 - **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
+- **Lemon** syncs Switch saves the same way Eden does.
+- **ARMSX1 and ARMSX3** launch from Argosy, but they keep saves in their internal app storage, so their saves don't sync yet. Sync will follow once they write saves to the custom path you set in them.
 - **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
 
 ### PS2 folder memory cards
@@ -26,7 +28,7 @@ When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory
 
 PS2 sync works with **folder-type** memory cards only. The default card most PS2 emulators create is a single `.ps2` file image, which Argosy cannot sync per-game — create a folder-type card in the emulator's card manager and assign it to Slot 1.
 
-**ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer.
+**ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer. Folder cards on an SD card sync too.
 
 ### Core companion files
 
@@ -94,6 +96,12 @@ If you have a local save that was made outside hardcore mode and the server save
 - **Keep Local** — skip the sync for this session; play with your local save.
 
 Hardcore mode requires save integrity, so the app cannot silently merge across modes.
+
+Pre-launch prompts appear in the launch overlay, and each one has a **Cancel launch** option. **B** cancels the launch rather than picking an answer.
+
+### Save couldn't be restored
+
+If Argosy can't put the synced save in place before a launch, it asks instead of overwriting the server with whatever is on the device. Choose **Use Synced Save** to try again with the server's save, or **Launch Without Syncing** to play on what's local. A save the server has already flagged as a conflict also asks before it downloads.
 
 ## Path overrides
 
