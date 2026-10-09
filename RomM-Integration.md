@@ -38,7 +38,7 @@ Argosy also syncs on its own once a week. That sync fetches only the games that 
 
 ## Artwork and media
 
-- **3D box art**: when RomM has a 3D box image for a game, Argosy uses it first, in the Library and on Home (with **Box Art** set to **3D Box**) and as the **3D Box** art on the presentation screen. Without one, Argosy builds a box from the cover and the ScreenScraper spine scan (enable box2d_back and box2d_side in scan settings, then re-scan); game details render this one as a rotating box. **Cache 3D Box Art** in **Settings > RomM > Sync Settings** controls whether those back and spine scans are downloaded.
+- **3D box art**: in the Library and on Home (with **Box Art** set to **3D Box**), in game details and as the **3D Box** art on the presentation screen, Argosy builds a box from the cover and the ScreenScraper spine scan (enable box2d_back and box2d_side in scan settings, then re-scan); game details render it as a rotating box. Without a spine scan, Argosy shows RomM's own 3D box image, and without that, the flat cover. A missing scan downloads again on its own. **Cache 3D Box Art** in **Settings > RomM > Sync Settings** controls whether those back and spine scans are downloaded.
 - **Screenshot uploads**: screenshots taken during play upload to your RomM gallery automatically on RomM 5.0+. Disable in **Settings > RomM > Sync Settings** if unwanted.
 - **Custom artwork**: the **Artwork** menu in a game's details sets the cover, background, logo and 3D box. Search **SteamGridDB** (when it is enabled on your RomM server) or choose an image file on the device; the 3D box has no SteamGridDB search. Your choice replaces the RomM art on this device only, and **Revert** brings the RomM art back.
 

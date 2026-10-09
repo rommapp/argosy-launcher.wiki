@@ -35,7 +35,7 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 
 - **Layout** — Cinematic, Journal, or Logo Only (the game's clear logo).
 - **Shade** — Gradient, Solid, Blur, or None, with a strength setting.
-- **Cover Art** — Cover, 3D Box, or Title Only. Shown for the Cinematic layout. **3D Box** uses the game's 3D box art where it has some and the cover otherwise; see [RomM Integration](RomM-Integration#artwork-and-media).
+- **Cover Art** — Cover, 3D Box, or Title Only. Shown for the Cinematic layout. **3D Box** draws a box from the cover and spine scans, then falls back to RomM's 3D box image and then the cover; see [RomM Integration](RomM-Integration#artwork-and-media).
 - **Stats** — which details appear: developer, release year, players, genre, ratings, difficulty, play time, time to beat, achievements, and friends playing.
 
 The presentation screen follows Home, Library and Collections, showing the focused game or collection. On the **Save Sync** screen it shows the highlighted game's play history instead: a calendar with the days you saved, when in the week you usually play, and how much you've played it on each device.
