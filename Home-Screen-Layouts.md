@@ -17,7 +17,7 @@ The rows underneath the selector change with the layout, so you only ever see th
 
 ## Box Art
 
-**Box Art** sits right under the layout selector and applies to all of Home: **2D Cover** draws flat covers, **3D Box** draws a box for every game that has one. With **3D Box**, a game is drawn as a box built from its cover and spine scans; failing that, as RomM's own 3D box image; and otherwise as its flat cover. With **2D Cover**, a game with no cover shows its 3D box image instead. The title appears only when no image loads. The row only appears once at least one game in your library has 3D box art, or while it is already set to 3D Box. See [RomM Integration](RomM-Integration#artwork-and-media) for where the art comes from.
+**Box Art** sits right under the layout selector and applies to all of Home: **2D Cover** draws flat covers, **3D Box** shows RomM's own 3D box image for every game that has one, and the flat cover for the rest. With **2D Cover**, a game with no cover shows its 3D box image instead. The title appears only when no image loads. The row only appears once at least one game in your library has 3D box art, or while it is already set to 3D Box. See [RomM Integration](RomM-Integration#artwork-and-media) for where the art comes from.
 
 ## Carousel
 
