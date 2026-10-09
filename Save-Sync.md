@@ -19,6 +19,7 @@ Sync quality depends on the emulator:
 - **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
 - **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
 - **Lemon** syncs Switch saves the same way Eden does.
+- **Ryujinx, Kenji-NX, Skyline and Strato** sync from the save folders each of them actually writes to.
 - **ARMSX1 and ARMSX3** launch from Argosy, but they keep saves in their internal app storage, so their saves don't sync yet. Sync will follow once they write saves to the custom path you set in them.
 - **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
 
@@ -37,6 +38,12 @@ Some cores keep more than one file per game: Game Boy, Game Boy Color and SNES c
 ### Dreamcast VMU saves
 
 Dreamcast sync works through the **built-in emulator**, which gives each game its own memory card.
+
+### Wii and GameCube saves
+
+Wii saves from the **built-in Dolphin core** sync as whole save folders, one per game, kept under the built-in saves folder at `User/Wii/title/00010000/<title id>`. Standalone Dolphin uses the same layout, so a Wii save carries over when you move a game between the built-in core and standalone Dolphin, in either direction.
+
+GameCube saves are placed in Dolphin's USA, EUR or JAP memory card folder by the game's region. Korean games use the JAP folder, as Dolphin does.
 
 ### Original Xbox saves
 
@@ -78,6 +85,19 @@ A slot you create is kept from the moment you make it, before anything has been 
 ## Archival saves
 
 Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot — at which point it becomes part of normal cross-device sync.
+
+## Snapshot save sync
+
+Snapshot save sync is not available until RomM 5.5. Argosy turns it on by itself once your server supports it; there is no setting to change.
+
+With it on, each save Argosy syncs becomes a snapshot: the save together with its save states, kept on the server in order. The save manager then shows **channels** in place of save slots. A channel is a named line of saves for one game, and **New channel** starts another, for example a second playthrough. Pick a channel and choose **Activate** to play from it on this device. Opening a snapshot shows which device made it and when, and lets you activate it, fork a new channel from it, or pin it so it is never cleaned up. **Timeline** lays every channel out side by side so you can walk back through older saves.
+
+When the save on this device and the server's save have both changed since they last matched, Argosy asks before the game starts:
+
+- **Keep Mine** — this device's save becomes the latest on the server.
+- **Use Server Save** — replace this device's save with the server's latest. Argosy backs up the save on the device first.
+- **Keep Both** — move this device's save to a new channel.
+- **Revert** — go back to the save this device last synced. Argosy backs up the save on the device first.
 
 ## Conflict resolution
 

@@ -15,6 +15,10 @@ Two things worth knowing before you start:
 
 The rows underneath the selector change with the layout, so you only ever see the options that apply to the one you're using.
 
+## Box Art
+
+**Box Art** sits right under the layout selector and applies to all of Home: **2D Cover** draws flat covers, **3D Box** draws a box for every game that has one. A game is drawn as a box from RomM's own 3D box image when there is one; failing that, from its cover and spine scans; and otherwise it stays a flat cover. The row only appears once at least one game in your library has 3D box art, or while it is already set to 3D Box. See [RomM Integration](RomM-Integration#artwork-and-media) for where the art comes from.
+
 ## Carousel
 
 The original home screen: one rail of covers per section, with the focused game enlarged.
@@ -27,7 +31,6 @@ The original home screen: one rail of covers per section, with the focused game 
 | **Push Neighbours** | On / Off | Whether the covers beside the focused one are pushed aside by it |
 | **Platform Badge** | On / Off | Show the platform badge on covers |
 | **Reverse Order** | On / Off | Reverse the reading order of the rail |
-| **3D Box Art** | On / Off | Draw games that have a spine as a box, and the rest as flat covers |
 
 Left/Right moves between games, Up/Down between platforms and sections.
 
@@ -40,9 +43,6 @@ A grid that fills itself from your library, one home section at a time. Nothing 
 | **Scroll Direction** | Vertical / Horizontal | Which way the grid scrolls |
 | **Columns** / **Rows** | 2-8 | How many lanes run across the axis you are *not* scrolling along. The row is labeled **Columns** when scrolling vertically and **Rows** when scrolling horizontally |
 | **Show Titles** | On / Off | Show the focused game's title above the grid |
-| **3D Box Art** | On / Off | Draw games that have a spine as a box, and the rest as flat covers |
-
-**3D Box Art** needs both a front cover and spine art, which comes from ScreenScraper box media. If no game in your library has spine art the row says so, since the toggle still turns on and still changes nothing. See [RomM Integration](RomM-Integration) for the scan settings that supply it.
 
 The D-pad moves within the section. The **shoulder buttons** switch sections, and so does pressing past the last lane on either side.
 

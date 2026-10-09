@@ -121,6 +121,8 @@ Some cores let a single port accept more than one kind of controller -- a PlaySt
 
 Changing a port's controller type is stored the same way as the rest of your emulator settings: globally by default, or per-game when **Game-specific controls** is on (see [Per-Game Settings](#per-game-settings) above). It persists across launches now instead of resetting each session. Reassigning a running core's input device can hang some cores, so a change made in-game is saved but shows **Applies next time you launch** -- it takes effect on the next launch rather than immediately.
 
+You can also set the controller type before playing, in **Settings > Built-in Emulator > Controls** with a platform picked in the header instead of the global settings. The **Player 1-4 Controller** rows appear for platforms where Argosy knows the devices ahead of time. Today that is Wii, which offers the Wii Remote upright or sideways, with a Nunchuk, Classic Controller or Classic Controller Pro, and the MotionPlus versions of each. A choice made here also applies the next time a game starts.
+
 ## Platform Restrictions
 
 Not every feature is available on every system -- cheats are disabled on dynamic-memory platforms, rewind is disabled on heavy platforms, netplay is only supported for some cores. See the relevant feature pages above and [Platform Limitations](Platform-Limitations) for the cross-emulator view.

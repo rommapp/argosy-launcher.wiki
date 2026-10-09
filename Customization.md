@@ -34,7 +34,11 @@ The Theme section also covers the 2.0 additions:
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
 - **Status Bar** — show or hide the **Clock**, **Battery** and **Network** indicators.
 - **Presentation** — how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
-- **Lock Screen Art** — while Argosy is your home app, the lock screen shows a mosaic of your library, or the game you left running. It replaces your lock screen wallpaper for good.
+- **Lock Screen Art** — while Argosy is your home app, the lock screen shows your library, or the game you left running. It replaces your lock screen wallpaper for good. See [Animated lock screen](#animated-lock-screen) below.
+
+### Animated lock screen
+
+With **Lock Screen Art** on and Argosy set as your home app, Argosy offers an animated wallpaper: rows of your box art scrolling across the lock screen, or the game you left running. At startup Argosy opens Android's wallpaper picker on **Argosy Library**; apply it there. If you skipped it, the **Animated Lock Screen** card in **Settings > Permissions** opens the same picker. Until it is applied, the lock screen shows a still mosaic of your library instead.
 
 Opening Controller Grip gives it three settings:
 
@@ -52,6 +56,7 @@ Controller Grip only applies in portrait, and only on the device's own screen �
 
 - **Layout** — Grid or List. List shows one row per game with its cover on the right, play time against HowLongToBeat, achievements, friends playing, save and download state, and a footer with platform, year, genre and ratings. Collections use the same rows.
 - **Grid Density** — Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
+- **Box Art** — 2D Cover / 3D Box. With 3D Box, games that have 3D box art show as a box in the grid. Grid layout only, and only shown once a game in your library has 3D box art. See [Home Screen Layouts](Home-Screen-Layouts#box-art) for where the box comes from.
 - **Default Region** and **Default Players** — the filters the Library opens with.
 
 ## Languages
@@ -101,6 +106,8 @@ With a sound row focused, press **X** to sample the assigned sound and **Y** to 
 ## Music player
 
 The quick panel's **Music** page is a player for your RomM playlists and game soundtracks. Pick a playlist or a game's soundtrack, and the track list stays beside the controls. On RomM 5.1 and newer, the page may ask you to sign in again before server playlists appear.
+
+**Play in background**, the moon button beside shuffle, keeps the music playing after the screen turns off.
 
 ## Background music
 

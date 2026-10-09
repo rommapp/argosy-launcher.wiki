@@ -33,6 +33,8 @@ Both have the same override pattern (browse, reset). For RetroArch platforms the
 
 A single game can override the platform's save path: open the game's details and pick **Per-Game Settings > Save Path** (file-based emulators only). The per-game path wins over the platform override and the emulator default, and can be reset to inherit again. It is tied to the game's current emulator, so changing the game's emulator resets it.
 
+For a game on the built-in emulator, the row shows the folder the launch saves into: the game's own path if you set one, otherwise beside the ROM when that option is on, otherwise the platform or global save folder.
+
 ## BIOS directory
 
 **Settings > BIOS Files > BIOS Directory** controls where downloaded BIOS files live. Details are on the [BIOS](BIOS) page.

@@ -16,7 +16,7 @@ Argosy is designed for controllers. Touch works but isn't the focus.
 
 The guide bar at the bottom shows available actions for the current screen and tucks away when there's nothing useful to say.
 
-In settings and menus, multi-option rows cycle with **Left/Right**, and **A** opens a full picker listing every option. **L3** opens the quick menu (search, random, recents); **R3** opens the quick panel. Holding **Back** opens the quick panel too.
+In settings and menus, rows with a few options show them side by side as a segmented control: **Left/Right** step between them, or tap the one you want. Rows with longer lists still cycle with **Left/Right**, and **A** opens a full picker listing every option. **L3** opens the quick menu (search, random, recents); **R3** opens the quick panel. Holding **Back** opens the quick panel too.
 
 ## Getting Around
 
@@ -24,7 +24,12 @@ In settings and menus, multi-option rows cycle with **Left/Right**, and **A** op
 
 Prefer the older controls? Turn off **Quick Navigation** in **Settings > Controls**. With it off there is no floating nav bar: LB/RB switch platforms and tabs, and LT/RT jump between letters, as they did before the nav bar.
 
-The **quick panel** has a page rail: Friends, Quick (brightness, volume, theme and device toggles), Screens, Performance and Music. Your friends list lives on its Friends page; **A** opens a friend's profile and **Y** marks a favorite.
+The **quick panel** has a page rail; **LB/RB** move between its pages. Pages with nothing to show on your device are left off the rail.
+
+- **Friends** -- your friends list, once social is linked. **A** opens a friend's profile and **Y** marks a favorite.
+- **Settings** -- Display: theme (Light / Dark / Auto), accent color, and brightness. On a dual-screen device it also has a second-screen brightness slider and **Swap screens**. Sound: volume and UI sounds. Controls: haptics, Swap A/B, Swap X/Y and Swap Start/Select.
+- **Performance** -- on supported handhelds: performance mode, refresh rate, the fan (Quiet / Smart / Sport / Custom, with a speed slider for Custom) and a stats overlay for built-in games. Which rows appear depends on the device. AYN handhelds offer Standard / High / Max and the fan. The AYANEO Pocket FIT offers Eco / Balanced / Streaming / Gaming / Max and the refresh rate (Auto or a fixed rate), with no fan row. If Argosy needs permission to change these, the page shows an **Allow** button first.
+- **Music** -- launcher music playback, playlists and game soundtracks. See [Customization](Customization).
 
 Use the **sidebar** to switch between sections; it shows your profile. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
 

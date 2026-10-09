@@ -31,7 +31,7 @@ While a game starts, a progress overlay shows each step: checking and syncing yo
 Argosy picks an emulator based on your platform settings. To override it for a single game, open Game Details and select **Per-Game Settings** from the left-hand menu. The modal covers:
 
 - **Emulator** and **Core**: override the platform assignment for this game.
-- **Save Path**: where this game's save files live (file-based emulators only).
+- **Save Path**: where this game's save files live (file-based emulators only). For a game on the built-in emulator it shows the folder the launch actually saves into.
 - **Display Target**: which screen the game launches on (devices with more than one screen).
 - **File Extension**: preferred file type when a game has multiple formats.
 - A shortcut to the platform's full settings page.
