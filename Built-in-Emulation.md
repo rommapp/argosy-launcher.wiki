@@ -35,11 +35,11 @@ If a launch fails because the device is offline and the core hasn't been downloa
 
 If a core crashes, Argosy notices on the next launch and offers to roll back to a previously installed version of that core. It keeps the recent core builds it has downloaded so a known-good binary is available to restore, and verifies a core's integrity when checking for updates.
 
-For some cores, Argosy also downloads supporting assets the first time you launch the platform. PPSSPP (PSP) pulls a small bundle of fonts and helper files so in-game menu text renders. These happen automatically and silently — you'll just notice the first PSP launch takes a little longer.
+For some cores, Argosy also downloads supporting assets the first time you launch the platform. PPSSPP (PSP) pulls a small bundle of fonts and helper files so in-game menu text renders. ARMSX2 (PS2) pulls its compatibility overrides file and a font. These happen automatically and silently — you'll just notice the first launch takes a little longer. If the ARMSX2 download fails the game still starts, and Argosy tries again on the next launch.
 
 ## ARM Architecture (ARMv7 vs ARMv8)
 
-Argosy is built for modern 64-bit Android devices. ARMv7 (32-bit) support is **experimental and currently unreliable** -- see the note below before installing the 32-bit APK.
+Argosy is built for modern 64-bit Android devices. ARMv7 (32-bit) works and is community-tested -- see the notes below before installing the 32-bit APK.
 
 ### ARMv8 (arm64-v8a) -- supported
 
@@ -49,17 +49,17 @@ When Argosy needs a core, it downloads the matching ARMv8 build from the Libretr
 
     https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/
 
-### ARMv7 (armeabi-v7a) -- experimental
+### ARMv7 (armeabi-v7a) -- community-tested
 
-A 32-bit APK (`argosy-vX.Y.Z-arm32.apk`) is published alongside each release. Core availability is broader than the wiki previously suggested: every Libretro core Argosy ships works for ARMv7 on the upstream buildbot **except Dolphin (GameCube / Wii) and Azahar (3DS)**, which are 64-bit only. Launching a GameCube, Wii, or 3DS game on a 32-bit device will fail with "Core is not published for armeabi-v7a."
+A 32-bit APK (`argosy-vX.Y.Z-arm32.apk`) is published alongside each release. Every Libretro core Argosy ships is available for ARMv7 on the upstream buildbot **except Dolphin (GameCube / Wii) and Azahar (3DS)**, which are 64-bit only. Launching a GameCube, Wii, or 3DS game on a 32-bit device fails with "Core is not published for armeabi-v7a." ARMSX2 (PS2) is also 64-bit only; the 32-bit APK does not offer it, so PS2 games launch in a standalone emulator.
 
-Caveats that keep this experimental:
+Confirmed working: an Amazon Fire TV Cube (3rd gen, Fire OS 7 / Android 9) runs SNES, N64 and PlayStation at full speed with the built-in emulator, and a Fire TV Stick 4K runs Argosy as well. Both are 32-bit-only devices.
 
-- **Performance** on 32-bit hardware is the main risk. Cores like PPSSPP, Parallel N64, Beetle PSX HW, Beetle Saturn, melonDS, and Flycast build and download fine for ARMv7, but target systems that may not run at full speed on older 32-bit devices.
-- **Recent testing on a real 32-bit device was unsuccessful** for reasons beyond core availability. Until a 32-bit device is re-validated end to end, treat ARMv7 as experimental.
-- When a core download does fail on a 32-bit device, the error now includes the ABI (e.g. "Core is not published for armeabi-v7a") so you can distinguish an ABI mismatch from a network failure.
+Things to know on 32-bit hardware:
 
-If you are on a 32-bit device and want to help test, install the arm32 APK and report issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues). For now, 64-bit devices are the supported path.
+- **Performance** depends on the system. PPSSPP, Parallel N64, Beetle PSX HW, Beetle Saturn, melonDS and Flycast all download for ARMv7, but the heavier systems may not reach full speed on older devices.
+- **64-bit devices remain the main test target.** Report anything that behaves differently on 32-bit at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+- When a core download fails on a 32-bit device, the error includes the ABI (e.g. "Core is not published for armeabi-v7a"), which tells an ABI mismatch apart from a network failure.
 
 ### Architecture override (advanced)
 
@@ -89,6 +89,8 @@ Some cores expose their own settings -- renderer, screen layout, BIOS behavior, 
 Most options apply immediately; a few only take effect after the game is relaunched, and those say so in their description. The in-game tab is greyed out for cores that have no configurable options.
 
 Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+
+ARMSX2 is the built-in PlayStation 2 core on 64-bit devices. It is **unstable** until it has been through real-device testing; report crashes, rendering issues or save problems at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues). It needs a PS2 BIOS: Argosy copies the PS2 BIOS from RomM into the core's `pcsx2/bios` folder, and the core identifies it by content, so any file name works. Memory cards are the shared `Mcd001.ps2` and `Mcd002.ps2` in the core's `pcsx2/memcards` folder. The renderer defaults to Vulkan and switches to OpenGL on devices without Vulkan 1.1. Custom GPU drivers do not apply to ARMSX2; it always runs on the system driver. If you already played PS2 games through NetherSX2, ARMSX2 (standalone) or another installed PS2 emulator, Argosy keeps launching them there; pick the built-in from **Settings > Platforms > PlayStation 2** to switch.
 
 PC-FX (Mednafen PC-FX), Philips CD-i (SAME CDi) and Atari Jaguar (Virtual Jaguar) were added in v2.8.0. As with every newly added libretro core, treat them as **unstable** until they have been through real-device testing, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
