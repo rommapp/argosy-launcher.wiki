@@ -13,6 +13,7 @@ Argosy is designed for controllers. Touch works but isn't the focus.
 | Start | Options / Context menu |
 | LB / RB | Switch pages through the floating nav bar |
 | LT / RT | Switch tabs within a screen |
+| Right Stick | Jump between letter sections in the library |
 
 The guide bar at the bottom shows available actions for the current screen and tucks away when there's nothing useful to say.
 
@@ -45,7 +46,9 @@ Your starting point, built to get you into a game without digging through your f
 ### Library
 The complete view of your games, organized by platform. It opens on a grid of your platforms rather than every game at once, so a large library starts with a short list; pick a platform to browse, filter, and manage what is in it. The filter tabs (source, platform, genre, region, players, series) scroll sideways, and filters combine: several regions or genres match any of them, while different categories must all match. Connected media libraries appear here too, alongside your consoles -- see [Media](Media).
 
-Inside a platform, the triggers switch to the previous or next platform, and an A-Z rail on the side jumps to a letter.
+Inside a platform, an A-Z rail on the side jumps to a letter, and the right stick steps through the letter sections: push it down for the next letter and up for the previous one. Hold it to keep stepping. It wraps from the last letter back to the first. The right stick does this whether the floating nav bar is on or off.
+
+With the nav bar on, LT/RT switch to the previous or next platform, and the guide bar shows the right stick as **Jump Section**. With **Quick Navigation** off, LB/RB switch platforms and LT/RT jump between letters as well, and the guide bar shows LT/RT for **Jump Section** instead.
 
 Search covers games and media together, so one query finds both.
 

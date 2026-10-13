@@ -20,6 +20,7 @@ Sync quality depends on the emulator:
 - **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
 - **Lemon** syncs Switch saves the same way Eden does.
 - **Ryujinx, Kenji-NX, Skyline and Strato** sync from the save folders each of them actually writes to.
+- **PPSSPP** (standalone and Gold) syncs from the memory stick it is actually running from. Argosy recognises that stick by the settings file PPSSPP keeps on it, so an old `PSP` folder left elsewhere on the device is ignored, and if PPSSPP's storage moves to another of its usual locations Argosy follows it. A **Save Path** you set yourself in Argosy takes priority.
 - **ARMSX1 and ARMSX3** launch from Argosy, but they keep saves in their internal app storage, so their saves don't sync yet. Sync will follow once they write saves to the custom path you set in them.
 - **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
 
@@ -27,9 +28,15 @@ Sync quality depends on the emulator:
 
 When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory cards, Argosy needs to know which card to sync against. With one folder card present, it's auto-selected. With two or more, you'll be prompted to pick at first launch — the selection is also editable in Settings.
 
-PS2 sync works with **folder-type** memory cards only. The default card most PS2 emulators create is a single `.ps2` file image, which Argosy cannot sync per-game — create a folder-type card in the emulator's card manager and assign it to Slot 1.
+A standard `.ps2` card file, such as the `Mcd001.ps2` most PS2 emulators create, holds every game's saves on one card. Argosy syncs those cards too, one game at a time; see [Shared memory cards](#shared-memory-cards) below.
 
 **ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer. Folder cards on an SD card sync too.
+
+### Shared memory cards
+
+Some emulators keep every game's saves on one shared memory card, like the `Mcd001.ps2` and `Mcd002.ps2` cards the built-in PS2 core uses for all PS2 games. Argosy syncs only the current game's saves from that card, and stores them on the server as a memory card that holds that one game. When a save comes back down, Argosy writes that game's saves into your shared card and leaves every other game on it as it was.
+
+This works with every RomM version Argosy supports.
 
 ### Core companion files
 
@@ -64,6 +71,20 @@ Save Sync itself and its settings (below) are shared across every account on the
 
 Either way, Argosy backs up the save on disk before it writes over it, and cancels the write if the backup fails.
 
+## Moving a game to another emulator
+
+When you change the emulator or core a game launches with, its save follows it. Before the game starts, Argosy converts your active save into the format the new emulator uses and puts it where that emulator looks for it. A PS2 game moving from NetherSX2 to the built-in core keeps its progress this way, and so does a Wii game moving between the built-in Dolphin core and standalone Dolphin.
+
+If the new emulator already has a save for the game:
+
+- When it is the same save, nothing changes.
+- With **Secure Saves** on, Argosy backs up the save it finds and puts your active version in its place.
+- With **Secure Saves** off, a save that changed outside Argosy wins. Argosy makes it your new active version and keeps the previous one in the save history. A save that did not change outside Argosy is backed up and replaced, as with Secure Saves on.
+
+A save made in RetroAchievements hardcore mode is not moved this way; the [hardcore conflict](#retroachievements-hardcore-conflict) prompt decides what happens to it.
+
+If Argosy can't move the save, it tells you with a notice titled "Couldn't move the save for [game]" and the reason, for example "Argosy can't convert saves between these two emulators" or "The memory card is full". The game then starts with whatever save the new emulator already has. Argosy shows the notice once for each save, not on every launch.
+
 ## When sync runs
 
 - **On game exit** — the current save is uploaded to RomM.
@@ -71,7 +92,7 @@ Either way, Argosy backs up the save on disk before it writes over it, and cance
 - **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
 - **Manual** — the **Save Sync** screen (in the menu, or **Settings > Saves > Manage Save Sync**) lists your games' saves with a button to sync now.
 - **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
-- **Switching emulators** — if the emulator you launch with has no save for the game, Argosy places your active version at that emulator's save path before the game starts.
+- **Switching emulators** moves your active save to the new emulator before the game starts. See [Moving a game to another emulator](#moving-a-game-to-another-emulator).
 - **Manual save selection is respected** — if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.
 
 If you're offline, changes queue locally and upload when the connection returns.

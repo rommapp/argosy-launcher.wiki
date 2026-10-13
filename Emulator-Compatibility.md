@@ -36,6 +36,12 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Mega Duck | None | RetroArch (SameDuck) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 | CD-i | None | RetroArch (SAME CDi) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 
+## Recently Added Emulators
+
+| Emulator | Platform | Notes |
+|----------|----------|-------|
+| Eden Duo | Nintendo Switch | A fork of Eden. Argosy launches it the same way as Eden, and its saves sync the same way Eden's do. Pick it per platform or per game like any other emulator |
+
 ## Save Sync
 
 Argosy attempts to locate saves for all emulators, but some may not be supported if the emulator stores data in hidden or private directories inaccessible to other apps.
@@ -48,7 +54,7 @@ Argosy attempts to locate saves for all emulators, but some may not be supported
 
 ## Steam Games
 
-Steam games require a launcher app (GameHub or GameNative) installed on your device. Argosy detects available launchers automatically.
+Steam games require a launcher app (GameHub, GameNative or DroidDeck) installed on your device. Argosy detects available launchers automatically. See [Steam Integration](Steam-Integration#other-steam-launchers).
 
 ## Missing or Broken Emulator Support?
 

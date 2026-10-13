@@ -29,7 +29,7 @@ In Manage Cores, each core shows:
 - Whether an update is available
 - Netplay support
 
-From here you can download a core on demand (e.g. to swap from FCEUmm to Nestopia for NES) or update an installed core to the latest nightly.
+From here you can download a core on demand (e.g. to swap from FCEUmm to Nestopia for NES) or update an installed core to the latest nightly. When any installed core has a newer build, an **Update all N cores** row appears at the top of Manage Cores (**Update 1 core** when there is only one). Select it to download every pending update in turn; the row shows which core it is on, and how many failed if some could not update. It needs a connection; offline, Argosy shows "Cannot update cores while offline" and changes nothing.
 
 If a launch fails because the device is offline and the core hasn't been downloaded yet, Argosy surfaces the error and lets you retry once you're back online.
 
@@ -67,7 +67,9 @@ Things to know on 32-bit hardware:
 
 ## Per-Platform Cores
 
-Most systems have a default core chosen for broad compatibility. Some platforms offer alternatives -- for example, NES has FCEUmm (default) and Nestopia, SNES has Snes9x (default) and bsnes, N64 has Mupen64Plus-Next in GLES3 and GLES2 variants plus Parallel N64, and PS1 has PCSX ReARMed (default) and Beetle PSX HW.
+Most systems have a default core chosen for broad compatibility. Some platforms offer alternatives -- for example, NES has FCEUmm (default) and Nestopia, SNES has Snes9x (default) and bsnes, N64 has Mupen64Plus-Next in GLES3 and GLES2 variants plus Parallel N64, and PS1 has Beetle PSX HW (default) and PCSX ReARMed.
+
+Beetle PSX HW needs a PlayStation BIOS (`scph5500.bin`, `scph5501.bin` or `scph5502.bin`). When none of them is on the device, PlayStation games start in PCSX ReARMed instead, which boots without one. This only happens while you have left the core on its default; a core you pick for the platform or the game is always used.
 
 To switch cores:
 
@@ -90,7 +92,14 @@ Most options apply immediately; a few only take effect after the game is relaunc
 
 Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
-ARMSX2 is the built-in PlayStation 2 core on 64-bit devices. It is **unstable** until it has been through real-device testing; report crashes, rendering issues or save problems at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues). It needs a PS2 BIOS: Argosy copies the PS2 BIOS from RomM into the core's `pcsx2/bios` folder, and the core identifies it by content, so any file name works. Memory cards are the shared `Mcd001.ps2` and `Mcd002.ps2` in the core's `pcsx2/memcards` folder. The renderer defaults to Vulkan and switches to OpenGL on devices without Vulkan 1.1. Custom GPU drivers do not apply to ARMSX2; it always runs on the system driver. If you already played PS2 games through NetherSX2, ARMSX2 (standalone) or another installed PS2 emulator, Argosy keeps launching them there; pick the built-in from **Settings > Platforms > PlayStation 2** to switch.
+ARMSX2 is the built-in PlayStation 2 core. It runs on 64-bit devices only (see [ARM Architecture](#arm-architecture-armv7-vs-armv8) above). It is **unstable** until it has been through real-device testing; report crashes, rendering issues or save problems at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+
+- **BIOS** -- ARMSX2 needs a PS2 BIOS. Argosy copies it from RomM for you; see [BIOS](BIOS#ps2-built-in-armsx2).
+- **Memory cards** -- every PS2 game shares the two cards `Mcd001.ps2` and `Mcd002.ps2` in the core's `pcsx2/memcards` folder. There is no per-game card choice for the built-in core. [Save Sync](Save-Sync#shared-memory-cards) still keeps each game's saves separate on the server.
+- **Save states** -- not available for ARMSX2. Use the game's own saves.
+- **Graphics** -- the renderer defaults to Vulkan and switches to OpenGL on devices without Vulkan 1.1. ARMSX2 always runs on the system GPU driver, so a custom GPU driver never applies to PS2. See [Video](Video#graphics).
+
+If you already played PS2 games through NetherSX2, ARMSX2 (standalone) or another installed PS2 emulator, Argosy keeps launching them there; pick the built-in from **Settings > Platforms > PlayStation 2** to switch.
 
 PC-FX (Mednafen PC-FX), Philips CD-i (SAME CDi) and Atari Jaguar (Virtual Jaguar) were added in v2.8.0. As with every newly added libretro core, treat them as **unstable** until they have been through real-device testing, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
@@ -124,6 +133,26 @@ Some cores let a single port accept more than one kind of controller -- a PlaySt
 Changing a port's controller type is stored the same way as the rest of your emulator settings: globally by default, or per-game when **Game-specific controls** is on (see [Per-Game Settings](#per-game-settings) above). Each core keeps its own choice, so switching a system to a different core never carries over a controller type that core does not have. Reassigning a running core's input device can hang some cores, so a change made in-game is saved but shows **Applies next time you launch** -- it takes effect on the next launch rather than immediately.
 
 You can also set the controller type before playing, in **Settings > Built-in Emulator > Controls** with a platform picked in the header instead of the global settings. A **Player N Controller** row appears for each port where the platform's selected core offers more than one device, listing that core's own devices: for example light guns and the Arkanoid paddle on NES, the Super Scope on SNES, 6-button pads and multitaps on Genesis, DualShock and neGcon on PlayStation, or the Wii Remote with a Nunchuk, Classic Controller or MotionPlus on Wii. Cores that only take a standard pad show no row. A choice made here also applies the next time a game starts.
+
+## Controller Order
+
+Without any setup, each controller takes the lowest free player port the first time you press a button on it in a game. A handheld's built-in controls leave Player 1 open while an external controller is connected that has no port yet, so the external controller ends up as Player 1.
+
+To fix who plays as whom, open **Controller Order** from **Settings > Built-in Emulator > Controls**, or from the **Controls** tab of the in-game settings overlay. It lists every connected controller with a seat of **None** or **P1** to **P4**:
+
+- Press any button on a controller to highlight its row.
+- **Left/Right** change the highlighted controller's seat, or tap a seat. Giving a controller a seat another one holds swaps the two.
+- **Y** clears every seat.
+
+Seats are saved per controller as you change them and apply to every game until you clear them.
+
+### Prompt at launch
+
+When a game starts with more than two controllers connected, or with two external controllers and no built-in ones, and at least one of them has no saved seat, Argosy pauses the game and opens Controller Order first. Press **B** when the seats are right. The prompt does not appear in netplay sessions.
+
+### Docked play
+
+With the handheld's own screen off and an external display connected, the external controller you launched the game with plays as Player 1 for that session, and the built-in controls move to the next free port. Your saved seats are not changed.
 
 ## Platform Restrictions
 

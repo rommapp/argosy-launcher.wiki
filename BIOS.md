@@ -52,6 +52,16 @@ It appears in Settings > BIOS Files under the PS3 platform and downloads from Ro
 
 **Distribute cannot reach aPS3e either.** The emulator unpacks the update into its own storage rather than reading the file where it sits, so it has to be imported from inside aPS3e. Set a BIOS download location you can browse to, then use aPS3e's firmware installer and select the file from there.
 
+## PS2 (built-in ARMSX2)
+
+The built-in PS2 core, ARMSX2, needs a PS2 BIOS. Upload it to RomM under the PS2 platform and download it from **Settings > BIOS Files** like any other firmware.
+
+You don't have to place it. Every time you launch a PS2 game in the built-in core, Argosy copies the PS2 BIOS files you have downloaded into the core's own `pcsx2/bios` folder. ARMSX2 recognises a BIOS by its contents, so the file name doesn't matter; keep whatever name RomM has.
+
+If that folder is still empty at launch, Argosy stops and shows "Missing BIOS for ps2. Install it in Settings before launching." Download the BIOS in Settings > BIOS Files and launch again.
+
+Standalone PS2 emulators are different. NetherSX2 imports its BIOS through its own setup; see [NetherSX2 BIOS Troubleshooting](NetherSX2-BIOS-Troubleshooting).
+
 ## Where BIOS is stored
 
 By default, downloaded BIOS lives in Argosy's internal app directory, which is private to Argosy and not visible to other apps. That is fine for the built-in emulator and for emulators that accept a distributed copy.
@@ -62,7 +72,8 @@ If you use an emulator that imports BIOS through its own UI, change **Settings >
 
 BIOS is required for cores covering these platforms:
 
-- **PlayStation** (PS1)
+- **PlayStation** (PS1) -- for Beetle PSX HW, the default core. Without `scph5500.bin`, `scph5501.bin` or `scph5502.bin`, games start in PCSX ReARMed instead (see [Built-in Emulation](Built-in-Emulation#per-platform-cores)).
+- **PlayStation 2** -- see [PS2 (built-in ARMSX2)](#ps2-built-in-armsx2) above
 - **Nintendo DS**
 - **Game Boy Advance**
 - **Atari 5200**, **Atari 7800**, **Atari Lynx**

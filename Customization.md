@@ -24,6 +24,12 @@ The Theme section also covers the 2.0 additions:
 - **Surface Tint** — one knob that tints panel surfaces toward your accent, visible even on the near-black dark theme.
 - **Backdrop** — subtle monochrome patterns behind the home and menu surfaces, built from your accent color.
 
+## Icon pack
+
+**Settings > Theme > Icon Pack** swaps the icons of your Android apps for the ones in an icon pack. Argosy works with the standard icon packs made for launchers like Nova and ADW, which you install from the Play Store like any app. Every installed pack is listed by name; **System Icons** puts the original icons back. With no pack installed the row reads **No icon packs installed**.
+
+The pack applies wherever Argosy shows an app icon: the Apps screen, the home screen's app bar, app tiles in the custom grid, and the app pickers. Apps the pack has no icon for keep their own icon. Game cover art is not affected.
+
 ## Interface
 
 **Settings > Interface** exposes:
