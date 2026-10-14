@@ -78,6 +78,8 @@ Argosy also rescans at startup, so the list keeps itself current without you vis
 
 If you pinned a game to a specific launcher yourself, a scan won't override that choice.
 
+**DroidDeck** exports the same kind of marker for Steam games. Point Argosy at DroidDeck's export folder in the same settings screen and its installed games are picked up the same way. When GameNative and DroidDeck both report a game as installed, Argosy asks which one to launch it with.
+
 ## Launching a Steam game
 
 Press A (or tap) on a Steam game's detail page. Argosy hands the launch off to GameNative. From that point GameNative owns everything — its settings, controller mapping, per-game configuration — and Argosy steps out of the way.

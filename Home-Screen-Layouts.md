@@ -120,6 +120,7 @@ By touch: tap a cell to move the cursor there, tap again to act on it. Long-pres
 
 **Select** opens the menu for whatever the cursor is on:
 
+- **Open on screen** / **Play on screen** -- offered on app and game tiles when more than one screen is attached. Argosy remembers the screen you pick.
 - **Move or resize**
 - **Change what it plays** -- offered on a media tile, to repoint it without rebuilding it.
 - **Remove from grid** -- takes the tile off the page. The game itself stays on the device.

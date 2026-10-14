@@ -44,9 +44,17 @@ While you edit one platform's settings, the presentation screen shows that platf
 
 ## Choosing where games and apps open
 
-**Display Target** sets which screen a game opens on: Default, Primary Screen, Presentation Screen, or App Screen. Set it per platform in platform settings, or per game from the game's options on its detail page or the Home game menu.
+**Settings > Displays > Display Targets** sets the defaults:
 
-For apps, hold an app on the app bar to pick its screen; Argosy remembers the screen you send an app to. On the Apps screen, **Y** opens the focused app on the other screen.
+- **Games** — the screen games open on unless a platform or game says otherwise: Presentation, Primary, or App Screen when one is set in Screen Layout.
+- **Apps** — the screen apps open on. It starts on the App Screen when there is one, otherwise Presentation.
+- **By Platform and App** — every platform and app, grouped under the screen it opens on now. Press A on one to pick its screen or **Use default**, and Y to reset it. LB and RB jump between screens.
+
+**Display Target** in platform settings, or in a game's options on its detail page, overrides the default for that platform or game. **Default** follows the Games setting above.
+
+To reorder pinned apps on the app bar, hold A on one and choose **Reorder**, then move it with Left/Right and press A to save or B to cancel. On a touch screen, press and hold an app and drag it.
+
+To pick a screen as you launch, hold A on an app or game: in the Apps screen, the app bar, the app drawer, a custom grid tile, or the Home game menu. Argosy opens it on the screen you choose and remembers that choice for next time.
 
 ## During play
 

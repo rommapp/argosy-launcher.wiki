@@ -37,6 +37,14 @@ If you're offline, achievements queue locally and sync when the connection retur
 
 Game Details shows achievement count and completion percentage for RA-supported games.
 
+## Session recaps
+
+Before you launch a RetroAchievements game you last played more than a week ago, Argosy shows what you unlocked that session and where you left off. Press A to start the game or B to cancel.
+
+On the first Home screen of each month, a recap of the month before shows your play time, top games, unlocks and awards. Double-press Select on Home to open it again, or use **Last Month's Recap** in **Settings > Play Time**. Both recaps can be turned off in settings. Games you mark **Private** are left out of the monthly recap and of Play Time stats.
+
+Recaps work from your RomM server's achievement data. Adding your RetroAchievements **web API key** in RetroAchievements settings fills them out with unlock times, awards and the rich-presence line describing where you left off. The key is stored on the device only; you can find it on the RetroAchievements website under your account's settings.
+
 ## Interactions
 
 - **Save states** — not offered in hardcore, including from a paired companion screen; see [Save States](Save-States).
