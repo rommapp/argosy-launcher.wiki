@@ -17,6 +17,8 @@ Argosy is designed for controllers. Touch works but isn't the focus.
 
 The guide bar at the bottom shows available actions for the current screen and tucks away when there's nothing useful to say.
 
+Holding a direction on the left stick keeps moving the selection. With more than one controller connected, the button hints and the controller settings follow the controller that was used last.
+
 In settings and menus, rows with a few options show them side by side as a segmented control: **Left/Right** step between them, or tap the one you want. Rows with longer lists still cycle with **Left/Right**, and **A** opens a full picker listing every option. **L3** opens the quick menu (search, random, recents); **R3** opens the quick panel. Holding **Back** opens the quick panel too.
 
 ## Getting Around

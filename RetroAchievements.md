@@ -31,7 +31,7 @@ Hardcore never restricts battery saves — only save states. If you launch in ha
 
 Achievement notifications appear when you unlock something. Progress syncs to the RA servers in the background.
 
-If you're offline, achievements queue locally and sync when the connection returns.
+The built-in emulator earns casual achievements offline, even when the game is started without a connection. Argosy saves each game's achievement list when it downloads and refreshes it at every online launch, and games installed before you signed in are filled in shortly after sign-in. Achievements earned offline queue on the device and upload when the connection returns. Hardcore always needs a connection.
 
 ## Viewing progress
 
