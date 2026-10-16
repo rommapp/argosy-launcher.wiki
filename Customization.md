@@ -37,6 +37,7 @@ The pack applies wherever Argosy shows an app icon: the Apps screen, the home sc
 - **Language** — English, French, Spanish, German, Simplified Chinese, Traditional Chinese, Russian and Hindi. See [Languages](#languages) below.
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
 - **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
+- **Hide System Navigation Bar** and **Hide System Status Bar** — on by default. Turn either off to keep Android's navigation buttons or status bar visible in the launcher; games and video playback still hide both.
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
 - **Status Bar** — show or hide the **Clock**, **Battery** and **Network** indicators.
 - **Presentation** — how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).

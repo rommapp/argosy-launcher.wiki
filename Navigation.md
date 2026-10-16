@@ -25,6 +25,10 @@ In settings and menus, rows with a few options show them side by side as a segme
 
 **LB/RB** move between pages through a floating nav bar that appears while you switch and hides again. Choose and order its pages, Downloads included, in **Settings > Navigation > Nav Bar Pages**. The same section lets you assign spare buttons, such as M1/M2, to **Open Navigation** and **Open Quick Panel**.
 
+On a touch screen, tap the bottom edge to bring the nav bar back, then tap a page. Turn off **Auto-Hide Nav Bar** in **Settings > Navigation** to keep it on screen all the time; the guide bar then sits below it.
+
+Settings pages, game details and Library platforms have a back arrow left of the title that does the same as B.
+
 Prefer the older controls? Turn off **Quick Navigation** in **Settings > Controls**. With it off there is no floating nav bar: LB/RB switch platforms and tabs, and LT/RT jump between letters, as they did before the nav bar.
 
 The **quick panel** has a page rail; **LB/RB** move between its pages. Pages with nothing to show on your device are left off the rail.
