@@ -19,7 +19,7 @@ Everything lives in **Settings > Displays**:
 
 - **Enable Dual-screen Mode** — turns on the second screen. With it off, Argosy runs on one screen only.
 - **Control Screen** — which screen menus open on: Auto, the companion screen, or the main screen. The other one becomes the presentation screen.
-- **Match Game Screen Sizes** (AYN Thor) — a DS or 3DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
+- **Match Game Screen Sizes** (AYN Thor) — a DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
 - **Screen Layout** — a map of every attached screen, drawn where it sits on the device. Pick a screen to give it a role.
 
 Each combination of attached screens remembers its own layout, so plugging a monitor in or out restores the arrangement you set for it last time.
