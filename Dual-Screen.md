@@ -19,6 +19,7 @@ Everything lives in **Settings > Displays**:
 
 - **Enable Dual-screen Mode** — turns on the second screen. With it off, Argosy runs on one screen only.
 - **Control Screen** — which screen menus open on: Auto, the companion screen, or the main screen. The other one becomes the presentation screen.
+- **Match Game Screen Sizes** (AYN Thor) — a DS or 3DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
 - **Screen Layout** — a map of every attached screen, drawn where it sits on the device. Pick a screen to give it a role.
 
 Each combination of attached screens remembers its own layout, so plugging a monitor in or out restores the arrangement you set for it last time.
@@ -26,7 +27,7 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 ## Swapping screens and moving the controller
 
 - **Swap Screens** on the app bar, or holding **Select** on most screens, trades the control and presentation roles. A short press of Select keeps the screen's own action, such as opening the Library quick menu. **Settings > Navigation > Screen Swap** switches this around so a press swaps. While a game is running, Select keeps each screen's own action.
-- On the AYN Thor, swapping screens while a built-in game runs carries the game to the other screen without restarting it.
+- On the AYN Thor, swapping screens while a built-in game runs carries the game to the other screen without restarting it. A DS or 3DS game swapped to the Thor's lower screen shows both of its screens there.
 - The **monitor button** on the app bar sends controller input to any screen. Screen numbers appear on the screens themselves so you can tell them apart.
 
 ## The presentation screen
