@@ -107,6 +107,8 @@ A slot you create is kept from the moment you make it, before anything has been 
 
 Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot — at which point it becomes part of normal cross-device sync.
 
+To free space, delete an older version from a slot's history, or every archived save at once from the **Archived** slot. This removes the copies on this device only. When a copy was never uploaded, the dialog says this device holds the only one.
+
 ## Snapshot save sync
 
 Snapshot save sync is not available until RomM 5.5. Argosy turns it on by itself once your server supports it; there is no setting to change.

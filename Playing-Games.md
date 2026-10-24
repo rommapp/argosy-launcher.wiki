@@ -44,7 +44,7 @@ Built-in Libretro cores are used by default. External emulators can be assigned 
 
 Games with multiple files (regional variants, translations) prompt a picker when launched from Library or Game Details. See [Variants](Variants) for how Argosy resolves which file to use and how to pin a default.
 
-Multi-disc games are a separate case and don't show a picker at launch: Argosy registers every disc under one library entry as soon as your library syncs, whether RomM stored them as separate discs or as one folder holding all of them. Launching starts you on disc 1. On platforms that build a disc playlist (PS1, Saturn, Dreamcast, Amiga), switch discs at any point from the in-game menu's **Swap Disc** option instead of relaunching. If a disc isn't downloaded yet, Argosy prompts you to fetch the missing disc(s) first. See [Variants](Variants) for more on how the two RomM shapes are handled.
+Multi-disc games are a separate case and don't show a picker at launch: Argosy registers every disc under one library entry as soon as your library syncs, whether RomM stored them as separate discs or as one folder holding all of them. Launching starts you on disc 1. On platforms that build a disc playlist (PS1, Saturn, Dreamcast, Amiga), switch discs at any point from the in-game menu's **Swap Disc** option instead of relaunching. You can keep only some discs on the device: pick them when downloading, or add and remove them from **Files** in the game's menu, and the game launches with what's there. See [Variants](Variants) for more on how the two RomM shapes are handled.
 
 ## Netplay
 

@@ -30,6 +30,8 @@ Resync manually from **Settings > RomM > Sync Library** if your RomM library cha
 
 Argosy also syncs on its own once a week. That sync fetches only the games that changed on RomM, and a full sync runs when the last one is more than two weeks old. A manual sync is always a full sync.
 
+A large platform you rarely change can be left out of full syncs with **Skip in Full Sync** on its page under **Settings > Platforms**. The weekly sync still picks up its new and changed games.
+
 **Regional releases**: when your RomM library has the same game in several regions (RomM sibling roms), the Library shows it once and you choose which copy to play. Each copy keeps its own saves. See [Variants](Variants#copies-of-one-game-on-romm). **Settings > RomM > Sync Settings > Metadata Filters** can include or exclude regions from sync; these filters are per RomM account, while which platforms sync at all (Platform Filters) is shared by every account on the device.
 
 **Remote installs**: on RomM 5.4 and later, you can send a game to this device from RomM's web UI and it downloads here. Turn it on with **Settings > Storage > Allow Remote Installs**.

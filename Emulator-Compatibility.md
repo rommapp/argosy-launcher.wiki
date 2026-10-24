@@ -41,6 +41,9 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Emulator | Platform | Notes |
 |----------|----------|-------|
 | Eden Duo | Nintendo Switch | A fork of Eden. Argosy launches it the same way as Eden, and its saves sync the same way Eden's do. Pick it per platform or per game like any other emulator |
+| PokeDaisy | Game Boy, Game Boy Color, GBA, DS | New in v2.25.0. Opens on your largest screen since it draws both screens itself |
+| Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
+| XenDroid+ | Xbox 360 | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 
 ## Save Sync
 

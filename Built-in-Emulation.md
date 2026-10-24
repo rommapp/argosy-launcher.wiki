@@ -134,6 +134,10 @@ Changing a port's controller type is stored the same way as the rest of your emu
 
 You can also set the controller type before playing, in **Settings > Built-in Emulator > Controls** with a platform picked in the header instead of the global settings. A **Player N Controller** row appears for each port where the platform's selected core offers more than one device, listing that core's own devices: for example light guns and the Arkanoid paddle on NES, the Super Scope on SNES, 6-button pads and multitaps on Genesis, DualShock and neGcon on PlayStation, or the Wii Remote with a Nunchuk, Classic Controller or MotionPlus on Wii. Cores that only take a standard pad show no row. A choice made here also applies the next time a game starts.
 
+## Select as Back
+
+Some controllers send Back where a Select button would be, which opens the in-game menu instead of pressing Select. **Select as Back** in **Settings > Built-in Emulator > Controls** (also in the in-game settings) plays that Back press as Select: **Auto** does it for controllers without a Select button, **On** always, **Off** never.
+
 ## Controller Order
 
 Without any setup, each controller takes the lowest free player port the first time you press a button on it in a game. A handheld's built-in controls leave Player 1 open while an external controller is connected that has no port yet, so the external controller ends up as Player 1.
