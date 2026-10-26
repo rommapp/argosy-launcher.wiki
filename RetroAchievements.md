@@ -43,6 +43,8 @@ Before you launch a RetroAchievements game you last played more than a week ago,
 
 On the first Home screen of each month, a recap of the month before shows your play time, top games, unlocks and awards. Double-press Select on Home to open it again, or use **Last Month's Recap** in **Settings > Play Time**. Both recaps can be turned off in settings. Games you mark **Private** are left out of the monthly recap and of Play Time stats.
 
+To remove a game's play records, highlight it in **Settings > Play Time > Play by game** and press **Y** (or tap the highlighted row). Its play history is removed from this device and the sessions are never synced back. RomM keeps its own copy of sessions it already received.
+
 Recaps work from your RomM server's achievement data. Adding your RetroAchievements **web API key** in RetroAchievements settings fills them out with unlock times, awards and the rich-presence line describing where you left off. The key is stored on the device only; you can find it on the RetroAchievements website under your account's settings.
 
 ## Interactions

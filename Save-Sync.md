@@ -9,7 +9,7 @@ Argosy syncs your game saves to your [RomM](RomM-Integration) server so you can 
 - **Numbered save states** (from the in-game menu)
 - **Platform-specific live saves** (Switch, 3DS, Vita, PSP, PS3, Wii, Wii U, PS2, Xbox 360, GameCube, Dreamcast — format-specific handling)
 
-Save state **thumbnails** do not sync.
+Numbered save states upload with their **thumbnail**, so RomM shows it beside the state.
 
 ## Which emulators sync
 
@@ -140,7 +140,7 @@ If you have a local save that was made outside hardcore mode and the server save
 
 Hardcore mode requires save integrity, so the app cannot silently merge across modes.
 
-Pre-launch prompts appear in the launch overlay, and each one has a **Cancel launch** option. **B** cancels the launch rather than picking an answer.
+Pre-launch prompts appear in the launch overlay, and each one has a **Cancel launch** option. **B** cancels the launch rather than picking an answer. On a dual-screen device the prompt shows on the screen you're controlling; the other screen keeps showing the game.
 
 ### Save couldn't be restored
 
