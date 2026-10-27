@@ -83,7 +83,7 @@ Running it again also fills in anything missing from apps it added earlier, so a
   from your library — while deleting the Base game removes the whole game, with the option
   to keep or also remove its soundtrack.
 - **Caches & System** lists every cache (cover art, save/state, screenshots, extracted
-  ROMs, shaders, BIOS, cores, Steam staging) with a clear action for each. Clearing the
+  ROMs, shaders, BIOS, cores) with a clear action for each. Clearing the
   save cache is blocked while you have saves waiting to upload.
 
 Each platform's detail page also shows a downloaded count, and the global ROM path display

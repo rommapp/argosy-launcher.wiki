@@ -142,13 +142,15 @@ Some controllers send Back where a Select button would be, which opens the in-ga
 
 Without any setup, each controller takes the lowest free player port the first time you press a button on it in a game. A handheld's built-in controls leave Player 1 open while an external controller is connected that has no port yet, so the external controller ends up as Player 1.
 
-To fix who plays as whom, open **Controller Order** from **Settings > Built-in Emulator > Controls**, or from the **Controls** tab of the in-game settings overlay. It lists every connected controller with a seat of **None** or **P1** to **P4**:
+When a handheld's built-in controls are the only controller connected, they play as Player 1 for the session even if a different controller is saved in that seat. Your saved seats are not changed.
 
-- Press any button on a controller to highlight its row.
-- **Left/Right** change the highlighted controller's seat, or tap a seat. Giving a controller a seat another one holds swaps the two.
-- **Y** clears every seat.
+To fix who plays as whom, open **Controller Order** from **Settings > Built-in Emulator > Controls**, or from the **Controls** tab of the in-game settings overlay. It opens with every seat from **P1** to **P4** open, and the first open seat waiting for a button:
 
-Seats are saved per controller as you change them and apply to every game until you clear them.
+- Press a button on each controller in player order. Each press claims the next open seat.
+- Press a button again on a seated controller to give up its seat, or tap the filled seat.
+- **Y** clears every seat. **Back** closes Controller Order.
+
+Your first claim replaces the saved order. Seats are saved per controller as you claim them and apply to every game until you clear them.
 
 ### Prompt at launch
 

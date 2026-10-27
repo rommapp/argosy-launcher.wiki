@@ -37,7 +37,7 @@ Signing into a different user or a different server from **Settings > RomM > Rom
 
 Switching archives the outgoing account's saves and states off their on-disk paths, verifies the archive, then places the incoming account's own copies back, so the two are never mixed on disk even though they can share the exact same save path. This runs one file at a time and is resumable: if Argosy is killed mid-switch, it picks back up where it left off the next time it starts.
 
-A switch is blocked while a game session is open (including one launched outside Argosy that was recently on screen), or while a download, an emulator install, a Steam download, a library sync, or a netplay session is running. Argosy asks you to confirm that anything launched outside itself is actually closed, since it has no session record for those.
+A switch is blocked while a game session is open (including one launched outside Argosy that was recently on screen), or while a download, an emulator install, a library sync, or a netplay session is running. Argosy asks you to confirm that anything launched outside itself is actually closed, since it has no session record for those.
 
 If the incoming account's only local copy of a save or state was known to be older than the server's, the slot is left empty on purpose rather than guessed at. The Accounts screen lists which titles are waiting, and the next sync fills them in.
 

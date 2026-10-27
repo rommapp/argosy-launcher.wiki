@@ -29,6 +29,8 @@ On a touch screen, tap the bottom edge to bring the nav bar back, then tap a pag
 
 Settings pages, game details and Library platforms have a back arrow left of the title that does the same as B.
 
+While a game runs, a PlayStation-style controller's touchpad can't click the launcher behind it. Turn off **Ignore Touchpad In Games** in **Settings > Navigation** if you want it to.
+
 Prefer the older controls? Turn off **Quick Navigation** in **Settings > Controls**. With it off there is no floating nav bar: LB/RB switch platforms and tabs, and LT/RT jump between letters, as they did before the nav bar.
 
 The **quick panel** has a page rail; **LB/RB** move between its pages. Pages with nothing to show on your device are left off the rail.
@@ -36,6 +38,7 @@ The **quick panel** has a page rail; **LB/RB** move between its pages. Pages wit
 - **Friends** -- your friends list, once social is linked. **A** opens a friend's profile and **Y** marks a favorite.
 - **Settings** -- Display: theme (Light / Dark / Auto), accent color, and brightness. On a dual-screen device it also has a second-screen brightness slider and **Swap screens**. Sound: volume and UI sounds. Controls: haptics, Swap A/B, Swap X/Y and Swap Start/Select.
 - **Performance** -- on supported handhelds: performance mode, refresh rate, the fan (Quiet / Smart / Sport / Custom, with a speed slider for Custom) and a stats overlay for built-in games. Which rows appear depends on the device. AYN handhelds offer Standard / High / Max and the fan. The AYANEO Pocket FIT offers Eco / Balanced / Streaming / Gaming / Max and the refresh rate (Auto or a fixed rate), with no fan row. If Argosy needs permission to change these, the page shows an **Allow** button first.
+- **Connections** -- Wi-Fi and Bluetooth switches at the top, then tabs for Wi-Fi networks and Bluetooth devices. On rooted devices you can join and forget networks and see paired Bluetooth devices; elsewhere the page shows connection status.
 - **Music** -- launcher music playback, playlists and game soundtracks. See [Customization](Customization).
 
 Use the **sidebar** to switch between sections; it shows your profile. Controller: **Start** or **Select** to open. Touch: swipe from edge or tap hamburger.
