@@ -42,6 +42,7 @@ Under **Settings > Built-in Emulator > Controls** there is a **Limit hotkeys to 
 - **Rewind** -- hold to scrub backwards. Disabled during netplay and in RetroAchievements hardcore mode; see [Rewind](Rewind).
 - **Quick Save / Quick Load** -- use the per-game quick-save history; quick load restores the newest. Blocked in hardcore mode; guests cannot save during netplay. See [Save States](Save-States).
 - **Quick Suspend** -- auto-saves a state, flushes SRAM, and exits the game. Designed for "stop now and resume later" on the same device.
+- **Sunlight Up / Sunlight Down** -- step the sunlight level that solar-sensor cartridges such as Boktai read, from 0 to 10. Unassigned by default; binding either one turns on sunlight for the cores that support it. See [Motion Controls](Built-in-Emulation#sunlight).
 
 ## Core hotkeys
 

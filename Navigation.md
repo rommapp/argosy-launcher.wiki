@@ -35,6 +35,8 @@ Prefer the older controls? Turn off **Quick Navigation** in **Settings > Control
 
 The **quick panel** has a page rail; **LB/RB** move between its pages. Pages with nothing to show on your device are left off the rail.
 
+During a game, hold **Back** for half a second to open the quick panel over it. A quick press still goes back. In the built-in emulator this works without setup and pauses the game while the panel is open. For games in other emulators that Argosy launched, turn on **Quick Panel in Other Emulators** in **Settings > Interface**; it needs Argosy's **Accessibility Service**, which you turn on from **Settings > Permissions**.
+
 - **Friends** -- your friends list, once social is linked. **A** opens a friend's profile and **Y** marks a favorite.
 - **Settings** -- Display: theme (Light / Dark / Auto), accent color, and brightness. On a dual-screen device it also has a second-screen brightness slider and **Swap screens**. Sound: volume and UI sounds. Controls: haptics, Swap A/B, Swap X/Y and Swap Start/Select.
 - **Performance** -- on supported handhelds: performance mode, refresh rate, the fan (Quiet / Smart / Sport / Custom, with a speed slider for Custom) and a stats overlay for built-in games. Which rows appear depends on the device. AYN handhelds offer Standard / High / Max and the fan. The AYANEO Pocket FIT offers Eco / Balanced / Streaming / Gaming / Max and the refresh rate (Auto or a fixed rate), with no fan row. If Argosy needs permission to change these, the page shows an **Allow** button first.

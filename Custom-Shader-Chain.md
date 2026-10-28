@@ -29,6 +29,18 @@ Shaders in the catalog download on demand the first time you add them, and are c
 
 Many shaders expose parameters (brightness, curvature, scanline intensity, sharpness weights, etc.). Select a shader in your chain to reveal its parameter list; adjust values with the controller or touch.
 
+## Motion
+
+Custom GLSL shaders can read the device's motion sensors through the same uniforms RetroArch uses. Argosy defines `_HAS_SENSOR_UNIFORMS` in every pass, so a shader can declare these inside `#ifdef _HAS_SENSOR_UNIFORMS`:
+
+| Uniform | Value |
+|---------|-------|
+| `vec3 Gyroscope` | Rotation rate in radians per second |
+| `vec3 Accelerometer` | Acceleration in g, gravity included, so a device lying flat reads about (0, 0, 1) |
+| `vec3 AccelerometerRest` | The accelerometer reading captured shortly after the sensors start or the game resumes, to measure tilt from how you were holding it. Zero until it is captured |
+
+Axes follow the screen's orientation. The sensors run only while a shader in the chain uses one of these uniforms and the game is in front, and read zero when the device has no sensor.
+
 ## Performance
 
 Each pass costs GPU time. A long chain on a demanding system (PS1, N64, PSP) may drop frames. If performance suffers, trim passes or swap expensive CRT variants (CRT Lottes) for lightweight ones (CRT Lottes Fast, zFast CRT).

@@ -138,17 +138,43 @@ You can also set the controller type before playing, in **Settings > Built-in Em
 
 Some controllers send Back where a Select button would be, which opens the in-game menu instead of pressing Select. **Select as Back** in **Settings > Built-in Emulator > Controls** (also in the in-game settings) plays that Back press as Select: **Auto** does it for controllers without a Select button, **On** always, **Off** never.
 
+## Motion Controls
+
+Games that read tilt or rotation use your device's own motion sensors in these built-in cores:
+
+| Core | Games |
+|------|-------|
+| mGBA | Game Boy and Game Boy Advance tilt and gyro cartridges, such as WarioWare: Twisted!, Yoshi Topsy-Turvy and Kirby Tilt 'n' Tumble |
+| VBA-M | The same tilt and gyro cartridges |
+| melonDS DS | DS games with a Motion Pak in Slot-2 (set in the core options) |
+| Azahar | 3DS games that use the gyroscope |
+| Dolphin | Wii games, through the Wii Remote's motion |
+
+**Motion controls** in **Settings > Built-in Emulator > Controls** turns this on or off, globally or per platform. The in-game settings overlay's **Controls** tab has the same switch. It is on by default and shows for Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS and Wii. With it off, a core that has stick controls for tilt (Dolphin, VBA-M) uses those instead. Motion is never sent during netplay.
+
+### Sunlight
+
+Boktai and other solar-sensor cartridges read sunlight. Bind **Sunlight Up** and **Sunlight Down** in [Hotkeys](Hotkeys) to set the level from 0 (dark) to 10, shown on screen as you change it. The level starts at 0 each time a game launches.
+
+- **mGBA**: set the **Solar Sensor Level** core option to **Use Sensor**.
+- **melonDS DS**: put a Boktai cartridge in Slot-2 and leave its host sensor option on.
+
+Without a Sunlight hotkey bound, each core uses its own solar controls instead.
+
 ## Controller Order
 
 Without any setup, each controller takes the lowest free player port the first time you press a button on it in a game. A handheld's built-in controls leave Player 1 open while an external controller is connected that has no port yet, so the external controller ends up as Player 1.
 
 When a handheld's built-in controls are the only controller connected, they play as Player 1 for the session even if a different controller is saved in that seat. Your saved seats are not changed.
 
-To fix who plays as whom, open **Controller Order** from **Settings > Built-in Emulator > Controls**, or from the **Controls** tab of the in-game settings overlay. It opens with every seat from **P1** to **P4** open, and the first open seat waiting for a button:
+To fix who plays as whom, open **Controller Order** from **Settings > Built-in Emulator > Controls**, or from the **Controls** tab of the in-game settings overlay. It opens full screen with four seats, all open:
 
-- Press a button on each controller in player order. Each press claims the next open seat.
-- Press a button again on a seated controller to give up its seat, or tap the filled seat.
-- **Y** clears every seat. **Back** closes Controller Order.
+- On each controller in player order, press **A** or hold **LB + RB** together. Each one claims the next open seat, and the seat shows that controller's picture and battery. A handheld's own controls show the handheld itself, with two screens on a dual-screen device.
+- Press **A** on a controller that already has a seat when the order is right. That closes Controller Order.
+- Tap a filled seat to give it up.
+- **Y** clears every seat. **B** closes Controller Order.
+
+Handhelds from AYN, Retroid and AYANEO count as built-in controls even in their Xbox controller mode.
 
 Your first claim replaces the saved order. Seats are saved per controller as you claim them and apply to every game until you clear them.
 
