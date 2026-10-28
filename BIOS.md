@@ -18,6 +18,8 @@ Go to **Settings > BIOS Files**. You'll see:
 
 Tap **Download Missing** (global or per-platform) to fetch BIOS from your RomM server. Files are verified against the RomM-reported MD5 hash; a mismatched download is discarded and retried.
 
+Firmware removed from your RomM server drops off this list at the next library sync, and so does firmware RomM reports as missing from its folder. A file you already downloaded stays on your device and in the list while RomM reports it missing, so a short outage on the server doesn't take it away.
+
 ## Distributing BIOS to emulators
 
 Once downloaded, BIOS has to be placed where each emulator looks for it:
@@ -28,21 +30,16 @@ Once downloaded, BIOS has to be placed where each emulator looks for it:
 
 ## Original Xbox (hakuX)
 
-Original Xbox needs three files, and all three are required before a game will boot:
+hakuX 1.2 and newer boot games without a BIOS, MCPX ROM or hard disk image. Two files are optional:
 
 | File | What it is |
 |------|------------|
 | `Complex_4627.bin` | Flash ROM / BIOS. Also ships as `Complex_4627v1.03.bin` |
 | `mcpx_1.0.bin` | Xbox MCPX boot ROM |
-| `xbox_hdd.qcow2` | Xbox hard disk image. Any compatible 8GB prebuilt image also works |
 
-A retail Xbox BIOS will not boot games here. hakuX inherits xemu's unimplemented DRM handling, which is why the modified Complex 4627 build is the one to use.
+hakuX reads them only to re-sign saves you copy over from a real console. They appear in Settings > BIOS Files under the Xbox platform and download from RomM like any other firmware.
 
-They appear in Settings > BIOS Files under the Xbox platform and download from RomM like any other firmware.
-
-**Distribute cannot reach hakuX.** hakuX imports its system files through its own setup wizard and keeps them in private storage, so Argosy has no folder to place them in and the Distribute button will not reach it.
-
-Copy them out instead: open **Settings > Platforms > Xbox**, choose **Copy to...**, and pick a folder you can browse to. Then run hakuX's setup wizard and select each file from that folder in turn. The wizard renames them as it imports, so the names above only matter on the Argosy side.
+Argosy no longer downloads `xbox_hdd.qcow2`, and removes any copy from its BIOS folders to free the space. The file on your RomM server is left alone.
 
 ## PS3 (aPS3e)
 

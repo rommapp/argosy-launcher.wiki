@@ -38,7 +38,7 @@ ARMSX1 boots the BIOS for the console model selected in its own settings, so aft
 - Dolphin, PPSSPP, 3DS emulators (no BIOS needed)
 - Arcade emulators (ROM-specific)
 - Xbox 360 (XenDroid, AX360E) -- no BIOS needed
-- Original Xbox (hakuX) -- BIOS is required but cannot be distributed to it; copy the files to a folder yourself and point hakuX's setup wizard at that folder (see [BIOS](BIOS)). Saves do not sync, because hakuX keeps them inside the hard disk image rather than as files on the device (see [Save Sync](Save-Sync))
+- Original Xbox (hakuX) -- no BIOS needed from hakuX 1.2 on (see [BIOS](BIOS)). Saves sync only on devices with a root access method: AYN, Retroid and some Ayaneo handhelds, because hakuX 1.2 keeps them in private storage with no way to set a custom save path (see [Save Sync](Save-Sync#original-xbox-saves))
 - PS3 (aPS3e) -- needs `PS3UPDAT.PUP` firmware, imported through the emulator's own installer (see [BIOS](BIOS))
 
 ## Built-in Emulator Limitations

@@ -18,6 +18,7 @@ Sync quality depends on the emulator:
 - **Built-in emulator** — full sync support.
 - **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
 - **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
+- **hakuX** syncs Original Xbox saves on the same devices; see [Original Xbox saves](#original-xbox-saves).
 - **Lemon** syncs Switch saves the same way Eden does.
 - **Ryujinx, Kenji-NX, Skyline and Strato** sync from the save folders each of them actually writes to.
 - **PPSSPP** (standalone and Gold) syncs from the memory stick it is actually running from. Argosy recognises that stick by the settings file PPSSPP keeps on it, so an old `PSP` folder left elsewhere on the device is ignored, and if PPSSPP's storage moves to another of its usual locations Argosy follows it. A **Save Path** you set yourself in Argosy takes priority.
@@ -54,7 +55,9 @@ GameCube saves are placed in Dolphin's USA, EUR or JAP memory card folder by the
 
 ### Original Xbox saves
 
-Original Xbox saves do not sync. hakuX writes them inside the Xbox hard disk image you supply, rather than to files on the device, so there is no per-game save for Argosy to read or upload. Games still save normally and your progress is kept in that disk image; back the image up yourself if you want a copy. Xbox 360 is unaffected and syncs normally.
+hakuX 1.2 and newer keep each game's saves as a folder in the app's private storage. hakuX has no setting to move them, so Argosy can only reach them through a device's root access method. Original Xbox saves sync on AYN and Retroid handhelds and on Ayaneo devices that offer root access; on other devices they stay on the device. Xbox 360 is unaffected and syncs normally.
+
+Saves made in hakuX 1.2 carry over between devices as they are, unless you imported your own console's EEPROM into hakuX.
 
 ## Ownership across accounts
 
