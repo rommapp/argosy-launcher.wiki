@@ -81,7 +81,10 @@ Running it again also fills in anything missing from apps it added earlier, so a
   downloaded content into Base game, Updates, DLC, Hacks, and Soundtrack, with sizes.
   Highlight a category and delete just that — updates, DLC, and soundtracks re-download
   from your library — while deleting the Base game removes the whole game, with the option
-  to keep or also remove its soundtrack.
+  to keep or also remove its soundtrack. Each game also shows which drive it is on and
+  whether RomM has it.
+- **Local-only** lists games on this device that RomM does not have. LT and RT switch
+  between **All**, **Internal**, **SD card** and **Unknown** to filter by drive.
 - **Caches & System** lists every cache (cover art, save/state, screenshots, extracted
   ROMs, shaders, BIOS, cores) with a clear action for each. Clearing the
   save cache is blocked while you have saves waiting to upload.

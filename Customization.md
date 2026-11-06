@@ -39,6 +39,7 @@ The pack applies wherever Argosy shows an app icon: the Apps screen, the home sc
 - **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
 - **Hide System Navigation Bar** and **Hide System Status Bar** — on by default. Turn either off to keep Android's navigation buttons or status bar visible in the launcher; games and video playback still hide both.
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
+- **Screen orientation** keeps Argosy and built-in games in **Landscape** or **Portrait**, whatever the device's rotation lock says. **Auto** follows the device. The same setting is on the quick settings panel.
 - **Quick Panel in Other Emulators** lets you hold Back in a game running in another emulator to open the quick panel. It needs Argosy's Accessibility Service, from **Settings > Permissions**. See [Navigation](Navigation#getting-around).
 - **Status Bar** — show or hide the **Clock**, **Battery** and **Network** indicators.
 - **Presentation** — how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
