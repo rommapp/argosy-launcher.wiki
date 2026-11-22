@@ -29,6 +29,10 @@ The same Storage & Sync page exposes:
 
 Both have the same override pattern (browse, reset). For RetroArch platforms these are read-only values pulled from `retroarch.cfg`. See [Save Sync](Save-Sync) for how Argosy uses these paths.
 
+## Emulator save folders with Magisk or Shizuku
+
+When Argosy finds Magisk or a running Shizuku on the device, it asks to use it to reach emulator save folders. Shizuku covers save folders only; keeping games running in the background needs root.
+
 ## Per-game save path
 
 A single game can override the platform's save path: open the game's details and pick **Per-Game Settings > Save Path** (file-based emulators only). The per-game path wins over the platform override and the emulator default, and can be reset to inherit again. It is tied to the game's current emulator, so changing the game's emulator resets it.
@@ -82,7 +86,8 @@ Running it again also fills in anything missing from apps it added earlier, so a
   Highlight a category and delete just that — updates, DLC, and soundtracks re-download
   from your library — while deleting the Base game removes the whole game, with the option
   to keep or also remove its soundtrack. Each game also shows which drive it is on and
-  whether RomM has it.
+  whether RomM has it. The platform list sorts by **Platform order** or **Largest first**,
+  and a platform's game list by **Largest first**, **A to Z** or **Least recently played**.
 - **Local-only** lists games on this device that RomM does not have. LT and RT switch
   between **All**, **Internal**, **SD card** and **Unknown** to filter by drive.
 - **Caches & System** lists every cache (cover art, save/state, screenshots, extracted

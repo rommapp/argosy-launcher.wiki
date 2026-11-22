@@ -10,6 +10,8 @@ Argosy integrates with [RetroAchievements](https://retroachievements.org/) (RA) 
 
 RA integration is only active for games played on the built-in emulator. External emulators handle their own RA support (or don't).
 
+If you start a game that has achievements before signing in, the built-in emulator reminds you once to sign in from Settings.
+
 ## Casual and Hardcore modes
 
 Each game launch chooses a mode:
@@ -52,4 +54,4 @@ Recaps work from your RomM server's achievement data. Adding your RetroAchieveme
 - **Save states** — not offered in hardcore, including from a paired companion screen; see [Save States](Save-States).
 - **Rewind** — blocked in hardcore; see [Rewind](Rewind).
 - **Cheats** — blocked in hardcore; enabling one taints the session. See [Cheats](Cheats).
-- **Save sync** — a hardcore save can't be silently merged with a casual save. When there's a cross-mode conflict, Argosy shows a Keep Hardcore / Downgrade to Casual / Keep Local modal. See [Save Sync](Save-Sync).
+- **Save sync** — a hardcore save can't be silently merged with a casual save. When there's a cross-mode conflict, Argosy shows a Keep Hardcore / Downgrade to Casual / Skip Sync modal. See [Save Sync](Save-Sync).

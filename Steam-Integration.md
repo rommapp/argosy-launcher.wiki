@@ -62,7 +62,7 @@ If no Steam launcher is installed, Argosy points you to the setup section first.
 
 GameNative is not the only app that can run your Steam games. Argosy also hands Steam games to **GameHub** and **DroidDeck** when they are installed. Argosy passes the game's Steam app ID, and the launcher takes it from there, the same way GameNative does.
 
-DroidDeck is listed in **Settings > Managed Installers** next to GameNative, so you can install it and keep it updated from inside Argosy.
+GameNative and DroidDeck are listed in **Settings > Managed Installers**, so you can install them and keep them updated from their GitHub releases inside Argosy. **Include Prereleases** on an entry also offers its beta and nightly builds. **Add Repository** tracks another app from a GitHub repository link.
 
 Each Steam game launches with **Auto** unless you choose otherwise. Auto uses the first installed launcher in this order: GameHub, then GameNative, then DroidDeck. To pin a game to one launcher, open the game's details menu and choose **Change Launcher**. A launcher you pin stays in place until you change it.
 

@@ -85,6 +85,10 @@ Multiplier for the Fast Forward hotkey: 2x, 4x, or 8x. See [Hotkeys](Hotkeys) fo
 
 Enabled by default. Routes audio through Android's low-latency path so input-to-sound delay stays small. Turn this off only if you are troubleshooting audio glitches or popping -- on some devices the low-latency path has buffer issues that the standard path doesn't.
 
+## Audio Latency
+
+Sets the size of the audio buffer. **Auto** sizes it from the core's frame timing; the other values fix it at 32 to 256 ms, in 16 ms steps. A change applies to a running game straight away.
+
 ## Skip Duplicate Frames
 
 When the emulator's native refresh rate doesn't divide evenly into your display's refresh rate, frames can be repeated to fill the gap. Skipping those duplicates keeps audio tempo closer to the emulator's intended timing, at the cost of occasional visible stutter. Most users should leave this off; enable it only if audio sounds pitched or wobbly.

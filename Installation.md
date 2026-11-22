@@ -4,7 +4,7 @@
 
 Before installing Argosy, you need:
 - A running [RomM server](https://github.com/rommapp/romm) with your game library configured
-- Your RomM server URL and login credentials
+- Your RomM server URL, and a RomM account signed in on another device to approve Argosy (or a pairing code from the RomM web UI)
 
 > RomM is required for initial setup. There is no local-only mode during first launch.
 
@@ -25,6 +25,10 @@ Each release ships three APKs:
 - `argosy-vX.Y.Z.apk` — universal fallback that runs on either architecture
 
 If you're not sure, the universal APK works everywhere at the cost of a larger file. Once installed, the in-app self-updater will pick the matching ABI APK automatically on subsequent updates.
+
+## Updates
+
+When a new release is out, Argosy shows **Argosy X is available** with its release notes. Choose **Install**, **Skip This Version** or **Later**. **Settings > About** also checks for updates, and **Beta Updates** there opts into pre-release builds.
 
 ## Install the APK
 
@@ -49,6 +53,7 @@ Argosy runs fine without its accessibility service. Turn it on for these feature
 
 - **Quick panel in other emulators.** Hold Back during a game in another emulator to open the quick panel over it.
 - **Home in the built-in emulator.** Tap Home for the prompt to return to Argosy. Hold it to leave the game running in the background and open Resume.
+- **Home in other emulators.** On rooted devices, holding Home in a game Argosy launched opens Resume. Turn it off with **Settings > Navigation > Hold Home for game switcher**.
 - **Home and Back combos.** Controller combos that work as Home and Back while another app is open. Holding the guide button in another app opens Resume.
 - **Save screenshots from other emulators.** Argosy captures the screen when a game saves, with no capture prompt. Rooted devices use root for this instead.
 - **Screen focus on dual-screen devices.** Moves the controller to the right screen when the device blocks Argosy's usual method.
@@ -73,6 +78,8 @@ Argosy requests several permissions during setup. Here's what each one does:
 | **Usage Stats** | Track play time and detect when games are closed |
 | **Internet** | Connect to RomM server, download cores and metadata |
 | **Notifications** | Show download progress and sync status |
+| **Display over other apps** (recommended) | Argosy's notices, the save sync marker, the quick panel and the resume overlay over emulators |
+| **Battery: Unrestricted** (recommended) | Keeps downloads, caching and Argosy running during long sessions |
 | **Foreground Service** | Continue downloads/syncs when app is backgrounded |
 | **Vibrate** | Haptic feedback during gameplay |
 | **Wake Lock** | Keep device awake during gameplay and downloads |
@@ -80,6 +87,12 @@ Argosy requests several permissions during setup. Here's what each one does:
 | **Accessibility Service** (optional) | Hotkeys and the quick panel outside Argosy; see [Accessibility service](#accessibility-service) |
 
 All permissions are explained in-app when requested. You can review permission status in Settings > Permissions.
+
+## Root and Shizuku
+
+When Argosy finds Magisk or a running Shizuku, it asks whether to use it. Both let Argosy reach emulator save folders. Root also turns on root features, such as keeping games in other emulators open in the background; Shizuku gives save folder access only.
+
+On a rooted device, **Settings > About > Stop Crashes on Heavy Emulators** makes Argosy a system app so Android doesn't close it when a demanding emulator uses most of the RAM. **Remove From System Apps** undoes it (needs a reboot).
 
 ## What's Next
 

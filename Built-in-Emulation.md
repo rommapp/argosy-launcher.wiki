@@ -21,6 +21,8 @@ Cores are not bundled with the APK. Argosy downloads the appropriate core from t
 
     https://buildbot.libretro.com/nightly/android/latest/<abi>/
 
+armGBA (Game Boy, Game Boy Color, GBA) is the exception. Libretro does not build it, so Argosy downloads it from its author's latest GitHub release.
+
 If you launch a game for a platform that has no core installed yet, Argosy downloads the default core for that platform automatically before the game starts. You can also opt into bulk core downloads during first-run setup, or fetch cores ahead of time from **Settings > Built-in Emulator > Manage Cores**.
 
 In Manage Cores, each core shows:
@@ -78,6 +80,8 @@ To switch cores:
 
 If you switch to a core that isn't installed yet, Argosy downloads it on the next launch.
 
+Game Boy, Game Boy Color and GBA can also use armGBA, and ScummVM games run on the built-in ScummVM core.
+
 Some systems have no alternative in the built-in emulator (e.g. GameCube uses Dolphin, PSP uses PPSSPP). In those cases the platform setting only exposes the one option.
 
 ## Core Options
@@ -90,7 +94,7 @@ Some cores expose their own settings -- renderer, screen layout, BIOS behavior, 
 
 Most options apply immediately; a few only take effect after the game is relaunched, and those say so in their description. The in-game tab is greyed out for cores that have no configurable options.
 
-Play! (PS2) and Retro-8 (PICO-8) shipped as built-in options in v1.3.0. Like every newly added libretro core, both are considered **unstable** until they've gone through real-device testing — expect rough edges, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+Retro-8 (PICO-8) is considered **unstable** until it has gone through real-device testing. Report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
 ARMSX2 is the built-in PlayStation 2 core. It runs on 64-bit devices only (see [ARM Architecture](#arm-architecture-armv7-vs-armv8) above). It is **unstable** until it has been through real-device testing; report crashes, rendering issues or save problems at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
@@ -151,6 +155,10 @@ Games that read tilt or rotation use your device's own motion sensors in these b
 | Dolphin | Wii games, through the Wii Remote's motion |
 
 **Motion controls** in **Settings > Built-in Emulator > Controls** turns this on or off, globally or per platform. The in-game settings overlay's **Controls** tab has the same switch. It is on by default and shows for Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS and Wii. With it off, a core that has stick controls for tilt (Dolphin, VBA-M) uses those instead. Motion is never sent during netplay.
+
+### Gyro aim
+
+On Wii, turning the device moves the Wii Remote's aim. **Gyro aim sensitivity**, **Invert gyro aim horizontally** and **Invert gyro aim vertically** sit under **Motion controls**. Bind **Recenter Gyro Aim** in [Hotkeys](Hotkeys) to make the way the device points now the center of the aim.
 
 ### Sunlight
 

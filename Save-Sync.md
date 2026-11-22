@@ -31,7 +31,7 @@ When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory
 
 A standard `.ps2` card file, such as the `Mcd001.ps2` most PS2 emulators create, holds every game's saves on one card. Argosy syncs those cards too, one game at a time; see [Shared memory cards](#shared-memory-cards) below.
 
-**ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer. Folder cards on an SD card sync too.
+**ARMSX2 note:** if you picked a custom system folder in ARMSX2's setup wizard, your memory cards live in `<that folder>/memcards` instead of the app's default directory. Point the emulator's **Save Path** in Argosy's settings at that `memcards` folder. Folder-type cards on a custom system folder require ARMSX2 Refresh 2.4.8 or newer. Folder cards on an SD card sync too. A memory card you set for one game in ARMSX2's per-game settings is the card Argosy syncs for that game.
 
 ### Shared memory cards
 
@@ -49,7 +49,7 @@ Dreamcast sync works through the **built-in emulator**, which gives each game it
 
 ### Wii and GameCube saves
 
-Wii saves from the **built-in Dolphin core** sync as whole save folders, one per game, kept under the built-in saves folder at `User/Wii/title/00010000/<title id>`. Standalone Dolphin uses the same layout, so a Wii save carries over when you move a game between the built-in core and standalone Dolphin, in either direction.
+Wii saves from the **built-in Dolphin core** sync as whole save folders, one per game, kept under the built-in saves folder at `User/Wii/title/00010000/<title id>`. Standalone Dolphin uses the same layout, so a Wii save carries over when you move a game between the built-in core and standalone Dolphin, in either direction. Wii saves from RetroArch's Dolphin core sync too.
 
 GameCube saves are placed in Dolphin's USA, EUR or JAP memory card folder by the game's region. Korean games use the JAP folder, as Dolphin does.
 
@@ -90,7 +90,7 @@ If Argosy can't move the save, it tells you with a notice titled "Couldn't move 
 
 ## When sync runs
 
-- **On game exit** — the current save is uploaded to RomM.
+- **On game exit** -- the current save is uploaded to RomM. A save that has not changed, or whose only change is the game's clock data, is not uploaded again.
 - **On game launch** — Argosy first compares the save on disk with your active version. With Secure Saves on, a save changed outside Argosy is backed up and your active version is put back; with it off, the save on disk becomes your new version. Then Argosy asks RomM for a newer save and pulls it if found.
 - **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
 - **Manual** — the **Save Sync** screen (in the menu, or **Settings > Saves > Manage Save Sync**) lists your games' saves with a button to sync now.
@@ -135,11 +135,11 @@ The **Save Sync** screen shows one card per game with every save slot for that g
 
 ### RetroAchievements hardcore conflict
 
-If you have a local save that was made outside hardcore mode and the server save was made in hardcore mode (or vice versa), Argosy stops and asks what to do:
+If the server's save no longer meets the requirements for hardcore mode, for example because it was changed outside Argosy, Argosy stops and asks what to do:
 
-- **Keep Hardcore** — upload your local save and discard the server version. You keep earning hardcore achievements.
-- **Downgrade to Casual** — pull the server save. You'll keep your progress but achievements from this point count as casual only.
-- **Keep Local** — skip the sync for this session; play with your local save.
+- **Keep Hardcore** -- upload your local save to the server. You keep earning hardcore achievements.
+- **Downgrade to Casual** -- use the server save. You keep its progress, but lose hardcore status.
+- **Skip Sync** -- launch without syncing.
 
 Hardcore mode requires save integrity, so the app cannot silently merge across modes.
 

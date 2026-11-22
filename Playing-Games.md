@@ -22,9 +22,11 @@ Press Start to open the context menu for additional options — manage saves, se
 
 Game Details also shows **Related Games** — titles from the same series and franchise, plus similar games by genre and era (re-sync your library to populate it).
 
-If the game isn't downloaded, Argosy downloads it first automatically. When a save exists — locally or on your RomM server — launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
+If the game isn't downloaded, Argosy downloads it first automatically. To stream it from your RomM server instead, see [RomM Integration](RomM-Integration). When a save exists — locally or on your RomM server — launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
 
 While a game starts, a progress overlay shows each step: checking and syncing your save, downloading the core, preparing system files, and launching. Press **B** or tap **Cancel** to stop the launch. A save or core already downloading finishes in the background, so nothing is left half-written. If you launch again right away, Argosy waits for the cancelled launch to finish first.
+
+Launching a game that is still open in the background brings it straight back, with no save check, since the emulator still holds the save. If its emulator is busy with a different game, Argosy asks before closing that one (**Close and Launch**). When the built-in emulator has no room for another open game, Argosy asks which open game to close; it saves first.
 
 ## Emulator selection and Per-Game Settings
 
@@ -56,7 +58,7 @@ If RomM has a manual or walkthrough for a game, it downloads with the game and o
 
 ## Multiple screens
 
-On a device with more than one screen, **Display Target** picks which screen a game opens on, per platform or per game. See [Multi-Screen](Dual-Screen).
+On a device with more than one screen, **Display Target** picks which screen a game opens on, per platform or per game. Emulators that draw both of a console's screens (Azahar, MelonDualDS, PokeDaisy, and the built-in DS and 3DS cores) open on the screen that can show both, unless you pick a screen as you launch. See [Multi-Screen](Dual-Screen).
 
 ## In-game (built-in emulator)
 
@@ -76,11 +78,17 @@ The in-game menu includes:
 - **View Manual** and **View Walkthrough**, and on wide screens **Walkthrough Beside Game**, which moves the game over and keeps the walkthrough open next to it while you play
 - Quit Game
 
+Press Home to go back to Argosy. **Return to Argosy?** asks first; turn this off with **Settings > Built-in Emulator > Controls > Confirm Return to Argosy**. A netplay session always asks, because leaving ends it. While games stay open in the background, holding Home leaves the game running and opens **Resume**, the list of open games. Home needs the [accessibility service](Installation#accessibility-service).
+
 ## In-game (external emulators)
 
-Argosy launches the game, but the emulator handles controls and menus from there. Argosy detects when the emulator exits and returns to the library.
+Argosy launches the game, but the emulator handles controls and menus from there.
 
-**Settings > Emulators > Close Emulator When Returning to Argosy** closes the emulator once its save has synced, so it doesn't keep running in the background. It is off by default, because progress you haven't saved in the emulator is lost when it closes.
+## Games left open
+
+By default a game stays open in the background when you go back to Argosy, and launching it again picks up where you left it. Built-in games stay open on any device; games in other emulators stay open only on rooted devices.
+
+**Settings > Platforms > Close Games When Returning to Argosy** closes the game once its save has synced instead. Progress you haven't saved in the game is lost when it closes.
 
 ## After playing
 

@@ -6,7 +6,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 
 | Emulator | Issue | Workaround |
 |----------|-------|------------|
-| ScummVM | Requires `.scummvm` config file | Configure games in ScummVM first |
+| ScummVM (standalone) | Requires `.scummvm` config file | Configure games in ScummVM first, or use the built-in ScummVM core |
 | Vita3K | Games must be pre-installed | Install VPK in Vita3K before launching |
 | Lemuroid | No intent launching | Open Lemuroid manually |
 | Redream | Fails on Android 13+ | Use Flycast instead |
@@ -17,6 +17,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Platform | Built-in Core | External Option | Notes |
 |----------|---------------|-----------------|-------|
 | Nintendo 3DS | Azahar | Azahar, Citra, Citra MMJ | New in v2.8.0. 64-bit devices only. Games must be decrypted. Alongside `.3ds`, `.cci`, `.cia`, `.cxi` and `.app`, the compressed dumps `.z3ds`, `.zcci` and `.zcxi` are recognised. No BIOS or firmware needed |
+| Nintendo Switch 2 | None | Eden NX2 | `.nup` files. Switch keys and firmware are not installed into Eden NX2 by Argosy; set them up in the emulator |
 | Original Xbox | None | hakuX | New in v2.6.0. No built-in core. hakuX 1.2 and newer need no BIOS (see [BIOS](BIOS)). Saves sync only on devices with a root access method (see [Save Sync](Save-Sync#original-xbox-saves)) |
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
 | Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |
@@ -38,8 +39,11 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 
 | Emulator | Platform | Notes |
 |----------|----------|-------|
-| Eden Duo | Nintendo Switch | A fork of Eden. Argosy launches it the same way as Eden, and its saves sync the same way Eden's do. Pick it per platform or per game like any other emulator |
-| PokeDaisy | Game Boy, Game Boy Color, GBA, DS | New in v2.25.0. Opens on your largest screen since it draws both screens itself |
+| Eden Duo | Nintendo Switch | A fork of Eden. Argosy launches it the same way as Eden, and its saves sync the same way Eden's do. Pick it per platform or per game like any other emulator. With Eden not installed, **Distribute** in BIOS Files installs Switch keys and firmware into it (see [BIOS](BIOS#switch-eden)) |
+| Eden NX2 | Nintendo Switch 2 | A fork of Eden for `.nup` games |
+| Pizza Boy Double Slice | DS | Launches the same way as the other Pizza Boy emulators |
+| armGBA (built-in core) | Game Boy, Game Boy Color, GBA | Downloaded from its author's GitHub releases rather than the Libretro buildbot. Pick it in **Settings > Platforms > [Platform] > Core** |
+| PokeDaisy | Game Boy, Game Boy Color, GBA, DS | Opens on the device's main screen since it draws both screens itself |
 | Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 | XenDroid+ | Xbox 360 | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 

@@ -54,11 +54,11 @@ RetroArch organizes saves by core (e.g., `saves/snes9x/`, `saves/gambatte/`). If
 
 **Q: Sync conflict with "Hardcore" prompt**
 
-This appears when you have RetroAchievements hardcore mode enabled but your local save differs from what's on the server. You must choose:
+This appears when the server's save no longer meets the requirements for RetroAchievements hardcore mode, for example because it was changed outside Argosy. You must choose:
 
-- **Keep Hardcore**: Discard your local save, use the server save, keep earning achievements
-- **Downgrade to Casual**: Keep your local progress, but achievements won't count for hardcore
-- **Keep Local**: Skip sync for now, play with your local save
+- **Keep Hardcore**: Upload your local save to the server and keep hardcore status
+- **Downgrade to Casual**: Use the server save and lose hardcore status
+- **Skip Sync**: Launch without syncing
 
 This exists because hardcore mode requires save integrity - you can't mix local and server saves.
 
@@ -81,9 +81,9 @@ This is often a path format issue, especially with external storage (USB drives,
 
 **Q: ScummVM games won't launch**
 
-ScummVM requires games to be registered in its own database before external apps can launch them.
+The standalone ScummVM app requires games to be registered in its own database before external apps can launch them.
 
-**Fix:** Open ScummVM directly, go to "Add Game", point it at your game folders. Once ScummVM knows about the game, Argosy can launch it.
+**Fix:** Open ScummVM directly, go to "Add Game", point it at your game folders. Once ScummVM knows about the game, Argosy can launch it. The built-in emulator also has a ScummVM core.
 
 **Q: PS Vita games open Vita3K but don't start the game**
 
@@ -93,9 +93,11 @@ Vita3K requires games to be installed within it first. Argosy passes the game's 
 
 **Q: Switch games won't launch - missing keys**
 
-Switch emulators require encryption keys (`prod.keys`) that Argosy cannot provide for legal reasons.
+Switch emulators require encryption keys (`prod.keys`) and firmware dumped from your own Switch console. Argosy does not provide them.
 
-**Fix:** Obtain keys from your own Switch console and place them in the emulator's keys directory. Each emulator has a different location - check that emulator's documentation.
+**Fix for Eden and Eden Duo:** upload `prod.keys` and the firmware `.zip` to RomM under the Switch platform, download them in Settings > BIOS Files, then press **Distribute**. See [BIOS](BIOS#switch-eden).
+
+**Fix for other Switch emulators, including Eden NX2:** place the keys in the emulator's keys directory. Each emulator has a different location - check that emulator's documentation.
 
 ## Device-Specific
 

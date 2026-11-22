@@ -2,8 +2,6 @@
 
 Argosy can connect to a [Jellyfin](https://jellyfin.org) server and put your films and shows alongside your games -- on the home screen, in search, and in the library.
 
-Media arrived in v2.8.0 and reached the second screen in v2.9.0. It has had limited testing outside the developers' own servers, so if something misbehaves, [report it](https://github.com/rommapp/argosy-launcher/issues).
-
 Media is entirely optional. Argosy works exactly as before if you never connect a server, and the media rows and tabs stay hidden until you do.
 
 ## Connecting a server
@@ -15,6 +13,8 @@ Media is entirely optional. Argosy works exactly as before if you never connect 
 3. **Sync Library** pulls your libraries in. Run it again whenever you have added a lot to the server.
 
 If your server has Quick Connect turned off, **Sign In With Password** takes a username and password instead.
+
+If your server requires a client certificate (mTLS), import a `.p12` or `.pfx` file under **Client Certificate** and turn on **Use for Jellyfin**. It is the same certificate RomM uses; see [RomM Integration](RomM-Integration#connection).
 
 ## Browsing
 

@@ -1,12 +1,10 @@
 # Home Screen Layouts
 
-The home screen is no longer only the carousel. Argosy ships three layouts -- **Carousel**, **Auto Grid**, and **Custom Grid** -- and each one has its own options.
-
-Everything on this page is new in v2.6.0 and has had limited testing on hardware. If a layout misbehaves, [report it](https://github.com/rommapp/argosy-launcher/issues).
+Argosy has four home layouts -- **Carousel**, **Auto Grid**, **Custom Grid** and **Columns** -- and each one has its own options. A new install starts on **Columns**.
 
 ## Choosing a layout
 
-**Settings > Interface > Home Screen > Layout** opens with a live preview of the current layout, and below it a row of three tiles: **Carousel**, **Auto Grid**, **Custom Grid**. Move to the row and press Left/Right (or tap a tile) to switch; the preview updates as you go.
+**Settings > Interface > Home Screen > Layout** opens with a live preview of the current layout, and below it a row of four tiles: **Carousel**, **Auto Grid**, **Custom Grid**, **Columns**. Move to the row and press Left/Right (or tap a tile) to switch; the preview updates as you go.
 
 Two things worth knowing before you start:
 
@@ -18,6 +16,8 @@ The rows underneath the selector change with the layout, so you only ever see th
 ## Box Art
 
 **Box Art** sits right under the layout selector and applies to all of Home: **2D Cover** draws flat covers, **3D Box** shows RomM's own 3D box image for every game that has one, and the flat cover for the rest. With **2D Cover**, a game with no cover shows its 3D box image instead. The title appears only when no image loads. The row only appears once at least one game in your library has 3D box art, or while it is already set to 3D Box. See [RomM Integration](RomM-Integration#artwork-and-media) for where the art comes from.
+
+How covers are drawn, their shape, border and effects, is set in **Settings > Interface > Box Art**. See [Customization](Customization#box-art-styling).
 
 ## Carousel
 
@@ -43,12 +43,13 @@ A grid that fills itself from your library, one home section at a time. Nothing 
 | **Scroll Direction** | Vertical / Horizontal | Which way the grid scrolls |
 | **Columns** / **Rows** | 2-8 | How many lanes run across the axis you are *not* scrolling along. The row is labeled **Columns** when scrolling vertically and **Rows** when scrolling horizontally |
 | **Show Titles** | On / Off | Show the focused game's title above the grid |
+| **Show Every Game** | On / Off | Scroll a platform's whole library instead of stopping at View All |
 
 The D-pad moves within the section. The **shoulder buttons** switch sections, and so does pressing past the last lane on either side.
 
 ## Custom Grid
 
-A grid you arrange yourself, in pages of cells. A cell can hold a game, a collection, an installed app, or a piece of media, and a tile can be grown to cover more than one cell.
+A grid you arrange yourself, in pages of cells. A cell can hold a game, a collection, an installed app, a piece of media, a widget, a folder of other tiles, or a picture, and a tile can be grown to cover more than one cell.
 
 ### Options
 
@@ -63,11 +64,24 @@ A grid you arrange yourself, in pages of cells. A cell can hold a game, a collec
 
 ### Filling a page
 
-Move the cursor to an empty cell and press **A** to open the **Add to Grid** picker. It has four tabs -- **Games**, **Collections**, **Apps**, **Media** -- switched with the **shoulder buttons**. **Y** opens search, **A** places the entry on the cell you came from, **B** closes.
+Move the cursor to an empty cell and press **A** to open the **Add to Grid** picker. It has five tabs -- **Games**, **Collections**, **Apps**, **Media**, **Widgets** -- switched with the **shoulder buttons**. **Y** opens search, **A** places the entry on the cell you came from, **B** closes.
 
 Only installed games are offered. A grid you curate is somewhere you reach for something to play rather than something to fetch.
 
 The **Media** tab appears once you have connected a media server, or on a device that can play a video file you already have. See [Media](Media).
+
+The **Widgets** tab holds:
+
+| Entry | What it places |
+|-------|----------------|
+| **Random game** | Picks a game from your library |
+| **Continue** | Jumps back into your last game |
+| **RetroAchievements** | Your points and latest unlocks |
+| **Library link** | A saved view of your library |
+| **Folder** | Groups tiles of any kind under one tile |
+| **Auto folder** | Fills itself with the games a rule matches |
+| **Image** | A picture that fills its cells |
+| **Sticker** | A cut-out picture with an optional outline |
 
 ### What a tile does
 
@@ -123,6 +137,10 @@ By touch: tap a cell to move the cursor there, tap again to act on it. Long-pres
 - **Open on screen** / **Play on screen** -- offered on app and game tiles when more than one screen is attached. Argosy remembers the screen you pick.
 - **Move or resize**
 - **Change what it plays** -- offered on a media tile, to repoint it without rebuilding it.
+- **Move to folder** -- puts the tile in an existing folder or a new one.
+- **Rename folder** and **Appearance** -- offered on a folder. Appearance sets its **Cover** (Mosaic, Image or Sticker), **Backdrop** (None, Cover, blurred, or Image), accent color and tile size.
+- **Add outline**, **Change outline width** and **Change outline color** -- offered on a sticker.
+- **Edit decorations** -- works on the page's image and sticker tiles. **Finish editing decorations** ends it.
 - **Remove from grid** -- takes the tile off the page. The game itself stays on the device.
 - **Make game queue**, **Set the active game** and **Finish/skip game** -- offered on a collection tile, to play it one game at a time.
 - **Backdrop for this page** and **Music for this page** -- see [Page backdrop and music](#page-backdrop-and-music).
@@ -155,19 +173,47 @@ Each Custom Grid page carries its own backdrop and its own music, so a page of r
 | **This page's video** | The audio from a video tile on this page, if one is placed |
 | **Your soundtracks** | Any track from your soundtrack library |
 
+## Columns
+
+A row of columns side by side, each one a theme of games. Each column heads its games with the theme name and a short reason, such as "A year ago this week". The focused column's border follows the **Border Style** and **Border Thickness** in **Settings > Interface > Box Art**.
+
+| Option | Values | What it does |
+|--------|--------|--------------|
+| **Columns on Screen** | Auto / 3 / 5 / 7 | How many columns fit across the screen. Auto follows the screen's shape |
+| **Info Band** | On / Off | Title, facts and recent play of the focused game below the columns |
+| **Show Every Game** | On / Off | Each column holds all of its games instead of a short list |
+| **Continue Column** | On / Off | Games you played most recently |
+| **Play It Again Column** | On / Off | Games you played this same week a year ago |
+| **Almost There Column** | On / Off | Games a few hours from their ending |
+| **Friends Playing Column** | On / Off | Games your friends are playing or played lately |
+| **Just Added Column** | On / Off | Games added to the library this week |
+| **Gathering Dust Column** | On / Off | Games you played, then left alone for months |
+| **Favorites Column** | On / Off | Your favorites |
+| **Pinned Collection Columns** | On / Off | A column for each pinned collection |
+| **Most Played Genre Column** | On / Off | Games in the genre you play most |
+| **Platform Columns** | On / Off | A column for each platform after the picked columns |
+
+## Content rows
+
+**Settings > Interface > Home Screen > Content** decides what else home shows:
+
+| Option | Layouts | What it does |
+|--------|---------|--------------|
+| **Installed Games Only** | All but Custom Grid | Only show downloaded games on home |
+| **New Games in Recent** | Carousel, Auto Grid | How many unplayed games added in the last day join the recent section: None, Up to 3, 5 or 10, or All |
+| **NEW Badge** | Carousel | Where the NEW badge sits on home cards (Right / Left), or Hidden |
+| **Media Libraries** | Carousel, Auto Grid | A row for each library on your media server |
+| **Continue Watching** | Carousel, Auto Grid, Columns | Movies and episodes you are part way through |
+| **Next Up** | Carousel, Auto Grid, Columns | The next episode of each show you are watching |
+
+The media rows only show anything once a media server is connected. See [Media](Media).
+
 ## Options that depend on the layout
 
 Not every row on the Home Screen settings page applies to every layout:
 
-- **Background** and **Video Wallpaper** (game artwork, custom image, blur, saturation, opacity, playback delay, mute) only appear under **Carousel**. An Auto Grid fills the screen with covers, so there is nothing behind it for those rows to tune. A Custom Grid page sets its backdrop per page instead, from the tile menu.
-- **Content > Installed Games Only** is hidden under **Custom Grid**, because you place every tile yourself and the picker already lists installed games only.
+- **Background** (game artwork, custom image, blur, saturation, opacity) only appears under **Carousel**. The grids and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from the tile menu.
+- **Video Wallpaper** (playback delay, mute) appears under **Carousel** and **Columns**, and under any layout on a multi-screen setup with the second screen in use.
+- **Installed Games Only** is hidden under **Custom Grid**, because you place every tile yourself and the picker already lists installed games only.
 
 See [Customization](Customization) for the background rows themselves.
-
-## Known rough edges
-
-The layouts rewrote how the home screen is built on both displays. Reports are especially useful for:
-
-- tiles not staying where you put them
-- the custom grid behaving differently on the companion screen
-- the two displays disagreeing about the layout

@@ -18,6 +18,8 @@ Argosy targets the latest three RomM releases. Older servers may still work, but
 
 Configure your RomM server in **Settings > RomM > Rom Manager**, or during the [first-launch wizard](First-Launch). You'll need your server URL (e.g. `http://192.168.1.100:8080`). On RomM 5.0+ Argosy uses device-managed registration (approve the device by scanning a QR code); older servers use an 8-character pairing code from the RomM web UI.
 
+A server with a certificate from a private certificate authority needs that certificate added with **Add Certificate** on the same screen. A server that requires a client certificate (mTLS) needs one imported under **Client Certificate**, as a `.p12` or `.pfx` file, with **Use for RomM** on. The same certificate can be used for Jellyfin; see [Media](Media).
+
 The connection rides out outages on its own. A failed attempt no longer drops you to disconnected; Argosy keeps retrying on a backoff for a few minutes and reconnects the moment the network returns (for example after wifi re-associates on wake). No re-login is needed after a server restart or a spotty connection.
 
 Argosy can hold more than one RomM account on the same device, each with its own library view, saves, and achievements while sharing one connection to the server. See [Accounts](Accounts).
@@ -53,6 +55,17 @@ Downloaded tracks land in the device's public Music folder under `Music/RomM/<Pl
 ## Downloading Games
 
 Games download on-demand when you launch them, or batch-download from Collections. Monitor progress in the Downloads section.
+
+## Streaming
+
+When your RomM server has emulator streaming set up, you can play a game that isn't on this device by streaming it from a server box.
+
+- **Settings > RomM > Games not on this device** picks **Download** or **Stream**. With **Stream**, games stream when the server can run them and download otherwise. The row only appears when streaming is available, and the choice is per RomM account.
+- Game menus on Home, in the Library and in game details offer **Stream on [box]**, or **Resume stream** while that game's stream is running.
+- Before the stream starts you pick a save and a state to start from. **Join** joins another player's open session as a second player.
+- The stream controls have **Save state**, **Load state**, **Next disc**, **Save and exit**, and **Leave session** for a session you joined.
+
+Your RomM account needs the Streaming read and write permissions. A RomM admin grants them to your group.
 
 ## Offline Use
 

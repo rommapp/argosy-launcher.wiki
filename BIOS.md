@@ -59,6 +59,14 @@ If that folder is still empty at launch, Argosy stops and shows "Missing BIOS fo
 
 Standalone PS2 emulators are different. NetherSX2 imports its BIOS through its own setup; see [NetherSX2 BIOS Troubleshooting](NetherSX2-BIOS-Troubleshooting).
 
+## Switch (Eden)
+
+Switch games need your console's `prod.keys` and a firmware dump. Upload both to RomM under the Switch platform, the firmware as a `.zip`. They appear in Settings > BIOS Files and download like any other firmware.
+
+**Distribute** installs them into Eden: the keys go into Eden's `keys` folder and the firmware is unpacked into its system storage. If Eden is not installed, they go to Eden Duo instead. Argosy checks the keys against the firmware first; when they don't match, it shows "Keys don't match this firmware" and installs nothing.
+
+Eden NX2 and the other Switch emulators are not covered. Install keys and firmware from inside those emulators.
+
 ## Where BIOS is stored
 
 By default, downloaded BIOS lives in Argosy's internal app directory, which is private to Argosy and not visible to other apps. That is fine for the built-in emulator and for emulators that accept a distributed copy.

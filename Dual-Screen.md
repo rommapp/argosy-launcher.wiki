@@ -39,7 +39,9 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 - **Cover Art** — Cover, 3D Box, or Title Only. Shown for the Cinematic layout. **3D Box** draws a box from the cover and spine scans, then falls back to RomM's 3D box image and then the cover; see [RomM Integration](RomM-Integration#artwork-and-media).
 - **Stats** — which details appear: developer, release year, players, genre, ratings, difficulty, play time, time to beat, achievements, and friends playing.
 
-When you move to another game, the background fades to the new one, and the cover and details fade in once you stop. Paging quickly through games only changes the background. On the Logo Only layout, a game's logo bobs gently while it is on screen; a game with no logo image shows its title, which stays still. With reduced motion on, every change is instant.
+When you move to another game, the background fades to the new one, and the cover and details fade in once you stop. Paging quickly through games only changes the background. On the Logo Only layout, a game's logo bobs gently while it is on screen; a game with no logo image shows its title, which stays still. With **Reduced motion** on (Settings > Interface), every change is instant.
+
+With **Show Video Wallpaper** on, the presentation screen plays the focused game's gameplay video from RomM, or its YouTube trailer when RomM has none. It doesn't play for a game that is running or with Reduced motion on.
 
 The presentation screen follows Home, Library and Collections, showing the focused game or collection. On the **Save Sync** screen it shows the highlighted game's play history instead: a calendar with the days you saved, when in the week you usually play, and how much you've played it on each device.
 
@@ -53,7 +55,7 @@ While you edit one platform's settings, the presentation screen shows that platf
 - **Apps** — the screen apps open on. It starts on the App Screen when there is one, otherwise Presentation.
 - **By Platform and App** — every platform and app, grouped under the screen it opens on now. Press A on one to pick its screen or **Use default**, and Y to reset it. LB and RB jump between screens.
 
-**Display Target** in platform settings, or in a game's options on its detail page, overrides the default for that platform or game. **Default** follows the Games setting above.
+**Display Target** in platform settings, or in a game's options on its detail page, overrides the default for that platform or game. **Default** follows the Games setting above. Emulators that draw both of a console's screens (Azahar, MelonDualDS, PokeDaisy) and the built-in DS and 3DS split open on the screen that can show both, whatever the Display Target, unless you pick a screen as you launch.
 
 To reorder pinned apps on the app bar, hold A on one and choose **Reorder**, then move it with Left/Right and press A to save or B to cancel. On a touch screen, press and hold an app and drag it.
 
@@ -61,12 +63,12 @@ To pick a screen as you launch, hold A on an app or game: in the Apps screen, th
 
 ## During play
 
-While a game runs on one screen, the other shows an in-game dashboard, driven by touch:
+While a game runs on one screen, the other shows an in-game dashboard, driven by touch, with your status bar (clock, battery) at the top:
 
 - **Session** — play time for this session, total time, sync status, and recent save states. Tap a state twice to load it.
 - **States**, **Trophies**, **Cheats** and **Settings** for the running game.
 - **Manual** and **Guide** — the game's manual and walkthrough, if it has them.
-- **Quit** — tap twice to end the game.
+- **Quit** — opens **Leave the game?**. **Return to Argosy** leaves the game running in the background; **Close game** stops it, and anything not saved in the game is lost. A game that can't be closed from here offers Return to Argosy only.
 
 ## Docks and televisions
 

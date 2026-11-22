@@ -34,13 +34,13 @@ The pack applies wherever Argosy shows an app icon: the Apps screen, the home sc
 
 **Settings > Interface** exposes:
 
-- **Language** — English, French, Spanish, German, Simplified Chinese, Traditional Chinese, Russian and Hindi. See [Languages](#languages) below.
+- **Language** — English, French, Spanish, German, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Russian and Hindi. See [Languages](#languages) below.
+- **Reduced motion** cuts animations, video previews and looping effects, for smoother performance on slower devices.
 - **UI Scale** — 50% to 150% in 5% increments. Useful on very small or very large screens.
 - **Compact Footer** — a thinner control guide bar, for when you want the hints without the height.
 - **Hide System Navigation Bar** and **Hide System Status Bar** — on by default. Turn either off to keep Android's navigation buttons or status bar visible in the launcher; games and video playback still hide both.
 - **Controller Grip** — shifts the interface up out of the area a clamp-on controller covers in portrait.
 - **Screen orientation** keeps Argosy and built-in games in **Landscape** or **Portrait**, whatever the device's rotation lock says. **Auto** follows the device. The same setting is on the quick settings panel.
-- **Quick Panel in Other Emulators** lets you hold Back in a game running in another emulator to open the quick panel. It needs Argosy's Accessibility Service, from **Settings > Permissions**. See [Navigation](Navigation#getting-around).
 - **Status Bar** — show or hide the **Clock**, **Battery** and **Network** indicators.
 - **Presentation** — how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
 - **Lock Screen Art** — while Argosy is your home app, the lock screen shows your library, or the game you left running, through Argosy's animated lock screen. It replaces your lock screen wallpaper for good. See [Animated lock screen](#animated-lock-screen) below.
@@ -69,9 +69,23 @@ Controller Grip only applies in portrait, and only on the device's own screen �
 - **Box Art** — 2D Cover / 3D Box. With 3D Box, games that have 3D box art show as a box in the grid. Grid layout only, and only shown once a game in your library has 3D box art. See [Home Screen Layouts](Home-Screen-Layouts#box-art) for where the box comes from.
 - **Default Region** and **Default Players** — the filters the Library opens with.
 
+## Box Art styling
+
+**Settings > Interface > Box Art** sets how game covers are drawn:
+
+| Group | Rows |
+|-------|------|
+| **Styling** | **Shape**, **Corner Radius** (None to XL), **Border Thickness** (None / Thin / Medium / Thick), **Border Style** (Solid / Glass / Gradient), **Glass Tint** (Off to 25%) |
+| **System Icon** | **Style** (Off / Tab / Spine), **Display** (Name / Icon / Name + Icon), the corner it sits in, and **Padding** |
+| **Outer Effect** | **Effect** (Off / Glow / Shadow / Shine), **Thickness**, **Intensity** and **Color** (Auto / Accent / Theme Gradient / Cover) |
+| **Inner Effect** | **Effect** (Off / Glow / Shadow / Glass / Shine) and **Thickness** |
+| **Gradient Colors** | **Color Preset**, and **Advanced** for fine-tuning how colors are pulled from the cover |
+
+The Columns home layout draws its focused column's border with the same style and thickness.
+
 ## Languages
 
-Argosy is available in English, French, Spanish, German, Simplified Chinese, Traditional Chinese, Russian and Hindi. Pick one under **Settings > Interface > Language**. Argosy follows your device language by default.
+Argosy is available in English, French, Spanish, German, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Russian and Hindi. Pick one under **Settings > Interface > Language**. Argosy follows your device language by default.
 
 The non-English translations are machine-produced and have not been reviewed by native speakers. Expect some awkward phrasing, and corrections are genuinely welcome: the language files live in `app/src/main/res/values-<code>/` and a pull request changing a line of one is a completely reasonable first contribution. Requests for languages not listed here are welcome as issues.
 
@@ -81,13 +95,15 @@ A few things stay in English on purpose. Core options for the built-in emulator 
 
 **Settings > Interface > Home Screen** is split into Layout, Content, and Background.
 
-**Layout** picks between the carousel, the auto grid, and the custom grid, and exposes the options belonging to whichever one is selected. See [Home Screen Layouts](Home-Screen-Layouts).
+**Layout** picks between the carousel, the auto grid, the custom grid and columns, and exposes the options belonging to whichever one is selected. See [Home Screen Layouts](Home-Screen-Layouts).
 
 **Content**:
 
 - **Installed Games Only** — hide games you don't have downloaded, so the home screen reflects what you can actually play right now. Hidden under the custom grid, where you place every tile yourself.
+- **New Games in Recent** — how many unplayed games added in the last day show in the recent section. Carousel and auto grid only.
+- **NEW Badge** — where the NEW badge sits on home cards (Right / Left), or Hidden. Carousel only.
 
-**Background** and **Video Wallpaper** only appear under the carousel layout; a grid fills the screen with covers, leaving nothing behind it to tune.
+**Background** only appears under the carousel layout; the other layouts fill the screen, leaving nothing behind them to tune. **Video Wallpaper** appears under the carousel and columns layouts.
 
 - **Background** — cycles between Game Art and the backdrop Pattern. Only shown while the Theme backdrop is on; with it off the art layer always draws.
 - **Game Artwork** — use the focused game's cover as the background.
@@ -151,10 +167,23 @@ If your device doesn't have LEDs, this section is hidden.
 
 ## Button icon swaps
 
-**Settings > Navigation** has toggles for:
+The **Controller** group in **Settings > Navigation** has:
 
+- **Controller Layout** — Auto, Xbox or Nintendo. The row shows what Argosy detected, for example **Detected: Nintendo**.
 - **Swap A/B** — swaps the confirm and cancel buttons both functionally and visually. The footer hints update to match, so prompts show the right icon for your physical layout.
 - **Swap X/Y**
 - **Swap Start/Select**
+- **Forget This Controller** — returns the controller to the default layout and button swaps. Shown once the controller has saved settings.
+
+Argosy saves the layout and swaps per controller, and applies them to the controller you used last. Another controller of the same model picks up the same settings.
 
 Useful on devices whose physical buttons use the opposite convention from Android defaults.
+
+## Global hotkeys
+
+The **Global Hotkeys** group in **Settings > Navigation** covers buttons that work outside Argosy:
+
+- **Accessibility Service** — the combos reach other apps through Argosy's accessibility service. The row shows **Needs accessibility** until you turn it on.
+- **Hold Home for game switcher** — hold the device's Home button in a game Argosy launched to open [Resume](Navigation#resume). Turn it off to leave Home to the device. Needs root.
+- **Quick Panel in Other Emulators** — hold Back in an emulator Argosy launched to open the quick panel. See [Navigation](Navigation#getting-around).
+- **Home and Back Combos** — controller combos that work as Home and Back while another app is open. **Home**: hold the combo for 2 seconds; tapping the guide button also goes Home. **Back**: hold the first buttons, then press the last. In a game, holding the Back combo for 3 seconds opens the quick panel instead.
