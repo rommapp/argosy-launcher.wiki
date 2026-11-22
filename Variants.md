@@ -63,4 +63,6 @@ Multi-disc games are handled separately from variants, and not by the same per-f
 
 Launching starts on disc 1. On platforms that build a disc playlist (PS1, Saturn, Dreamcast, Amiga), the whole set of discs launches as one playlist, and you switch discs at any point from the in-game menu's **Swap Disc** option rather than relaunching. Because the game runs from that one playlist, all its discs share a single save file and set of save states -- swapping discs mid-session doesn't touch save data, the same as it wouldn't on original hardware.
 
+A PS1 game stored as a single `.pbp` file that holds several discs also gets **Swap Disc** on the built-in cores, listing the discs inside the file.
+
 You don't need every disc on the device. Download picks which discs to fetch, and **Files** in the game's menu adds or removes single discs later. The game launches with whatever discs are present, starting from the lowest, and the playlist only lists those, so swap to a disc you haven't downloaded by adding it in **Files** and relaunching. Saves stay the same whichever discs you keep: they follow the playlist name and the game's disc 1 title ID from RomM. Only a game with no discs at all asks you to download first.

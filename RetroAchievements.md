@@ -39,6 +39,8 @@ The built-in emulator earns casual achievements offline, even when the game is s
 
 Game Details shows achievement count and completion percentage for RA-supported games.
 
+Press A on an achievement (or tap it) in Game Details, the in-game **Achievements** menu or the companion screen to read its RetroAchievements comments. Comments need your **web API key**: in a game you can enter it right there with the on-screen keyboard, and from Game Details Argosy takes you to the key in RetroAchievements settings.
+
 ## Session recaps
 
 Before you launch a RetroAchievements game you last played more than a week ago, Argosy shows what you unlocked that session and where you left off. Press A to start the game or B to cancel.
@@ -46,6 +48,8 @@ Before you launch a RetroAchievements game you last played more than a week ago,
 On the first Home screen of each month, a recap of the month before shows your play time, top games, unlocks and awards. Double-press Select on Home to open it again, or use **Last Month's Recap** in **Settings > Play Time**. Both recaps can be turned off in settings. Games you mark **Private** are left out of the monthly recap and of Play Time stats.
 
 To remove a game's play records, highlight it in **Settings > Play Time > Play by game** and press **Y** (or tap the highlighted row). Its play history is removed from this device and the sessions are never synced back. RomM keeps its own copy of sessions it already received.
+
+A game's play time everywhere in Argosy counts your sessions from every device signed in to the same RomM account, once they sync down.
 
 Recaps work from your RomM server's achievement data. Adding your RetroAchievements **web API key** in RetroAchievements settings fills them out with unlock times, awards and the rich-presence line describing where you left off. The key is stored on the device only; you can find it on the RetroAchievements website under your account's settings.
 
