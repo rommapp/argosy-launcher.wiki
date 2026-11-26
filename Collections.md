@@ -29,7 +29,13 @@ The **Collections** sidebar section has two parts:
 - **My Collections** — rows of your user and RomM-synced collections, each with a mosaic of up to 4 cover thumbnails and a game count. You can pin collections to keep them at the top.
 - **Browse By** — virtual categories (Genres, Game Modes) that group your library without creating stored collections.
 
-Navigate with the D-pad and open a collection with A. Long lists support fast navigation: hold **L2/R2** to jump alphabetically, press **X** to type-to-search, and Argosy keeps your scroll position when you back out. The same fast-travel and search apply inside a collection's game list and the Genres/Game Modes categories.
+Navigate with the D-pad and open a collection with A. Long lists support fast navigation: hold **L2/R2** to jump alphabetically, and Argosy keeps your scroll position when you back out. The same fast-travel applies inside a collection's game list and the Genres/Game Modes categories.
+
+## Inside a collection
+
+A collection and a genre, series or game mode category show their games the way the Library does. They follow the Library's **Layout** setting, Grid or List, in **Settings > Interface > Library**.
+
+Press **X** to open the Library's filter and sort panel: sort, search, source, platform, genre, region, players and series. Each collection and category remembers its own filters, apart from the Library's.
 
 ## Batch download
 

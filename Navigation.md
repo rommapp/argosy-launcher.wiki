@@ -76,6 +76,9 @@ Custom cross-platform groupings. Create themed lists (e.g., "RPGs to finish", "C
 
 In the genre, game mode and series categories, hold **A** on a game to open its game menu.
 
+### Music
+Your Navidrome and RomM music libraries, with playlists, Now Playing and listening stats. See [Music](Music).
+
 ### Downloads
 Active and completed downloads from your RomM server. Monitor progress, retry failures, manage the queue. Multi-file games collapse into one entry with aggregate progress and a per-file breakdown.
 

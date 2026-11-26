@@ -10,6 +10,8 @@ Changing the global path applies to new downloads and to platforms that don't ha
 
 Single-file games download as a flat file in the platform folder. A game with several files gets its own folder that keeps the layout it has on the RomM server. **Name Folders After the ROM** in **Settings > Storage** names that folder after the game's main ROM file, extension included, so other frontends recognise it; it applies to new downloads. See [Updates and DLC](Updates-and-DLC).
 
+**Use Server Folder Names** in **Settings > Storage** names each platform folder the way your RomM server does, so the device's library matches the server's layout. Turning it on or off offers to move downloaded games into the new folders; Argosy renames them in place rather than copying.
+
 Every custom folder -- the ROM paths, image cache, music location and BIOS folder -- has a reset button that returns it to Argosy's default.
 
 ## Per-platform ROM path

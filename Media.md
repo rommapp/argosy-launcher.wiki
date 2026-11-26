@@ -6,7 +6,7 @@ Media is entirely optional. Argosy works exactly as before if you never connect 
 
 ## Connecting a server
 
-**Settings > Media** holds everything on this page.
+**Settings > Jellyfin** holds everything on this page.
 
 1. **Media Server** -- enter your server address, or pick one Argosy found on the local network.
 2. Argosy shows a **Quick Connect code**. Open Jellyfin on any device where you are already signed in, go to your user menu, choose **Quick Connect**, and type the code. Argosy signs in when you approve it.
@@ -37,7 +37,7 @@ Playback uses Argosy's own player rather than handing off to another app.
 - Resume, shared with the server, so where you stopped follows you to your other Jellyfin clients
 - Skipping an intro when the server has marked one
 
-**Streaming Quality** (Settings > Media) sets a ceiling for playback over the network:
+**Streaming Quality** (Settings > Jellyfin) sets a ceiling for playback over the network:
 
 | Setting | What it does |
 |---------|--------------|
@@ -50,7 +50,7 @@ A capped tier is skipped when the file is already smaller than the cap, so a 720
 
 The setting is a starting point, not a lock. **Quality** in the player changes resolution, frame rate and bitrate for the title you are watching, without stopping playback. Only the combinations your server can actually produce are offered.
 
-**Prompt Before Leaving Player** (Settings > Media) asks you to confirm when you back out of something you are watching. It does not interrupt a title that ends on its own or a series that runs out of episodes.
+**Prompt Before Leaving Player** (Settings > Jellyfin) asks you to confirm when you back out of something you are watching. It does not interrupt a title that ends on its own or a series that runs out of episodes.
 
 **Audio Language** and **Subtitles** pick which tracks are chosen first when a title carries more than one. **Burn In Image Subtitles** covers picture-based subtitle formats, which have to be drawn into the video rather than laid over it.
 

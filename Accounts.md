@@ -53,6 +53,10 @@ You cannot remove the active account; switch to another one first. If the accoun
 
 If you already had a RomM account signed in before v2.5.0, it is adopted automatically the first time Argosy opens after updating. Your existing saves, save states, play history, achievements, and queued sync work are all attributed to that account with no action needed, and nothing is duplicated into a second account.
 
+## Other servers
+
+Navidrome and Jellyfin sign in on their own, separately from RomM accounts. Navidrome takes a username and password in **Settings > Navidrome**; see [Music](Music#connecting-a-music-server). Jellyfin is covered in [Media](Media).
+
 ## Testing status
 
 Multi-account support is new in 2.5.0. The upgrade path above was checked in testing and should look and behave exactly as it did before. Switching between two or more accounts, and how per-account settings interact with per-account saves, is new and has had less exposure. If you see a save under the wrong account, a sync that stalls after switching, or a setting that seems to follow you across accounts when it should not (or the reverse), please report it.

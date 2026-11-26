@@ -19,11 +19,13 @@ Sync quality depends on the emulator:
 - **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
 - **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
 - **hakuX** syncs Original Xbox saves on the same devices; see [Original Xbox saves](#original-xbox-saves).
+- **Eden** stable and nightly each keep their own save folder. Sync reads and writes the folder of the build you launch the game with.
 - **Lemon** syncs Switch saves the same way Eden does.
 - **Ryujinx, Kenji-NX, Skyline and Strato** sync from the save folders each of them actually writes to.
 - **PPSSPP** (standalone and Gold) syncs from the memory stick it is actually running from. Argosy recognises that stick by the settings file PPSSPP keeps on it, so an old `PSP` folder left elsewhere on the device is ignored, and if PPSSPP's storage moves to another of its usual locations Argosy follows it. A **Save Path** you set yourself in Argosy takes priority.
 - **ARMSX1 and ARMSX3** launch from Argosy, but they keep saves in their internal app storage, so their saves don't sync yet. Sync will follow once they write saves to the custom path you set in them.
 - **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
+- **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. See [Emulator Compatibility](Emulator-Compatibility#launching-a-game-with-any-app).
 
 ### PS2 folder memory cards
 

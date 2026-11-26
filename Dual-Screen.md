@@ -19,6 +19,7 @@ Everything lives in **Settings > Displays**:
 
 - **Enable Dual-screen Mode** — turns on the second screen. With it off, Argosy runs on one screen only.
 - **Control Screen** — which screen menus open on: Auto, the companion screen, or the main screen. The other one becomes the presentation screen.
+- **App Dock** sets which screen holds the bar of pinned apps under Home: **Control screen** or **Presentation screen**. On the presentation screen the dock responds to touch only.
 - **Match Game Screen Sizes** (AYN Thor) — a DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
 - **Screen Layout** — a map of every attached screen, drawn where it sits on the device. Pick a screen to give it a role.
 
@@ -81,6 +82,14 @@ Your [Jellyfin](Media) libraries appear on Home beside your games, and play from
 Video opens on the larger screen unless a game already holds it. While something plays, the other screen browses that library: a show lists its seasons and episodes and marks the one playing, so you can jump to a different episode without leaving what you are watching. Episodes otherwise continue on their own.
 
 The controller stays with playback rather than with the browsing, so skipping and pausing keep working while the second screen is on something else. That screen takes touch instead. Left idle during playback it dims to 40% after 30 seconds and goes fully dark after a minute, and a touch wakes it without acting on whatever it lands on.
+
+## Music on both screens
+
+On the [Music](Music) page, the presentation screen shows the focused album and where it sits in its column. In Now Playing, the presentation screen shows the art, the track's position and what plays next, while the control screen keeps the seek waveform, the playback buttons and the running order. **Swap screens** in the guide bar trades the two.
+
+On the Resume page, moving to the player card puts the Now Playing art on the presentation screen. The card's queue button drops the running order down under it on the control screen.
+
+Tapping the track name in the presentation screen's status bar opens Now Playing on the control screen.
 
 ## The console's second screen
 

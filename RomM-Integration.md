@@ -18,6 +18,8 @@ Argosy targets the latest three RomM releases. Older servers may still work, but
 
 Configure your RomM server in **Settings > RomM > Rom Manager**, or during the [first-launch wizard](First-Launch). You'll need your server URL (e.g. `http://192.168.1.100:8080`). On RomM 5.0+ Argosy uses device-managed registration (approve the device by scanning a QR code); older servers use an 8-character pairing code from the RomM web UI.
 
+You can type a server address without `http://` or `https://`. Argosy tries `https://` first for a hostname, and `http://` first for an IP address or `localhost`, then falls back to the other. The same applies to Navidrome and Jellyfin server addresses.
+
 A server with a certificate from a private certificate authority needs that certificate added with **Add Certificate** on the same screen. A server that requires a client certificate (mTLS) needs one imported under **Client Certificate**, as a `.p12` or `.pfx` file, with **Use for RomM** on. The same certificate can be used for Jellyfin; see [Media](Media).
 
 The connection rides out outages on its own. A failed attempt no longer drops you to disconnected; Argosy keeps retrying on a backoff for a few minutes and reconnects the moment the network returns (for example after wifi re-associates on wake). No re-login is needed after a server restart or a spotty connection.
@@ -49,6 +51,8 @@ A large platform you rarely change can be left out of full syncs with **Skip in 
 ## Music
 
 On RomM 5.0+ servers, Argosy can browse the music your server hosts for each game. Open **Settings > Audio > Music > Browse Server Music** to browse tracks by game, stream previews, and download tracks into the background music playlist. The same browser backs the **RomM Music** option when assigning UI sounds, filtered there to short clips. On older servers these entries are hidden.
+
+Game soundtracks also appear as albums on the [Music](Music) page, beside a Navidrome library if you connect one.
 
 Downloaded tracks land in the device's public Music folder under `Music/RomM/<Platform>/<Game>/`, where other music apps can see them. See [Storage and Paths](Storage-and-Paths).
 

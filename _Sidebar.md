@@ -15,6 +15,7 @@
 - [RetroAchievements](RetroAchievements)
 - [RomM Integration](RomM-Integration)
 - [Media](Media)
+- [Music](Music)
 - [Accounts](Accounts)
 - [Save Sync](Save-Sync)
 - [QuayPass](QuayPass)

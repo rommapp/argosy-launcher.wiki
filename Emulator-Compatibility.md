@@ -47,6 +47,18 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 | XenDroid+ | Xbox 360 | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 
+## Launching a game with any app
+
+A game's emulator picker (**Per-Game Settings > Emulator** on its detail page) ends with **Other app...**. It lists every installed app, and the game launches with the one you pick. The rest of the platform keeps its emulator.
+
+Argosy does not know where an app picked this way keeps its saves, so those games don't sync saves. See [Save Sync](Save-Sync#which-emulators-sync).
+
+## Emulator Options
+
+**Settings > Platforms > [Platform] > Emulator Options** shows an external emulator's own config files and the values in them, along with its data folder and how Argosy reads it. An emulator whose config files Argosy does not read shows **Not supported**.
+
+Changing a value needs root. The **Editing** row shows whether it is available. Before the first change, Argosy asks to close the emulator, since progress not saved in a running game is lost. **Undo change** under a changed setting puts it back.
+
 ## Save Sync
 
 Argosy attempts to locate saves for all emulators, but some may not be supported if the emulator stores data in hidden or private directories inaccessible to other apps.

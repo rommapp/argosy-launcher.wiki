@@ -69,9 +69,11 @@ Things to know on 32-bit hardware:
 
 ## Per-Platform Cores
 
-Most systems have a default core chosen for broad compatibility. Some platforms offer alternatives -- for example, NES has FCEUmm (default) and Nestopia, SNES has Snes9x (default) and bsnes, N64 has Mupen64Plus-Next in GLES3 and GLES2 variants plus Parallel N64, and PS1 has Beetle PSX HW (default) and PCSX ReARMed.
+Most systems have a default core chosen for broad compatibility. Some platforms offer alternatives -- for example, NES has FCEUmm (default) and Nestopia, SNES has Snes9x (default) and bsnes, N64 has Mupen64Plus-Next in GLES3 and GLES2 variants plus Parallel N64, and PS1 has Beetle PSX HW (default), PCSX ReARMed and SwanStation.
 
 Beetle PSX HW needs a PlayStation BIOS (`scph5500.bin`, `scph5501.bin` or `scph5502.bin`). When none of them is on the device, PlayStation games start in PCSX ReARMed instead, which boots without one. This only happens while you have left the core on its default; a core you pick for the platform or the game is always used.
+
+SwanStation is new in v3.1.0. It takes the same BIOS files as Beetle PSX HW, and also `psxonpsp660.bin` or `ps1_rom.bin`. Multi-disc games change discs with **Swap Disc** in the in-game menu.
 
 To switch cores:
 

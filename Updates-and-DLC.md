@@ -15,6 +15,8 @@ For a downloaded game, open **Files** in the More Options menu (Select). The sam
 
 The footer summarizes pending additions and removals before you apply.
 
+Files inside folders show as a tree. Each folder row counts the files it holds, and Left/Right fold it away or open it. Ticking a folder selects or clears every file inside it, subfolders included.
+
 ## Download defaults
 
 **Settings > RomM > Sync Settings > Download Defaults** has an include toggle per file category (updates, DLC, patches, translations, mods, manuals, soundtracks, cheats, and more). These control what gets pre-selected in the picker and what silent downloads (launching an un-downloaded game from Home, batch downloads) include.
