@@ -21,6 +21,8 @@ Each game launch chooses a mode:
 
 The hardcore toggle is per-launch — pick the mode when starting the game. Your choice is tied to the save channel you're using, so mode and save stay consistent.
 
+Until RetroAchievements approves Argosy, hardcore rules still apply on the device but RetroAchievements records each unlock as softcore. The play options and the Play Mode Preference setting say so.
+
 A **Play Mode Preference** setting (Settings > RetroAchievements) controls what happens when launching a game that has achievements:
 
 - **Ask**: prompt on launch to choose between Casual and Hardcore.

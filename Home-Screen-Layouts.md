@@ -138,7 +138,7 @@ By touch: tap a cell to move the cursor there, tap again to act on it. Long-pres
 - **Move or resize**
 - **Change what it plays** -- offered on a media tile, to repoint it without rebuilding it.
 - **Move to folder** -- puts the tile in an existing folder or a new one.
-- **Cover picture**, offered on a collection or Library link tile, shows a picture of your choosing in place of its game covers. **Use default cover** brings the covers back.
+- **Cover picture**, offered on a collection or Library link tile, shows a picture of your choosing in place of its game covers and platform badge. **Use default cover** brings the covers back. With a picture set, **Hide name** takes the name off the tile and **Show name** puts it back.
 - **Rename folder** and **Appearance** -- offered on a folder. Appearance sets its **Cover** (Mosaic, Image or Sticker), **Backdrop** (None, Cover, blurred, or Image), accent color and tile size.
 - **Add outline**, **Change outline width** and **Change outline color** -- offered on a sticker.
 - **Edit decorations** -- works on the page's image and sticker tiles. **Finish editing decorations** ends it.
@@ -176,7 +176,7 @@ Each Custom Grid page carries its own backdrop and its own music, so a page of r
 
 ## Columns
 
-A row of columns side by side, each one a theme of games. Each column heads its games with the theme name and a short reason, such as "A year ago this week". The focused column's border follows the **Border Style** and **Border Thickness** in **Settings > Interface > Box Art**.
+A row of columns side by side, each one a theme of games. Each column heads its games with the theme name and a short reason, such as "A year ago this week". The focused column's border follows the **Border Style** and **Border Thickness** in **Settings > Interface > Box Art**. A game that's running is marked in its column.
 
 | Option | Values | What it does |
 |--------|--------|--------------|
