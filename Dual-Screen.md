@@ -62,6 +62,8 @@ To reorder pinned apps on the app bar, hold A on one and choose **Reorder**, the
 
 To pick a screen as you launch, hold A on an app or game: in the Apps screen, the app bar, the app drawer, a custom grid tile, or the Home game menu. Argosy opens it on the screen you choose and remembers that choice for next time.
 
+While you edit the custom grid, the editor's level switch and setting cards appear on the other screen, where you can work them by touch. See [Home Screen Layouts](Home-Screen-Layouts#edit-mode-experimental).
+
 ## During play
 
 While a game runs on one screen, the other shows an in-game dashboard, driven by touch, with your status bar (clock, battery) at the top:

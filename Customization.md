@@ -16,13 +16,14 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 
 **Settings > Theme > Accent Color Footer** tints the footer hint bar with your accent color.
 
-## Fonts, surface tint, and backdrops
+## Fonts, surfaces, and backdrops
 
-The Theme section also covers the 2.0 additions:
+The Theme section also covers:
 
 - **Font** — load your own font files and apply them app-wide (dual-screen included), with separate **Display Scale** and **Body Scale** sliders for headings and body text.
 - **Surface Tint** — one knob that tints panel surfaces toward your accent, visible even on the near-black dark theme.
-- **Backdrop** — subtle monochrome patterns behind the home and menu surfaces, built from your accent color.
+- **Backdrop** — subtle monochrome patterns behind the home and menu surfaces, built from your accent color. The **Cover glow** pattern draws soft, drifting colors taken from the focused game's cover instead.
+- **Material**, under **Surfaces**, sets how panels and menus sit over the backdrop: **Auto**, **Solid**, **Translucent** or **Glass**. Auto turns translucent over Cover glow. **Material Strength** sets how strongly panels tint what shows through them.
 
 ## Icon pack
 
@@ -96,6 +97,8 @@ A few things stay in English on purpose. Core options for the built-in emulator 
 **Settings > Interface > Home Screen** is split into Layout, Content, and Background.
 
 **Layout** picks between the carousel, the auto grid, the custom grid and columns, and exposes the options belonging to whichever one is selected. See [Home Screen Layouts](Home-Screen-Layouts).
+
+Each custom grid page sets its own backdrop, which can be a picture, a GIF or a video file on the device. See [Page backdrop and music](Home-Screen-Layouts#page-backdrop-and-music).
 
 **Content**:
 

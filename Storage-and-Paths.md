@@ -12,6 +12,8 @@ Single-file games download as a flat file in the platform folder. A game with se
 
 **Use Server Folder Names** in **Settings > Storage** names each platform folder the way your RomM server does, so the device's library matches the server's layout. Turning it on or off offers to move downloaded games into the new folders; Argosy renames them in place rather than copying.
 
+A ROM download goes into a work folder Argosy keeps on the same storage as the game's destination, and moves into the ROM folder once it has finished. **Unpack on Internal Storage** in **Settings > Storage** decides where a compressed game is unpacked. On, Argosy unpacks it in the work folder and moves the finished game into the ROM folder. Off, the archive moves into the ROM folder and is unpacked there. When that storage is short on space for unpacking, Argosy unpacks in the ROM folder whatever the setting.
+
 Every custom folder -- the ROM paths, image cache, music location and BIOS folder -- has a reset button that returns it to Argosy's default.
 
 ## Per-platform ROM path

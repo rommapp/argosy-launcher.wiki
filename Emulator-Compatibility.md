@@ -17,7 +17,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Platform | Built-in Core | External Option | Notes |
 |----------|---------------|-----------------|-------|
 | Nintendo 3DS | Azahar | Azahar, Citra, Citra MMJ | New in v2.8.0. 64-bit devices only. Games must be decrypted. Alongside `.3ds`, `.cci`, `.cia`, `.cxi` and `.app`, the compressed dumps `.z3ds`, `.zcci` and `.zcxi` are recognised. No BIOS or firmware needed |
-| Nintendo Switch 2 | None | Eden NX2 | `.nup` files. Switch keys and firmware are not installed into Eden NX2 by Argosy; set them up in the emulator |
+| Nintendo Switch 2 | None | Eden NX2, Banana Native (experimental) | `.nup` files. Switch keys and firmware are not installed into Eden NX2 by Argosy; set them up in the emulator |
 | Original Xbox | None | hakuX | New in v2.6.0. No built-in core. hakuX 1.2 and newer need no BIOS (see [BIOS](BIOS)). Saves sync only on devices with a root access method (see [Save Sync](Save-Sync#original-xbox-saves)) |
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
 | Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |
@@ -43,7 +43,8 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Eden NX2 | Nintendo Switch 2 | A fork of Eden for `.nup` games |
 | Pizza Boy Double Slice | DS | Launches the same way as the other Pizza Boy emulators |
 | armGBA (built-in core) | Game Boy, Game Boy Color, GBA | Downloaded from its author's GitHub releases rather than the Libretro buildbot. Pick it in **Settings > Platforms > [Platform] > Core** |
-| PokeDaisy | Game Boy, Game Boy Color, GBA, DS | Opens on the device's main screen since it draws both screens itself |
+| PokeDaisy | Game Boy, Game Boy Color, GBA, DS, 3DS | Opens on the device's main screen since it draws both screens itself. 3DS games need PokeDaisy 1.7 or newer and a decrypted `.3ds` or `.cci`. Start one 3DS game from PokeDaisy's own library first, so it downloads its 3DS part. 3DS saves sync |
+| Peanuts Native (experimental) | Nintendo Switch | Plays the builds (`.nup` files) Peanuts Native makes of your Switch games. Argosy finds them in the Switch ROM folder, or in the folder set by **Peanuts Build Folder** in the Switch platform's settings. A game with a build counts as installed while Peanuts Native is its emulator, and deleting the game's download keeps the build. Saves sync |
 | Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 | XenDroid+ | Xbox 360 | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 

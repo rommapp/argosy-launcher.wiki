@@ -49,22 +49,41 @@ The D-pad moves within the section. The **shoulder buttons** switch sections, an
 
 ## Custom Grid
 
-A grid you arrange yourself, in pages of cells. A cell can hold a game, a collection, an installed app, a piece of media, a widget, a folder of other tiles, or a picture, and a tile can be grown to cover more than one cell.
+A grid you arrange yourself, in pages of cells. A cell can hold a game, a collection, an installed app, a piece of media, a widget, a folder of other tiles, or a picture, and a tile can be grown to cover more than one cell. You arrange it on Home itself, in edit mode.
 
-### Options
+### Edit mode (experimental)
 
-| Option | Values | What it does |
-|--------|--------|--------------|
-| **Columns** | a number, ∞ or <-∞-> | A number fixes how many columns a page has. ∞ fits as many as the display holds at the size the other axis sets. <-∞-> turns the grid into one long strip that scrolls sideways instead of paging |
-| **Rows** | a number, ∞ or <-∞-> | The same choices for rows. <-∞-> scrolls up and down. Only one axis can scroll at a time |
-| **Show Blank Slots** | On / Off | Outline the cells nothing sits on |
-| **Auto-fit Cells** | On / Off | Move or shrink tiles a placement lands on, instead of refusing it |
-| **Keep Blank Pages** | On / Off | An added page stays even while it holds nothing |
-| **Add New Downloads** | Off / Automatically / Ask First | What happens to a game the moment its download finishes. Automatically appends a tile to the last page; Ask First offers it and waits |
+Open edit mode any of three ways:
+
+- Hold **A** on a tile or an empty cell. With more than one screen attached, holding A on a game or app tile first offers the screens to play it on, with **Edit Home** below them.
+- **Edit Home** in the side menu.
+- **Settings > Interface > Home Screen > Edit Home**.
+
+Edit mode has three levels. **LT** and **RT** switch between them:
+
+| Level | What it edits |
+|-------|---------------|
+| **Tile** | The tile under the cursor: move it, resize it, change its look, put it in a folder, remove it |
+| **Page** | The page on screen: its backdrop, blur, dim and music. On a grid that scrolls, these belong to sections instead, and **New section here** starts one at the cursor |
+| **All pages** | The grid's shape and the settings every page shares |
+
+A strip of cards along the bottom holds the settings of the level you're on. **X** moves between the grid and the strip. **A** on a card flips it or takes hold of it, the D-pad changes the value, then **A** keeps it and **B** puts it back. Cards that choose something, such as a backdrop or a game, open a drawer over the grid. **Remove tile**, **Delete page** and **Delete section** only act while you hold **A** on them.
+
+**Start** leaves edit mode, as does **B** at the Tile level. Changes are saved as you make them.
+
+**All pages** holds:
+
+| Card | What it does |
+|------|--------------|
+| **Columns** / **Rows** | A number fixes how many cells a page has across or down. **Fit screen** fits as many as the display holds at the size the other axis sets. **Scroll** turns the grid into one long strip along that axis instead of paging. Only one axis can scroll at a time |
+| **Show empty slots** | Outline the cells nothing sits on |
+| **Auto fit** | Move or shrink tiles a placement lands on, instead of refusing it |
+| **Add new games** | What happens to a game the moment its download finishes: **Off**, **Automatically** (a tile is appended to the last page) or **Ask first** |
+| **Keep blank pages** | An added page stays even while it holds nothing. Paged grids only |
 
 ### Filling a page
 
-Move the cursor to an empty cell and press **A** to open the **Add to Grid** picker. It has five tabs -- **Games**, **Collections**, **Apps**, **Media**, **Widgets** -- switched with the **shoulder buttons**. **Y** opens search, **A** places the entry on the cell you came from, **B** closes.
+Move the cursor to an empty cell and press **A** to open the **Add to Grid** picker, which also turns on edit mode. It has five tabs -- **Games**, **Collections**, **Apps**, **Media**, **Widgets** -- switched with the **shoulder buttons**. **Y** opens search, **A** places the entry on the cell you came from, **B** closes.
 
 Only installed games are offered. A grid you curate is somewhere you reach for something to play rather than something to fetch.
 
@@ -78,7 +97,7 @@ The **Widgets** tab holds:
 | **Continue** | Jumps back into your last game |
 | **RetroAchievements** | Your points and latest unlocks |
 | **Library link** | A saved view of your library |
-| **Folder** | Groups tiles of any kind under one tile |
+| **New folder** | An empty folder to drop tiles into |
 | **Auto folder** | Fills itself with the games a rule matches |
 | **Image** | A picture that fills its cells |
 | **Sticker** | A cut-out picture with an optional outline |
@@ -88,8 +107,9 @@ The **Widgets** tab holds:
 Pressing **A** on a filled tile depends on what it points at:
 
 - **Game** -- launches it.
-- **Collection** -- opens that collection.
+- **Collection** -- opens that collection, or takes hold of its card stack. See [Card stacks](#card-stacks).
 - **App** -- launches the app.
+- **Folder** -- opens it.
 - **Media** -- takes hold of the tile so it plays with sound. See below.
 
 A tile whose target has since been deleted stays where it is and shows as missing rather than quietly closing the gap on a page you arranged by hand.
@@ -115,64 +135,77 @@ Pressing **A** on a tile that is playing takes hold of it: sound comes on, and t
 
 Where a tile had reached is remembered, so turning the page and coming back picks up where you left rather than starting again.
 
-**Select** and **Move or resize** still work as they do on any other tile, whether or not it is playing.
+In edit mode a media tile moves and resizes like any other. On a show, its **Playlist** card changes which episodes it plays.
 
 ### Moving and resizing
 
-Hold **A** on a tile to pick it up, or press **Select** and choose **Move or resize**. While a tile is held:
+At the Tile level of edit mode, **A** lifts the tile under the cursor. Holding **A** on it jumps to its cards instead. While a tile is lifted:
 
-- The D-pad moves it, or resizes it if you're in resize mode.
-- **X** switches between **Move** and **Resize** (a tab on the tile shows which you're in).
-- **A** places it, **B** cancels and puts it back.
-- Pushing a tile past the left or right edge carries it onto the next page over.
+- The D-pad moves it. Pushing it past the left or right edge carries it onto the next page over.
+- **LB**/**RB** make it narrower or wider, **LT**/**RT** shorter or taller.
+- **Y** steps through its looks, on a tile that has more than one.
+- **A** places it, **B** puts it back.
+- Placing it on a folder puts it inside.
 
-Overlap is allowed while you drag. When you place the tile, anything underneath is pushed clear, then shrunk, then moved to the first free cell -- in that order. With **Auto-fit Cells** off, a placement that lands on another tile is refused instead.
+Overlap is allowed while you move. When you place the tile, anything underneath is pushed clear, then shrunk, then moved to the first free cell -- in that order. With **Auto fit** off, a placement that lands on another tile is refused instead.
 
-By touch: tap a cell to move the cursor there, tap again to act on it. Long-press a tile to open its menu, then drag the held tile to move it, tap it to switch between Move and Resize, and double-tap to place it.
+By touch: tap a cell to move the cursor there, tap again to act on it. Long-press a cell to open edit mode, and drag a lifted tile to move it.
 
-### The tile menu
+### Tile cards
 
-**Select** opens the menu for whatever the cursor is on:
+Most tiles have **Width**, **Height**, **Move to folder** and **Remove tile**. Removing a tile leaves the game itself on the device. The rest depend on the tile:
 
-- **Open on screen** / **Play on screen** -- offered on app and game tiles when more than one screen is attached. Argosy remembers the screen you pick.
-- **Move or resize**
-- **Change what it plays** -- offered on a media tile, to repoint it without rebuilding it.
-- **Move to folder** -- puts the tile in an existing folder or a new one.
-- **Cover picture**, offered on a collection or Library link tile, shows a picture of your choosing in place of its game covers and platform badge. **Use default cover** brings the covers back. With a picture set, **Hide name** takes the name off the tile and **Show name** puts it back.
-- **Rename folder** and **Appearance** -- offered on a folder. Appearance sets its **Cover** (Mosaic, Image or Sticker), **Backdrop** (None, Cover, blurred, or Image), accent color and tile size.
-- **Add outline**, **Change outline width** and **Change outline color** -- offered on a sticker.
-- **Edit decorations** -- works on the page's image and sticker tiles. **Finish editing decorations** ends it.
-- **Remove from grid** -- takes the tile off the page. The game itself stays on the device.
-- **Make game queue**, **Set the active game** and **Finish/skip game** -- offered on a collection tile, to play it one game at a time.
-- **Backdrop for this page** and **Music for this page** -- see [Page backdrop and music](#page-backdrop-and-music).
-- **Delete Page** -- offered on any cell, since it acts on the page rather than the tile. The same action sits at the bottom of the Add to Grid picker.
-- **Hidden tiles** -- offered when a smaller grid left tiles with nowhere to sit. Argosy keeps those tiles instead of deleting them, and a "hidden" count shows on the grid. Pick one from the list to place it back on the page.
+- **Look** -- **Crop** or **Fit** for a cover, **Cover** or **Stack** for a collection or Library link tile, and the outline color of a sticker.
+- **Cover picture** -- on a collection or Library link tile, shows a picture of your choosing in place of its game covers. On a collection with a picture set, **Name** takes the name off the tile or puts it back.
+- **Start queue** -- on a collection tile, plays it one game at a time. A running queue offers **Mark finished** and **Choose next game**.
+- **Picture** -- on an image or sticker tile. A sticker with an outline also has **Outline** for its width.
+- **Open folder**, **Cover**, **Backdrop**, **Accent color**, **Tile size** and **Rename** -- on a folder.
+
+### Folders
+
+**New folder** in the **Widgets** tab places an empty folder. To fill it, place a lifted tile on it, or use a tile's **Move to folder** card, which can also start a new folder.
+
+Outside edit mode, **A** opens a folder. In edit mode, **LT** on a folder, or its **Open folder** card, zooms into it. Inside, **A** lifts a tile to reorder it, and its cards offer **Take out of folder** and **Remove tile**. **RT** zooms back out.
+
+An **Auto folder** fills itself from its rule, so tiles cannot be placed in it by hand.
+
+### Card stacks
+
+With **Look** set to **Stack**, a collection or Library link tile shows its games as a stack of covers. **A** takes hold of the stack. Left/Right flip through it and **LB**/**RB** jump ten at a time. **A** plays the game on top, and on the last card opens the whole collection or library view. **B** lets go. By touch, tap a card to bring it to the top.
 
 ### Pages
 
 Dots below the grid show how many pages there are and which one you're on. The **shoulder buttons** turn pages, as does running the cursor off the left or right edge. Swipe left or right by touch.
 
-The last position in the set is an **Add a page** stub; confirming there moves you onto a new page. The page becomes real once something is placed on it, unless **Keep Blank Pages** is on. The last remaining page cannot be deleted.
+The last position in the set is an **Add a page** stub; confirming there moves you onto a new page. The page becomes real once something is placed on it, unless **Keep blank pages** is on. **Delete page** at the Page level of edit mode removes the page on screen. The last remaining page cannot be deleted.
+
+When a smaller grid leaves tiles with nowhere to sit, Argosy keeps them instead of deleting them, and a "hidden" count shows on the grid. The **Hidden tiles** card at the Page level lists them. Pick one to place it back on the page.
 
 ### Page backdrop and music
 
-Each Custom Grid page carries its own backdrop and its own music, so a page of racing games can look and sound different from a page of RPGs. Both are set from the tile menu and both follow the page rather than its position, so reordering pages keeps each one's decoration with it.
+Each Custom Grid page carries its own backdrop and its own music, so a page of racing games can look and sound different from a page of RPGs. Both are set at the Page level of edit mode, and both follow the page rather than its position, so reordering pages keeps each one's decoration with it.
 
-**Backdrop for this page** offers:
+The **Backdrop** card offers:
 
 | Choice | What it does |
 |--------|--------------|
 | **Artwork from a game** | Pick a game, then pick which of its artwork to use |
-| **A file on this device** | Any image you have |
+| **A file on this device** | A picture, a GIF or a video |
+| **Cover glow** | Soft colors from the focused game's cover |
 | **No backdrop** | Clears it |
 
-**Music for this page** offers:
+**Blur** softens a picture backdrop and **Dim** darkens any backdrop.
+
+The **Music** card offers:
 
 | Choice | What it does |
 |--------|--------------|
 | **Launcher music** | The global background music, same as everywhere else |
+| **No music** | Silence while the page is shown |
 | **This page's video** | The audio from a video tile on this page, if one is placed |
 | **Your soundtracks** | Any track from your soundtrack library |
+
+On a multi-screen setup, the edit mode's controls appear on the other screen. See [Multi-Screen](Dual-Screen).
 
 ## Columns
 
@@ -213,7 +246,7 @@ The media rows only show anything once a media server is connected. See [Media](
 
 Not every row on the Home Screen settings page applies to every layout:
 
-- **Background** (game artwork, custom image, blur, saturation, opacity) only appears under **Carousel**. The grids and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from the tile menu.
+- **Background** (game artwork, custom image, blur, saturation, opacity) only appears under **Carousel**. The grids and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from edit mode.
 - **Video Wallpaper** (playback delay, mute) appears under **Carousel** and **Columns**, and under any layout on a multi-screen setup with the second screen in use.
 - **Installed Games Only** is hidden under **Custom Grid**, because you place every tile yourself and the picker already lists installed games only.
 
