@@ -16,10 +16,10 @@ If you start a game that has achievements before signing in, the built-in emulat
 
 Each game launch chooses a mode:
 
-- **Casual** — achievements unlock normally. Save states, cheats, rewind, and fast-forward all work without restriction.
-- **Hardcore** — stricter rules for leaderboard eligibility. Save states and rewind aren't offered. Cheats are silently not applied, and enabling one taints the session so you know a subsequent unlock wouldn't count.
+- **Casual**: achievements unlock normally. Save states, cheats, rewind, and fast-forward all work without restriction.
+- **Hardcore**: stricter rules for leaderboard eligibility. Save states and rewind aren't offered. Cheats are silently not applied, and enabling one taints the session so you know a subsequent unlock wouldn't count.
 
-The hardcore toggle is per-launch — pick the mode when starting the game. Your choice is tied to the save channel you're using, so mode and save stay consistent.
+The hardcore toggle is per-launch, so pick the mode when starting the game. Your choice is tied to the save channel you're using, so mode and save stay consistent.
 
 Until RetroAchievements approves Argosy, hardcore rules still apply on the device but RetroAchievements records each unlock as softcore. The play options and the Play Mode Preference setting say so.
 
@@ -29,7 +29,7 @@ A **Play Mode Preference** setting (Settings > RetroAchievements) controls what 
 - **Default to Casual**: launch in casual without asking.
 - **Default to Hardcore**: launch straight into hardcore, so quick launches from Home or the library skip the picker.
 
-Hardcore never restricts battery saves — only save states. If you launch in hardcore and only a casual save exists, the game continues from it and shows "Continuing casual save in hardcore" so you know where the progress came from.
+Hardcore never restricts battery saves, only save states. If you launch in hardcore and only a casual save exists, the game continues from it and shows "Continuing casual save in hardcore" so you know where the progress came from.
 
 ## During gameplay
 
@@ -57,7 +57,7 @@ Recaps work from your RomM server's achievement data. Adding your RetroAchieveme
 
 ## Interactions
 
-- **Save states** — not offered in hardcore, including from a paired companion screen; see [Save States](Save-States).
-- **Rewind** — blocked in hardcore; see [Rewind](Rewind).
-- **Cheats** — blocked in hardcore; enabling one taints the session. See [Cheats](Cheats).
-- **Save sync** — a hardcore save can't be silently merged with a casual save. When there's a cross-mode conflict, Argosy shows a Keep Hardcore / Downgrade to Casual / Skip Sync modal. See [Save Sync](Save-Sync).
+- **Save states**: not offered in hardcore, including from a paired companion screen; see [Save States](Save-States).
+- **Rewind**: blocked in hardcore; see [Rewind](Rewind).
+- **Cheats**: blocked in hardcore; enabling one taints the session. See [Cheats](Cheats).
+- **Save sync**: a hardcore save can't be silently merged with a casual save. When there's a cross-mode conflict, Argosy shows a Keep Hardcore / Downgrade to Casual / Skip Sync modal. See [Save Sync](Save-Sync).

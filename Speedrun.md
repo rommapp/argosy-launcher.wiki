@@ -10,11 +10,11 @@ Turn on speedrun mode from the in-game menu while playing a built-in title. The 
 
 Splits are driven entirely by hotkeys so you never have to leave the game:
 
-- **Split** — record the current segment and advance to the next
-- **Undo split** — step back one segment
-- **Skip split** — advance without recording a time
-- **Toggle timer** — pause and resume the clock
-- **Reset timer** — clear the run and start over
+- **Split**: record the current segment and advance to the next
+- **Undo split**: step back one segment
+- **Skip split**: advance without recording a time
+- **Toggle timer**: pause and resume the clock
+- **Reset timer**: clear the run and start over
 
 Bind these under **Settings > Built-in Emulator > Controls > Hotkeys** like any other hotkey. See [Hotkeys](Hotkeys) for binding rules and the Player 1 limit.
 

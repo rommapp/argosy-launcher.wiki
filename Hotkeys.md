@@ -34,7 +34,7 @@ You can also open this screen from the in-game menu so you can tweak bindings wi
 
 ## Per-platform bindings
 
-Hotkey bindings are **per platform** — each system keeps its own combos, so you can bind Fast Forward one way on Game Boy and another on PS2. When you open the hotkeys screen for a game, you are editing that platform's set.
+Hotkey bindings are **per platform**: each system keeps its own combos, so you can bind Fast Forward one way on Game Boy and another on PS2. When you open the hotkeys screen for a game, you are editing that platform's set.
 
 Each console also uses its **own button set and labels**, matching the layout that console is known for. Argosy warns you when a hotkey combo is shadowed by a button that console already uses on that platform, so you don't bind over a control you need in-game.
 

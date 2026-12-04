@@ -30,8 +30,8 @@ An overridden path displays a "(custom)" suffix.
 
 The same Storage & Sync page exposes:
 
-- **Save Path** — where battery saves live.
-- **State Path** — where save states live.
+- **Save Path**: where battery saves live.
+- **State Path**: where save states live.
 
 Both have the same override pattern (browse, reset). For RetroArch platforms these are read-only values pulled from `retroarch.cfg`. See [Save Sync](Save-Sync) for how Argosy uses these paths.
 
@@ -51,7 +51,7 @@ For a game on the built-in emulator, the row shows the folder the launch saves i
 
 ## Music directory
 
-Downloaded soundtracks — tracks fetched from the music browser, and soundtrack files included in multi-file ROM downloads — are stored in the device's public Music folder as `Music/RomM/<Platform>/<Game>/NN - Title.ext`, where other music apps can see them.
+Downloaded soundtracks are tracks fetched from the music browser and soundtrack files included in multi-file ROM downloads. They are stored in the device's public Music folder as `Music/RomM/<Platform>/<Game>/NN - Title.ext`, where other music apps can see them.
 
 Deleting a game's download keeps every save and save state that exists only on this device. Versions RomM already holds are removed from the cache and come back when you download the game again.
 
@@ -65,9 +65,9 @@ Downloaded media counts toward the Storage hub the same way games do, so you can
 
 ## Scan for files
 
-**Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library — picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around. Changing a platform's ROM path rescans it for you, so you don't have to run this afterwards.
+**Settings > Platforms > [Platform] > Scan for Files** walks the platform's ROM folder and reconciles the library: it picks up ROMs you added manually, and flags ROMs that have been deleted from disk. Useful after moving files around. Changing a platform's ROM path rescans it for you, so you don't have to run this afterwards.
 
-Argosy matches existing files against each synced game's RomM-reported filename, so an already-built RomM library (flat folders with `Game (USA).rvz`-style names, ES-DE-style layouts, etc.) is recognized without re-downloading. Games that live in a folder rather than a single file — Wii U, PS3, and similar — are matched by folder name the same way. This also works when a platform's ROM path points at a custom folder outside Argosy's default tree.
+Argosy matches existing files against each synced game's RomM-reported filename, so an already-built RomM library (flat folders with `Game (USA).rvz`-style names, ES-DE-style layouts, etc.) is recognized without re-downloading. Games that live in a folder rather than a single file, such as Wii U, PS3, and similar, are matched by folder name the same way. This also works when a platform's ROM path points at a custom folder outside Argosy's default tree.
 
 ## Scan for games (Android)
 
@@ -77,20 +77,20 @@ Running it again also fills in anything missing from apps it added earlier, so a
 
 ## Weekly integrity check
 
-**Settings > Storage > Games > Weekly ROM Integrity Check** (on by default) runs the same reconcile on app startup, at most once per week. It's background work — you can keep using the app while it runs. The goal is to catch "my game is showing up as downloaded but the file is gone" cases without the user having to trigger a scan manually.
+**Settings > Storage > Games > Weekly ROM Integrity Check** (on by default) runs the same reconcile on app startup, at most once per week. It's background work, so you can keep using the app while it runs. The goal is to catch "my game is showing up as downloaded but the file is gone" cases without the user having to trigger a scan manually.
 
 ## The Storage hub
 
 **Settings > Storage** is a management hub built around a live usage breakdown.
 
-- **Usage meters** at the top show each volume (internal, SD card) filled by category —
-  Games, Steam & PC, Apps, Caches & System, Music, and "Other apps & files" — with a
-  legend listing each size. Figures come from a cached snapshot and appear instantly; the
+- **Usage meters** at the top show each volume (internal, SD card) filled by category:
+  Games, Steam & PC, Apps, Caches & System, Music, and "Other apps & files". A
+  legend lists each size. Figures come from a cached snapshot and appear instantly; the
   **Recompute** row re-checks them (hold to force a full re-scan of large PC-game folders).
 - **Games** drills into a per-platform, then per-game breakdown. Each game splits its
   downloaded content into Base game, Updates, DLC, Hacks, and Soundtrack, with sizes.
-  Highlight a category and delete just that — updates, DLC, and soundtracks re-download
-  from your library — while deleting the Base game removes the whole game, with the option
+  Highlight a category and delete just that; updates, DLC, and soundtracks re-download
+  from your library. Deleting the Base game removes the whole game, with the option
   to keep or also remove its soundtrack. Each game also shows which drive it is on and
   whether RomM has it. The platform list sorts by **Platform order** or **Largest first**,
   and a platform's game list by **Largest first**, **A to Z** or **Least recently played**.
@@ -107,7 +107,7 @@ shows free space on the volume.
 
 **Settings > Storage > Danger Zone > Hard Reset** wipes all downloaded games, the library
 database, and every cache, while keeping your settings and sign-ins. It requires a
-5-second hold to confirm and is blocked while saves are pending upload — use it to start
+5-second hold to confirm and is blocked while saves are pending upload. Use it to start
 fresh without redoing setup. The separate **Reset Library** clears the database and image
 cache but leaves your downloaded ROM files on disk.
 

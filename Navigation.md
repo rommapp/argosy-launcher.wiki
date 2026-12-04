@@ -103,4 +103,4 @@ Configure once, forget about it. Display options, emulator assignments, RomM con
 |---------|--------|
 | Double-tap empty area | Open the Quick Menu (close again with another double-tap) |
 
-The Quick Menu is the same overlay you'd reach by clicking the L3 stick on a controller — handy when you don't have a gamepad attached.
+The Quick Menu is the same overlay you'd reach by clicking the L3 stick on a controller. It's handy when you don't have a gamepad attached.

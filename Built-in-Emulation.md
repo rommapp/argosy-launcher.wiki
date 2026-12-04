@@ -37,7 +37,7 @@ If a launch fails because the device is offline and the core hasn't been downloa
 
 If a core crashes, Argosy notices on the next launch and offers to roll back to a previously installed version of that core. It keeps the recent core builds it has downloaded so a known-good binary is available to restore, and verifies a core's integrity when checking for updates.
 
-For some cores, Argosy also downloads supporting assets the first time you launch the platform. PPSSPP (PSP) pulls a small bundle of fonts and helper files so in-game menu text renders. ARMSX2 (PS2) pulls its compatibility overrides file and a font. These happen automatically and silently — you'll just notice the first launch takes a little longer. If the ARMSX2 download fails the game still starts, and Argosy tries again on the next launch.
+For some cores, Argosy also downloads supporting assets the first time you launch the platform. PPSSPP (PSP) pulls a small bundle of fonts and helper files so in-game menu text renders. ARMSX2 (PS2) pulls its compatibility overrides file and a font. These happen automatically and silently; you'll just notice the first launch takes a little longer. If the ARMSX2 download fails the game still starts, and Argosy tries again on the next launch.
 
 ## ARM Architecture (ARMv7 vs ARMv8)
 

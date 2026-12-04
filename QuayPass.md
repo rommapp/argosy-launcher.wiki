@@ -2,14 +2,14 @@
 
 > **Experimental pilot.** QuayPass is a brand-new feature in early testing. Expect rough edges, and please report anything abnormal (see [What to report](#what-to-report)).
 
-QuayPass lets you "pass" other Argosy players you're physically near. When two handhelds running Argosy come into Bluetooth range, they quietly check each other in — no pairing, no taps, nothing to open. You build up a list of the travelers you've crossed paths with, and you can send them a friend request.
+QuayPass lets you "pass" other Argosy players you're physically near. When two handhelds running Argosy come into Bluetooth range, they quietly check each other in: no pairing, no taps, nothing to open. You build up a list of the travelers you've crossed paths with, and you can send them a friend request.
 
 ## What a pass shares
 
 When you pass someone, they see a check-in card with:
 
 - your **username**
-- your **avatar** — a doodle you draw, or your initials if you haven't set one
+- your **avatar**: a doodle you draw, or your initials if you haven't set one
 - a short **greeting** message you can set
 - the **game you last played**
 
@@ -25,7 +25,7 @@ The Check-In screen shows the current status (for example, waiting on Bluetooth,
 
 ## Tickets
 
-You earn **tickets** for passing. Tickets are a reward you collect now; there's nothing to spend them on yet — a way to use them is coming in a later update.
+You earn **tickets** for passing. Tickets are a reward you collect now; there's nothing to spend them on yet. A way to use them is coming in a later update.
 
 ## Friend requests
 
@@ -39,6 +39,6 @@ QuayPass is opt-in. Enable it under **Settings → Social → QuayPass**; when i
 
 This is a pilot and we're testing it in the open. If you're trying it, please report:
 
-- **Excessive battery drain in standby** — QuayPass listens in the background, and we want to know if it's costing more power than it should.
-- **Missed passes** — you were near another Argosy user but no check-in showed up.
-- **Any and all social bugs** — friend requests, check-in cards, avatars, greetings, anything that looks wrong.
+- **Excessive battery drain in standby**: QuayPass listens in the background, and we want to know if it's costing more power than it should.
+- **Missed passes**: you were near another Argosy user but no check-in showed up.
+- **Any and all social bugs**: friend requests, check-in cards, avatars, greetings, anything that looks wrong.

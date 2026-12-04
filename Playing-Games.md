@@ -18,11 +18,11 @@ Launching a game from Home uses the resolved [variant](Variants) without prompti
 Press A to open Game Details. Library is for exploring and managing your full collection. From Game Details, press A to launch.
 
 **From Game Details:**
-Press Start to open the context menu for additional options — manage saves, select variant, file management, netplay, etc. The left-hand menu also has a **Per-Game Settings** entry for emulator, core, and path overrides (see below).
+Press Start to open the context menu for additional options: manage saves, select variant, file management, netplay, etc. The left-hand menu also has a **Per-Game Settings** entry for emulator, core, and path overrides (see below).
 
-Game Details also shows **Related Games** — titles from the same series and franchise, plus similar games by genre and era (re-sync your library to populate it).
+Game Details also shows **Related Games**: titles from the same series and franchise, plus similar games by genre and era (re-sync your library to populate it).
 
-If the game isn't downloaded, Argosy downloads it first automatically. To stream it from your RomM server instead, see [RomM Integration](RomM-Integration). When a save exists — locally or on your RomM server — launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
+If the game isn't downloaded, Argosy downloads it first automatically. To stream it from your RomM server instead, see [RomM Integration](RomM-Integration). When a save exists, locally or on your RomM server, launching offers **Continue** or **New Game**, so a freshly synced device picks up your cloud progress instead of starting over.
 
 While a game starts, a progress overlay shows each step: checking and syncing your save, downloading the core, preparing system files, and launching. Press **B** or tap **Cancel** to stop the launch. A save or core already downloading finishes in the background, so nothing is left half-written. If you launch again right away, Argosy waits for the cancelled launch to finish first.
 

@@ -7,7 +7,7 @@ Argosy syncs your game saves to your [RomM](RomM-Integration) server so you can 
 - **Battery saves** (SRAM, game-internal saves)
 - **Quick save states** (from the quick-save hotkey)
 - **Numbered save states** (from the in-game menu)
-- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, PS3, Wii, Wii U, PS2, Xbox 360, GameCube, Dreamcast — format-specific handling)
+- **Platform-specific live saves** (Switch, 3DS, Vita, PSP, PS3, Wii, Wii U, PS2, Xbox 360, GameCube, Dreamcast, each with format-specific handling)
 
 Numbered save states upload with their **thumbnail**, so RomM shows it beside the state.
 
@@ -15,21 +15,21 @@ Numbered save states upload with their **thumbnail**, so RomM shows it beside th
 
 Sync quality depends on the emulator:
 
-- **Built-in emulator** — full sync support.
-- **RetroArch** — full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
-- **DuckStation** — syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
+- **Built-in emulator**: full sync support.
+- **RetroArch**: full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
+- **DuckStation**: syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
 - **hakuX** syncs Original Xbox saves on the same devices; see [Original Xbox saves](#original-xbox-saves).
 - **Eden** stable and nightly each keep their own save folder. Sync reads and writes the folder of the build you launch the game with.
 - **Lemon** syncs Switch saves the same way Eden does.
 - **Ryujinx, Kenji-NX, Skyline and Strato** sync from the save folders each of them actually writes to.
 - **PPSSPP** (standalone and Gold) syncs from the memory stick it is actually running from. Argosy recognises that stick by the settings file PPSSPP keeps on it, so an old `PSP` folder left elsewhere on the device is ignored, and if PPSSPP's storage moves to another of its usual locations Argosy follows it. A **Save Path** you set yourself in Argosy takes priority.
 - **ARMSX1 and ARMSX3** launch from Argosy, but they keep saves in their internal app storage, so their saves don't sync yet. Sync will follow once they write saves to the custom path you set in them.
-- **Other external emulators** — sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Access blocked — set a custom save path" for those, and you'll need to configure a save path the emulator can write to.
+- **Other external emulators**: sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Save folder access blocked" for those, and you'll need to configure a save path the emulator can write to.
 - **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. See [Emulator Compatibility](Emulator-Compatibility#launching-a-game-with-any-app).
 
 ### PS2 folder memory cards
 
-When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory cards, Argosy needs to know which card to sync against. With one folder card present, it's auto-selected. With two or more, you'll be prompted to pick at first launch — the selection is also editable in Settings.
+When a PS2 emulator (AetherSX2, NetherSX2, ARMSX2, PCSX2) is using folder memory cards, Argosy needs to know which card to sync against. With one folder card present, it's auto-selected. With two or more, you'll be prompted to pick at first launch, and the selection is also editable in Settings.
 
 A standard `.ps2` card file, such as the `Mcd001.ps2` most PS2 emulators create, holds every game's saves on one card. Argosy syncs those cards too, one game at a time; see [Shared memory cards](#shared-memory-cards) below.
 
@@ -71,8 +71,8 @@ Save Sync itself and its settings (below) are shared across every account on the
 
 **Secure Saves** sits next to Save Sync in **Settings > Saves** and is **on by default**. It controls how Argosy handles the saves it syncs:
 
-- **On (default)** — Argosy manages and enforces save files through its own save cache. This is the right mode when Argosy is your primary launcher.
-- **Off** — Argosy stops enforcing its cache and instead detects and syncs save files **in place**, wherever they are written. Turn it off if you want to use Argosy purely as a downloader and save manager while you launch and play from a different frontend.
+- **On (default)**: Argosy manages and enforces save files through its own save cache. This is the right mode when Argosy is your primary launcher.
+- **Off**: Argosy stops enforcing its cache and instead detects and syncs save files **in place**, wherever they are written. Turn it off if you want to use Argosy purely as a downloader and save manager while you launch and play from a different frontend.
 
 Either way, Argosy backs up the save on disk before it writes over it, and cancels the write if the backup fails.
 
@@ -93,12 +93,12 @@ If Argosy can't move the save, it tells you with a notice titled "Couldn't move 
 ## When sync runs
 
 - **On game exit** -- the current save is uploaded to RomM. A save that has not changed, or whose only change is the game's clock data, is not uploaded again.
-- **On game launch** — Argosy first compares the save on disk with your active version. With Secure Saves on, a save changed outside Argosy is backed up and your active version is put back; with it off, the save on disk becomes your new version. Then Argosy asks RomM for a newer save and pulls it if found.
-- **Background worker** — runs every 6 hours (with a 1-hour flex window) to catch any queued work.
-- **Manual** — the **Save Sync** screen (in the menu, or **Settings > Saves > Manage Save Sync**) lists your games' saves with a button to sync now.
-- **On ROM download** — if you download a game from RomM that already has a save, it's fetched alongside the ROM.
+- **On game launch**: Argosy first compares the save on disk with your active version. With Secure Saves on, a save changed outside Argosy is backed up and your active version is put back; with it off, the save on disk becomes your new version. Then Argosy asks RomM for a newer save and pulls it if found.
+- **Background worker**: runs every 6 hours (with a 1-hour flex window) to catch any queued work.
+- **Manual**: the **Save Sync** screen (in the menu, or **Settings > Saves > Manage Save Sync**) lists your games' saves with a button to sync now.
+- **On ROM download**: if you download a game from RomM that already has a save, it's fetched alongside the ROM.
 - **Switching emulators** moves your active save to the new emulator before the game starts. See [Moving a game to another emulator](#moving-a-game-to-another-emulator).
-- **Manual save selection is respected** — if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.
+- **Manual save selection is respected**: if you restore an older save from the save manager, pre-launch sync won't replace it with a newer server version. The pin clears when your next play session uploads a save, or when you make a different manual selection.
 
 If you're offline, changes queue locally and upload when the connection returns.
 
@@ -110,7 +110,7 @@ A slot you create is kept from the moment you make it, before anything has been 
 
 ## Archival saves
 
-Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot — at which point it becomes part of normal cross-device sync.
+Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot. At that point it becomes part of normal cross-device sync.
 
 To free space, delete an older version from a slot's history, or every archived save at once from the **Archived** slot. This removes the copies on this device only. When a copy was never uploaded, the dialog says this device holds the only one.
 
@@ -122,14 +122,14 @@ With it on, each save Argosy syncs becomes a snapshot: the save together with it
 
 When the save on this device and the server's save have both changed since they last matched, Argosy asks before the game starts:
 
-- **Keep Mine** — this device's save becomes the latest on the server.
-- **Use Server Save** — replace this device's save with the server's latest. Argosy backs up the save on the device first.
-- **Keep Both** — move this device's save to a new channel.
-- **Revert** — go back to the save this device last synced. Argosy backs up the save on the device first.
+- **Keep Mine**: this device's save becomes the latest on the server.
+- **Use Server Save**: replace this device's save with the server's latest. Argosy backs up the save on the device first.
+- **Keep Both**: move this device's save to a new channel.
+- **Revert**: go back to the save this device last synced. Argosy backs up the save on the device first.
 
 ## Conflict resolution
 
-When the server supports it (RomM 4.9 and newer), Argosy uses the server's per-device sync state to decide whether your local save is the latest version, the server's is, or there's a real conflict — the launcher only prompts you when the two clearly disagree. Older RomM servers skip the pre-launch check; background sync reconciles after each session instead.
+When the server supports it (RomM 4.9 and newer), Argosy uses the server's per-device sync state to decide whether your local save is the latest version, the server's is, or there's a real conflict. The launcher only prompts you when the two clearly disagree. Older RomM servers skip the pre-launch check; background sync reconciles after each session instead.
 
 When a conflict prompt does appear, you pick the winning save directly from the list of candidates rather than a blind keep/overwrite choice.
 
@@ -157,8 +157,8 @@ Save and state paths default to sensible locations per emulator, but you can ove
 
 Go to **Settings > Platforms > [Platform] > Storage & Sync**:
 
-- **Save Path** — where battery saves live. Tap to browse for a folder. The reset button reverts to the default.
-- **State Path** — where save states live. Same behavior.
+- **Save Path**: where battery saves live. Tap to browse for a folder. The reset button reverts to the default.
+- **State Path**: where save states live. Same behavior.
 
 An overridden path shows a "(custom)" suffix. For RetroArch platforms these fields are read-only information pulled from `retroarch.cfg`.
 

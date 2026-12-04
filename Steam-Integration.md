@@ -8,7 +8,7 @@ Steam support is experimental. It depends on a Steam launcher being installed on
 
 - **GameNative**, **DroidDeck** or **GameHub** installed on the device. Argosy detects them automatically.
 - A **Steam account** with the games you want to play.
-- Hardware capable of actually running the game. Argosy can't guarantee any Steam title will work — that's between the game, GameNative, and your device.
+- Hardware capable of actually running the game. Argosy can't guarantee any Steam title will work. That's between the game, GameNative, and your device.
 
 ## Signing in
 
@@ -20,7 +20,7 @@ Go to **Settings > Steam**:
 
 Your session token stays on the device. Argosy never sees your password.
 
-If the session expires — a password change, a two-factor reset, or just a long time away — the Steam section prompts you to scan a fresh QR.
+If the session expires, whether from a password change, a two-factor reset, or just a long time away, the Steam section prompts you to scan a fresh QR.
 
 ## Your Steam library
 
@@ -38,10 +38,10 @@ You can also mark a game installed by hand: **Mark as Installed** in the game's 
 
 ## Frontend Sync: which games are installed
 
-GameNative can export a marker file for every game it has installed. Argosy reads those markers to decide which of your Steam games show as installed, so the list stays honest in both directions — install something in GameNative and it appears as installed here, remove it there and Argosy stops claiming you have it.
+GameNative can export a marker file for every game it has installed. Argosy reads those markers to decide which of your Steam games show as installed, so the list stays honest in both directions: install something in GameNative and it appears as installed here, remove it there and Argosy stops claiming you have it.
 
 1. In GameNative, open its settings and configure **Export to Frontend**. Each store gets its own folder, and Steam is one of them.
-2. In Argosy, go to **Settings > Steam > GameNative Library**, choose **Folders**, and point each store at the matching folder. Pointing several stores at one folder works too — the markers are distinguishable.
+2. In Argosy, go to **Settings > Steam > GameNative Library**, choose **Folders**, and point each store at the matching folder. Pointing several stores at one folder works too, since the markers are distinguishable.
 3. Choose **Scan**. Argosy reports what it found per store.
 
 Steam markers only ever change whether a game is marked installed. They never add or remove games from your library, because your Steam library comes from your Steam account. A marker for a game your account doesn't own is reported as "not in library" and otherwise ignored.
@@ -72,21 +72,21 @@ Each Steam game launches with **Auto** unless you choose otherwise. Auto uses th
 
 ## Saves
 
-Steam Cloud and Steam game save files are handled by Steam and GameNative. Argosy's Save Sync — the feature that backs up ROM and emulator saves to RomM — does **not** touch Steam game saves.
+Steam Cloud and Steam game save files are handled by Steam and GameNative. Argosy's Save Sync backs up ROM and emulator saves to RomM. It does **not** touch Steam game saves.
 
 ## Windows games from RomM
 
 GameNative can also run non-Steam Windows games stored on your RomM server (platform `windows` or `pc`).
 
 1. Download the game from RomM in Argosy like any other title.
-2. Open GameNative and add the downloaded folder as a **Custom Game**. This is a one-time step per game — GameNative records its launch id inside the game folder.
+2. Open GameNative and add the downloaded folder as a **Custom Game**. This is a one-time step per game; GameNative records its launch id inside the game folder.
 3. Launch from Argosy from then on. If you skip step 2, launching shows a prompt reminding you to add the game in GameNative first.
 
 Saves live inside GameNative's Wine containers and are not covered by Save Sync.
 
 ## Store game imports (GOG, Epic, Amazon)
 
-Games installed inside GameNative from other storefronts can appear in Argosy as their own library shelves. They use the same **GameNative Library > Folders** setup described above — GOG, Epic and Amazon each get their own folder.
+Games installed inside GameNative from other storefronts can appear in Argosy as their own library shelves. They use the same **GameNative Library > Folders** setup described above: GOG, Epic and Amazon each get their own folder.
 
 Unlike Steam, these three have no separate library to sync against, so their markers *are* the library: a marker appears and the game is added, a marker disappears and the game is removed. Point them at the right folders and leave them there.
 

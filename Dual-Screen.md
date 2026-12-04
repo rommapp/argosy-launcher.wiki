@@ -6,10 +6,10 @@ Argosy works with any number of screens: the second display on a dual-screen han
 
 Every attached screen holds one role:
 
-- **Primary** — menus open here and the controller drives it.
-- **Presentation** — shows what you are looking at, with no controls of its own: the focused game's art and details, play time and storage breakdowns, and friends' activity.
-- **App Screen** — apps you launch open here.
-- **Off** — Argosy puts nothing on this screen.
+- **Primary**: menus open here and the controller drives it.
+- **Presentation**: shows what you are looking at, with no controls of its own: the focused game's art and details, play time and storage breakdowns, and friends' activity.
+- **App Screen**: apps you launch open here.
+- **Off**: Argosy puts nothing on this screen.
 
 Built-in screens are assigned by panel size and external screens by plug order. External monitors show Argosy content, not a mirror of the handheld.
 
@@ -17,11 +17,11 @@ Built-in screens are assigned by panel size and external screens by plug order. 
 
 Everything lives in **Settings > Displays**:
 
-- **Enable Dual-screen Mode** — turns on the second screen. With it off, Argosy runs on one screen only.
-- **Control Screen** — which screen menus open on: Auto, the companion screen, or the main screen. The other one becomes the presentation screen.
+- **Enable Dual-screen Mode**: turns on the second screen. With it off, Argosy runs on one screen only.
+- **Control Screen**: which screen menus open on: Auto, the companion screen, or the main screen. The other one becomes the presentation screen.
 - **App Dock** sets which screen holds the bar of pinned apps under Home: **Control screen** or **Presentation screen**. On the presentation screen the dock responds to touch only.
-- **Match Game Screen Sizes** (AYN Thor) — a DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
-- **Screen Layout** — a map of every attached screen, drawn where it sits on the device. Pick a screen to give it a role.
+- **Match Game Screen Sizes** (AYN Thor): a DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
+- **Screen Layout**: a map of every attached screen, drawn where it sits on the device. Pick a screen to give it a role.
 
 Each combination of attached screens remembers its own layout, so plugging a monitor in or out restores the arrangement you set for it last time.
 
@@ -35,10 +35,10 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 
 **Settings > Interface > Presentation** controls how the other screen shows the focused game:
 
-- **Layout** — Cinematic, Journal, or Logo Only (the game's clear logo).
-- **Shade** — Gradient, Solid, Blur, or None, with a strength setting.
-- **Cover Art** — Cover, 3D Box, or Title Only. Shown for the Cinematic layout. **3D Box** draws a box from the cover and spine scans, then falls back to RomM's 3D box image and then the cover; see [RomM Integration](RomM-Integration#artwork-and-media).
-- **Stats** — which details appear: developer, release year, players, genre, ratings, difficulty, play time, time to beat, achievements, and friends playing.
+- **Layout**: Cinematic, Journal, or Logo Only (the game's clear logo).
+- **Shade**: Gradient, Solid, Blur, or None, with a strength setting.
+- **Cover Art**: Cover, 3D Box, or Title Only. Shown for the Cinematic layout. **3D Box** draws a box from the cover and spine scans, then falls back to RomM's 3D box image and then the cover; see [RomM Integration](RomM-Integration#artwork-and-media).
+- **Stats**: which details appear: developer, release year, players, genre, ratings, difficulty, play time, time to beat, achievements, and friends playing.
 
 When you move to another game, the background fades to the new one, and the cover and details fade in once you stop. Paging quickly through games only changes the background. On the Logo Only layout, a game's logo bobs gently while it is on screen; a game with no logo image shows its title, which stays still. With **Reduced motion** on (Settings > Interface), every change is instant.
 
@@ -52,9 +52,9 @@ While you edit one platform's settings, the presentation screen shows that platf
 
 **Settings > Displays > Display Targets** sets the defaults:
 
-- **Games** — the screen games open on unless a platform or game says otherwise: Presentation, Primary, or App Screen when one is set in Screen Layout.
-- **Apps** — the screen apps open on. It starts on the App Screen when there is one, otherwise Presentation.
-- **By Platform and App** — every platform and app, grouped under the screen it opens on now. Press A on one to pick its screen or **Use default**, and Y to reset it. LB and RB jump between screens.
+- **Games**: the screen games open on unless a platform or game says otherwise: Presentation, Primary, or App Screen when one is set in Screen Layout.
+- **Apps**: the screen apps open on. It starts on the App Screen when there is one, otherwise Presentation.
+- **By Platform and App**: every platform and app, grouped under the screen it opens on now. Press A on one to pick its screen or **Use default**, and Y to reset it. LB and RB jump between screens.
 
 **Display Target** in platform settings, or in a game's options on its detail page, overrides the default for that platform or game. **Default** follows the Games setting above. Emulators that draw both of a console's screens (Azahar, MelonDualDS, PokeDaisy) and the built-in DS and 3DS split open on the screen that can show both, whatever the Display Target, unless you pick a screen as you launch.
 
@@ -68,10 +68,10 @@ While you edit the custom grid, the editor's level switch and setting cards appe
 
 While a game runs on one screen, the other shows an in-game dashboard, driven by touch, with your status bar (clock, battery) at the top:
 
-- **Session** — play time for this session, total time, sync status, and recent save states. Tap a state twice to load it.
+- **Session**: play time for this session, total time, sync status, and recent save states. Tap a state twice to load it.
 - **States**, **Trophies**, **Cheats** and **Settings** for the running game.
-- **Manual** and **Guide** — the game's manual and walkthrough, if it has them.
-- **Quit** — opens **Leave the game?**. **Return to Argosy** leaves the game running in the background; **Close game** stops it, and anything not saved in the game is lost. A game that can't be closed from here offers Return to Argosy only.
+- **Manual** and **Guide**: the game's manual and walkthrough, if it has them.
+- **Quit**: opens **Leave the game?**. **Return to Argosy** leaves the game running in the background; **Close game** stops it, and anything not saved in the game is lost. A game that can't be closed from here offers Return to Argosy only.
 
 ## Docks and televisions
 

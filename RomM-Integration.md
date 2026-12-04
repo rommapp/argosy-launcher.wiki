@@ -12,7 +12,7 @@ RomM is the backbone of Argosy - it provides your game library, metadata, artwor
 
 ## Supported RomM versions
 
-Argosy targets the latest three RomM releases. Older servers may still work, but expect compatibility issues the further back you are — features gate themselves on the server version, so an older RomM quietly gives you less rather than failing outright.
+Argosy targets the latest three RomM releases. Older servers may still work, but expect compatibility issues the further back you are. Features gate themselves on the server version, so an older RomM quietly gives you less rather than failing outright.
 
 ## Connection
 

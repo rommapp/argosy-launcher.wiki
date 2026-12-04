@@ -24,7 +24,7 @@ After setup, **Building your Library** shows the first sync platform by platform
 
 ## RomM connection notes
 
-Your RomM server must be reachable from the device. If you're on the same LAN, use your server's local IP. If you're connecting from outside your network, you need to expose RomM externally (reverse proxy, VPN, Tailscale, etc.) — Argosy doesn't provide a tunnel.
+Your RomM server must be reachable from the device. If you're on the same LAN, use your server's local IP. If you're connecting from outside your network, you need to expose RomM externally (reverse proxy, VPN, Tailscale, etc.); Argosy doesn't provide a tunnel.
 
 If the connection test fails, double-check the URL (including `http://` vs `https://`), the port, and that RomM is actually reachable from a browser on the same device.
 
@@ -34,8 +34,8 @@ The address page also has **Add Certificate**, for a server whose certificate is
 
 After you choose **Continue** on the address page, Argosy detects how to sign in:
 
-- **Approve this device (RomM 5.0+)** — Argosy shows a QR code and short code. Scan it with your phone (or choose **Open sign-in page**) and approve the device in RomM; the wizard finishes as soon as it's approved.
-- **Pairing code** — choose **Use a pairing code**; older servers go straight to it. Create an API token in the RomM web UI, then enter its 8-character code. It's single-use and expires after a short window; a wrong code clears the field so you can retry.
+- **Approve this device (RomM 5.0+)**: Argosy shows a QR code and short code. Scan it with your phone (or choose **Open sign-in page**) and approve the device in RomM; the wizard finishes as soon as it's approved.
+- **Pairing code**: choose **Use a pairing code**; older servers go straight to it. Create an API token in the RomM web UI, then enter its 8-character code. It's single-use and expires after a short window; a wrong code clears the field so you can retry.
 
 Device approval and pairing codes are the two sign-in methods; Argosy has no password login.
 

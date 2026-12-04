@@ -29,9 +29,9 @@ Variants also cover the versions that sit inside a single RomM rom: revisions, t
 
 When you launch a game, Argosy picks a file using this order:
 
-1. **Pinned variant** — if you've chosen a default variant for this game, use it.
-2. **Last played variant** — otherwise, use whatever you played last.
-3. **Primary file** — fall back to the rom's main file.
+1. **Pinned variant**: if you've chosen a default variant for this game, use it.
+2. **Last played variant**: otherwise, use whatever you played last.
+3. **Primary file**: fall back to the rom's main file.
 
 This means the common "just press A, play the thing I played yesterday" flow keeps working without prompting.
 
@@ -42,14 +42,14 @@ The variant picker opens when:
 - You launch from **Game Details** or **Library** and the game has more than one file available.
 - You pick **Select Variant** from the game's context menu (Select > More Options).
 
-It does **not** open from the **Home** screen launch-to-play shortcut — Home always uses the resolved variant (pinned → last played → primary) so you can keep launching fast.
+It does **not** open from the **Home** screen launch-to-play shortcut. Home always uses the resolved variant (pinned → last played → primary) so you can keep launching fast.
 
 ## Picker UI
 
 The picker shows every variant Argosy knows about for the game, labeled with region, version, and language where available. For each, it shows whether the file is currently downloaded.
 
-- **Already downloaded** — tap to launch that variant.
-- **Not downloaded** — tap to queue a download; the game launches automatically when finished.
+- **Already downloaded**: tap to launch that variant.
+- **Not downloaded**: tap to queue a download; the game launches automatically when finished.
 
 You can also pin a variant as the default from this screen, which makes it the top choice in the resolution order above.
 
