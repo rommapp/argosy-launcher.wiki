@@ -1,6 +1,6 @@
 # BIOS
 
-Some platforms need proprietary BIOS files to boot. Argosy syncs BIOS from your RomM server, stores it locally, and copies it into emulators' BIOS folders so games can boot.
+Some platforms need proprietary BIOS files to boot. Argosy syncs BIOS from your RomM server or imports it from your game folder, stores it locally, and copies it into emulators' BIOS folders so games can boot.
 
 ## How it works
 
@@ -19,6 +19,26 @@ Go to **Settings > BIOS Files**. You'll see:
 Tap **Download Missing** (global or per-platform) to fetch BIOS from your RomM server. Files are verified against the RomM-reported MD5 hash; a mismatched download is discarded and retried.
 
 Firmware removed from your RomM server drops off this list at the next library sync, and so does firmware RomM reports as missing from its folder. A file you already downloaded stays on your device and in the list while RomM reports it missing, so a short outage on the server doesn't take it away.
+
+## BIOS files on this device
+
+Argosy can also import BIOS files you already have, with or without a RomM server. Select **Find BIOS files on this device** in **Settings > BIOS Files**. The same search runs after every scan for games (see [RomM-less Mode](RomM-less-Mode)).
+
+Argosy looks in three places inside your game folder:
+
+| Where | What is imported |
+|-------|------------------|
+| A `bios` folder in the game folder | Files the built-in emulator needs, recognised by name or by checksum |
+| A `bios` folder in each platform's folder | The same. For PS2, any file in this folder |
+| Loose files in each platform's folder | Only files whose name and checksum both match a BIOS the built-in emulator needs |
+
+Files are copied, never moved, so the originals stay where you put them. Imported files show **From this device** in the list and go straight into the built-in emulator. A file with the right name but different contents is not used; Argosy names it as a different version than the built-in emulator reads.
+
+When RomM has the same file:
+
+- A copy you already downloaded from RomM is kept, and the file on the device is ignored.
+- A RomM copy you have not downloaded is replaced by the file on the device, unless RomM's copy is the known good version and the device's file differs from it.
+- A file you removed in Settings is not imported again.
 
 ## Distributing BIOS to emulators
 
@@ -97,4 +117,4 @@ The per-platform BIOS page in Settings is the authoritative list of exactly whic
 
 ## Obtaining BIOS
 
-BIOS files are proprietary firmware. Argosy does not bundle or redistribute them; obtain them legally (e.g. dumped from hardware you own) and upload them to your RomM server, where Argosy can then sync them to the device.
+BIOS files are proprietary firmware. Argosy does not bundle or redistribute them; obtain them legally (e.g. dumped from hardware you own) and upload them to your RomM server, where Argosy can then sync them to the device, or put them in a `bios` folder in your game folder (see [BIOS files on this device](#bios-files-on-this-device)).

@@ -14,6 +14,7 @@
 **Features**
 - [RetroAchievements](RetroAchievements)
 - [RomM Integration](RomM-Integration)
+- [RomM-less Mode](RomM-less-Mode)
 - [Media](Media)
 - [Music](Music)
 - [Accounts](Accounts)

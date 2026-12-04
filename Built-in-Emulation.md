@@ -140,6 +140,8 @@ Changing a port's controller type is stored the same way as the rest of your emu
 
 You can also set the controller type before playing, in **Settings > Built-in Emulator > Controls** with a platform picked in the header instead of the global settings. A **Player N Controller** row appears for each port where the platform's selected core offers more than one device, listing that core's own devices: for example light guns and the Arkanoid paddle on NES, the Super Scope on SNES, 6-button pads and multitaps on Genesis, DualShock and neGcon on PlayStation, or the Wii Remote with a Nunchuk, Classic Controller or MotionPlus on Wii. Cores that only take a standard pad show no row. A choice made here also applies the next time a game starts.
 
+Holding a trigger button counts as pulling that trigger all the way, so the Wii Classic Controller's L and R work in Dolphin.
+
 ## Select as Back
 
 Some controllers send Back where a Select button would be, which opens the in-game menu instead of pressing Select. **Select as Back** in **Settings > Built-in Emulator > Controls** (also in the in-game settings) plays that Back press as Select: **Auto** does it for controllers without a Select button, **On** always, **Off** never.

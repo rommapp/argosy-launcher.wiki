@@ -44,9 +44,18 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Pizza Boy Double Slice | DS | Launches the same way as the other Pizza Boy emulators |
 | armGBA (built-in core) | Game Boy, Game Boy Color, GBA | Downloaded from its author's GitHub releases rather than the Libretro buildbot. Pick it in **Settings > Platforms > [Platform] > Core** |
 | PokeDaisy | Game Boy, Game Boy Color, GBA, DS, 3DS | Opens on the device's main screen since it draws both screens itself. 3DS games need PokeDaisy 1.7 or newer and a decrypted `.3ds` or `.cci`. Start one 3DS game from PokeDaisy's own library first, so it downloads its 3DS part. 3DS saves sync |
-| Peanuts Native (experimental) | Nintendo Switch | Plays the builds (`.nup` files) Peanuts Native makes of your Switch games. Argosy finds them in the Switch ROM folder, or in the folder set by **Peanuts Build Folder** in the Switch platform's settings. A game with a build counts as installed while Peanuts Native is its emulator, and deleting the game's download keeps the build. Saves sync |
+| Peanuts Native (experimental) | Nintendo Switch | Plays the builds (`.nup` files) Peanuts Native makes of your Switch games. Argosy finds them in the Switch ROM folder, or in the folder set by **Peanuts Build Folder** in the Switch platform's settings. A game with a build counts as installed while Peanuts Native is its emulator, and deleting the game's download keeps the build. Saves sync. See [Peanuts Native and Banana Native](#peanuts-native-and-banana-native) |
 | Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 | XenDroid+ | Xbox 360 | New in v2.25.0. Launch has not been confirmed on real hardware yet |
+
+## Peanuts Native and Banana Native
+
+Peanuts Native (Switch) and Banana Native (Switch 2) turn a game dump into a build and play from it. Argosy treats a Peanuts Native game as built when Peanuts has a pack for it and either its `.nup` or its "Load NSP / XCI directly" data is still on the device.
+
+- **Launching.** A built game starts straight in by its title ID. An unbuilt game is sent to Peanuts Native as a file, so Peanuts can add it.
+- **Remove Original File** appears in the game's menus once a `.nup` exists. It deletes only the original dump; the game keeps playing from the build. It isn't offered for a "Load NSP / XCI directly" build, which still reads the dump.
+- **Delete Game** on a built game from your local library (see [RomM-less Mode](RomM-less-Mode)) also deletes its `.nup`.
+- **Saves.** Banana Native saves sync on RomM 5.5 and newer, including servers that name the platform `switch-2`.
 
 ## Launching a game with any app
 
