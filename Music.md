@@ -47,7 +47,7 @@ Editing RomM playlists needs a newer RomM permission. When it is missing, Argosy
 
 The **Now Playing** options set **Style** (**Record**, **CD** or **Cover**), **Spin** for the record and CD, and **Layout** (**Shelf** or **Simple**) for single-screen use.
 
-While music plays, the status bar shows the track and artist. Tap it to open Now Playing.
+While music plays, the status bar shows the track and artist, or just an icon with **Compact Status Bar** on. Tap it to open Now Playing.
 
 ## The Resume page
 

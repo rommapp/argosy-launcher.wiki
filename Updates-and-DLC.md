@@ -30,6 +30,10 @@ Each platform can override any category: **Settings > Platforms > [Platform] > D
 
 Restart your emulator after adding content so it rescans the folder.
 
+## Convert NSZ and XCZ (Switch)
+
+**Settings > Platforms > Nintendo Switch > Convert NSZ and XCZ** unpacks compressed `.nsz` and `.xcz` downloads to `.nsp` and `.xci`, along with any updates and DLC beside the game. It is on by default. Turn it off to keep the downloads compressed, if your emulator reads them as they are.
+
 ## Combine Content (Switch)
 
 **Settings > Platforms > Nintendo Switch > Combine Content** switches the Switch folder to a flat layout: every game sits directly in the platform folder, and all updates and DLC pool into a single shared `extcontent/` beside them. Manuals, cheats and other extras stay in the game's own folder, and soundtracks still go to your Music folder.

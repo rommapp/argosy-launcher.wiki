@@ -16,14 +16,15 @@ Numbered save states upload with their **thumbnail**, so RomM shows it beside th
 Sync quality depends on the emulator:
 
 - **Built-in emulator**: full sync support.
-- **RetroArch**: full sync support; Argosy reads save paths from `retroarch.cfg` automatically.
+- **RetroArch**: full sync support; Argosy reads save paths from `retroarch.cfg` automatically. The exception is 14 newer cores whose save locations Argosy has not verified yet: MesenCE, SkyEmu, NooDS, Panda3DS, Citra 2018, Emir, Geolith, LRPS2, Play!, ARMSX2, RPCS3, Vita3K, Cemu and Xenia Edge. Their saves stay on the device. A crossed-out cloud marks them in the game's core picker and on the **Core** row in **Settings > Platforms > [Platform]**.
 - **DuckStation**: syncs its per-game memory cards on AYN, Retroid and Ayaneo devices, which give Argosy the access DuckStation's private cards need.
 - **hakuX** syncs Original Xbox saves on the same devices; see [Original Xbox saves](#original-xbox-saves).
 - **Eden** stable and nightly each keep their own save folder. Sync reads and writes the folder of the build you launch the game with.
 - **Lemon** syncs Switch saves the same way Eden does.
 - **Ryujinx, Kenji-NX, Skyline and Strato** sync from the save folders each of them actually writes to.
 - **PPSSPP** (standalone and Gold) syncs from the memory stick it is actually running from. Argosy recognises that stick by the settings file PPSSPP keeps on it, so an old `PSP` folder left elsewhere on the device is ignored, and if PPSSPP's storage moves to another of its usual locations Argosy follows it. A **Save Path** you set yourself in Argosy takes priority.
-- **ARMSX1 and ARMSX3** launch from Argosy, but they keep saves in their internal app storage, so their saves don't sync yet. Sync will follow once they write saves to the custom path you set in them.
+- **ARMSX1** syncs PlayStation saves from its two shared PSX Lab memory cards, one game at a time; see [Shared memory cards](#shared-memory-cards).
+- **ARMSX3** syncs PS3 saves from its save data folder.
 - **Other external emulators**: sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Save folder access blocked" for those, and you'll need to configure a save path the emulator can write to.
 - **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. See [Emulator Compatibility](Emulator-Compatibility#launching-a-game-with-any-app).
 
@@ -37,7 +38,7 @@ A standard `.ps2` card file, such as the `Mcd001.ps2` most PS2 emulators create,
 
 ### Shared memory cards
 
-Some emulators keep every game's saves on one shared memory card, like the `Mcd001.ps2` and `Mcd002.ps2` cards the built-in PS2 core uses for all PS2 games. Argosy syncs only the current game's saves from that card, and stores them on the server as a memory card that holds that one game. When a save comes back down, Argosy writes that game's saves into your shared card and leaves every other game on it as it was.
+Some emulators keep every game's saves on one shared memory card, like the `Mcd001.ps2` and `Mcd002.ps2` cards the built-in PS2 core uses for all PS2 games, or the `card1.mcd` and `card2.mcd` cards ARMSX1 uses for all PlayStation games. Argosy syncs only the current game's saves from that card, and stores them on the server as a memory card that holds that one game. When a save comes back down, Argosy writes that game's saves into your shared card and leaves every other game on it as it was.
 
 This works with every RomM version Argosy supports.
 

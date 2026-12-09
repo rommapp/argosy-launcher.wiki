@@ -26,6 +26,8 @@ If the game isn't downloaded, Argosy downloads it first automatically. To stream
 
 While a game starts, a progress overlay shows each step: checking and syncing your save, downloading the core, preparing system files, and launching. Press **B** or tap **Cancel** to stop the launch. A save or core already downloading finishes in the background, so nothing is left half-written. If you launch again right away, Argosy waits for the cancelled launch to finish first.
 
+Once the game launches, its cover stays on screen until the game is ready to play, so you don't watch the emulator start up. In the built-in emulator it holds until the first frame. Other emulators get a short cover when Argosy has the **Display over other apps** permission. On rooted single-screen devices, GameNative games keep the cover through the container's startup and shader caching, for up to 30 seconds after the game starts.
+
 Launching a game that is still open in the background brings it straight back, with no save check, since the emulator still holds the save. If its emulator is busy with a different game, Argosy asks before closing that one (**Close and Launch**). When the built-in emulator has no room for another open game, Argosy asks which open game to close; it saves first.
 
 ## Emulator selection and Per-Game Settings

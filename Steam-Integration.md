@@ -70,9 +70,17 @@ Each Steam game launches with **Auto** unless you choose otherwise. Auto uses th
 
 **Delete** on a Steam game's detail page clears it from the installed list. The game stays in your Steam library. Files a launcher installed stay where they are; uninstall the game in that launcher to free the space. Games Argosy downloaded itself in earlier versions have their files removed.
 
-## Saves
+## Steam Cloud backups (experimental)
 
-Steam Cloud and Steam game save files are handled by Steam and GameNative. Argosy's Save Sync backs up ROM and emulator saves to RomM. It does **not** touch Steam game saves.
+Steam Cloud keeps only the latest copy of a save. If that copy goes bad, Steam has nothing older to restore. Argosy backs up each new Steam Cloud state to your RomM server, so older copies stay available.
+
+Backups need a RomM account and a Steam sign-in in Argosy. Argosy adds a Steam game to RomM the first time a scan finds it installed, and backs up only games that are on RomM.
+
+Argosy checks Steam Cloud 15 seconds after you launch a game and again when the session ends. It keeps a backup only when Steam Cloud changed since the last one. Neither check delays the launch.
+
+Open a game's details, then **More Options > Steam Cloud Backups** to see the backups on this device, delete one, or choose **Back Up Now**. If a backup reaches this device but the RomM upload fails, it stays on the device and the list says so.
+
+Argosy only reads Steam Cloud. It never uploads anything to Steam, and GameNative, DroidDeck and GameHub still manage the save files themselves.
 
 ## Windows games from RomM
 

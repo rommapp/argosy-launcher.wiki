@@ -111,6 +111,7 @@ Pressing **A** on a filled tile depends on what it points at:
 - **App** -- launches the app.
 - **Folder** -- opens it.
 - **Media** -- takes hold of the tile so it plays with sound. See below.
+- **RetroAchievements** -- opens the game's achievement list at your latest unlock. A RetroAchievements tile that follows one game launches it instead, and **Y** opens its achievement list.
 
 A tile whose target has since been deleted stays where it is and shows as missing rather than quietly closing the gap on a page you arranged by hand.
 

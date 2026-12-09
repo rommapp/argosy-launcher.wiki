@@ -63,3 +63,5 @@ Without a server, **Library Sync** and **Save Sync** are hidden from the drawer.
 ## Using it beside RomM
 
 A device signed in to RomM can also scan for local games. **Scan for games** skips a file whose title matches a game from RomM, so no game appears twice. Each platform shows once in the Library with local and RomM games together, and both share that platform's emulator settings.
+
+When a RomM library sync finds a game you already have locally, it links the two instead of adding a copy. A match needs the same platform and the same file hash, title ID or file name. The game keeps its play time, favorite, status and saves, and picks up RomM's title and metadata. A file that matches more than one local game is left unlinked.

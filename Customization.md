@@ -42,7 +42,7 @@ The pack applies wherever Argosy shows an app icon: the Apps screen, the home sc
 - **Hide System Navigation Bar** and **Hide System Status Bar**: on by default. Turn either off to keep Android's navigation buttons or status bar visible in the launcher; games and video playback still hide both.
 - **Controller Grip**: shifts the interface up out of the area a clamp-on controller covers in portrait.
 - **Screen orientation** keeps Argosy and built-in games in **Landscape** or **Portrait**, whatever the device's rotation lock says. **Auto** follows the device. The same setting is on the quick settings panel.
-- **Status Bar**: show or hide the **Clock**, **Battery** and **Network** indicators.
+- **Status Bar**: show or hide the **Clock**, **Battery** and **Network** indicators. **Compact Status Bar** keeps only the icons and the clock, dropping the song title and the battery percentage.
 - **Presentation**: how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
 - **Lock Screen Art**: while Argosy is your home app, the lock screen shows your library, or the game you left running, through Argosy's animated lock screen. It replaces your lock screen wallpaper for good. See [Animated lock screen](#animated-lock-screen) below.
 
@@ -59,6 +59,17 @@ Opening Controller Grip gives it three settings:
 | **Reserved Height** | How much to keep clear, 5% to 40% in 5% steps |
 
 Controller Grip only applies in portrait, and only on the device's own screen; a connected display or the dual-screen companion is never shifted.
+
+## Performance Profiles (experimental)
+
+On supported rooted Snapdragon handhelds, **Settings > Performance Profiles** caps the CPU and GPU clocks while a game runs. The row is hidden on devices Argosy can't tune.
+
+- **Performance Tuning** turns it on. It is off by default, and the device runs at its own settings until you turn it on.
+- A profile holds a top speed for each CPU group and for the GPU. **New Profile** starts from the limits the device holds now. **Stock** leaves every limit at its top.
+- **Default Profile** applies to any game with nothing more specific.
+- In a game, the quick panel's **Performance** page edits the limits live. Save them as a profile and choose who uses it: this game, its core, its emulator or its platform. Argosy checks those in that order and falls back to the default.
+
+Argosy puts the device back the way it was when the game ends.
 
 ## Library
 

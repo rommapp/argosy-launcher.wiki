@@ -22,7 +22,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
 | Game & Watch | GW | RetroArch (GW or MAME) | Syncs from RomM's g-and-w platform |
 | Commodore Amiga | PUAE | RetroArch (PUAE or PUAE 2021) | Kickstart BIOS recommended (see [BIOS](BIOS)); PUAE falls back to AROS without it. Multi-disk games support `.m3u` playlists |
-| Xbox 360 | None | XenDroid, or AX360E | New in v2.5.0. No built-in core; the launch handoff to XenDroid has not been confirmed on real hardware yet -- please report whether your games actually start |
+| Xbox 360 | None | XenDroid, AX360E, or RetroArch (Xenia Edge) | New in v2.5.0. No built-in core; the launch handoff to XenDroid has not been confirmed on real hardware yet -- please report whether your games actually start |
 | Apple II | None | RetroArch (AppleWin) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 | Macintosh | None | RetroArch (Mini vMac) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 | Enterprise | None | RetroArch (ep128emu) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
@@ -45,6 +45,8 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | armGBA (built-in core) | Game Boy, Game Boy Color, GBA | Downloaded from its author's GitHub releases rather than the Libretro buildbot. Pick it in **Settings > Platforms > [Platform] > Core** |
 | PokeDaisy | Game Boy, Game Boy Color, GBA, DS, 3DS | Opens on the device's main screen since it draws both screens itself. 3DS games need PokeDaisy 1.7 or newer and a decrypted `.3ds` or `.cci`. Start one 3DS game from PokeDaisy's own library first, so it downloads its 3DS part. 3DS saves sync |
 | Peanuts Native (experimental) | Nintendo Switch | Plays the builds (`.nup` files) Peanuts Native makes of your Switch games. Argosy finds them in the Switch ROM folder, or in the folder set by **Peanuts Build Folder** in the Switch platform's settings. A game with a build counts as installed while Peanuts Native is its emulator, and deleting the game's download keeps the build. Saves sync. See [Peanuts Native and Banana Native](#peanuts-native-and-banana-native) |
+| ARMSX1 | PlayStation | Saves sync from v3.4.0, from its shared PSX Lab memory cards (see [Save Sync](Save-Sync#shared-memory-cards)) |
+| RetroArch newer cores (experimental) | PS2, PS3, PS Vita, Wii U, Xbox 360 and more | New in v3.4.0. RetroArch offers LRPS2, Play! and ARMSX2 (PS2), RPCS3 (PS3), Vita3K (PS Vita), Cemu (Wii U) and Xenia Edge (Xbox 360), plus Panda3DS and Citra 2018 (3DS), MesenCE, SkyEmu, NooDS, Emir, Geolith, Geargrafx and Gearlynx on their platforms. Your RetroArch build has to include the core. Saves for most of them don't sync yet (see [Save Sync](Save-Sync#which-emulators-sync)) |
 | Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 | XenDroid+ | Xbox 360 | New in v2.25.0. Launch has not been confirmed on real hardware yet |
 
