@@ -4,23 +4,37 @@ Setting the shader preset to **Custom** unlocks the shader chain editor -- a sta
 
 This is a deeper dive than the preset picker on [Video](Video); use it when one of the named presets isn't enough.
 
-## Shader catalog
+## Adding shaders
 
-Argosy ships a catalog of shaders grouped by category:
+**Add shader** opens the picker. It lists:
 
-- **CRT** -- CRT Easymode, CRT Lottes, CRT Geom, CRT Hyllian, zFast CRT, CRT Aperture, CRT Pi, Fake Lottes, CRT Mattias, CRT Beam, CRT Nobody, and more (50+ CRT variants).
-- **Handheld** -- shaders designed to emulate original handheld screen characteristics.
-- **Scaling** -- integer scalers, super-xBR, xBRZ, and similar upscalers.
-- **Scanlines** -- simple and advanced scanline passes.
-- **Sharpening** -- sharpeners like CUT (Contrast Upscaling Transform) variants CUT / CUT2 / CUT3.
-- **Anti-aliasing** -- AA passes for smoothing diagonal edges.
-- **Other** -- color filters, grain, bloom, and miscellaneous effects.
+- **Argosy's own shaders**, grouped by look: CRT, Handheld, Scaling, Scanlines, Sharpening, Anti-aliasing and Other.
+- **Shader library** -- every preset in RetroArch's GLSL shader collection, one row per category (crt, handheld, xbrz, ntsc and so on). Open a category to see its presets; LB/RB jumps between its subfolders.
+- **Your sources** -- shader repositories you add from GitHub, and **Import file**.
 
-Shaders in the catalog download on demand the first time you add them, and are cached locally for offline use.
+Library and source presets download the first time you add them, along with every file they need, and stay on the device after that. The picker keeps working offline from the last list it fetched.
+
+### GitHub sources
+
+**Add from GitHub** takes a repository address, such as `github.com/libretro/slang-shaders`. Add `/tree/<branch>/<folder>` to list one branch or folder. The repository shows up as one row under **Your sources**, with its folders as sections. Press X on a source to remove it; presets you already downloaded stay installed.
+
+### Import file
+
+**Import file** (in Settings) picks a file from storage:
+
+- a `.zip` of shaders, unpacked into its own folder
+- a `.glslp` or `.slangp` preset, copied with every shader and texture it references. If any are missing, nothing is imported and the missing files are listed.
+- a single `.glsl` or `.slang` shader
+
+### GLSL and slang
+
+Argosy runs RetroArch's GLSL presets (`.glslp`) and its newer slang presets (`.slangp`), including multi-pass chains, lookup textures, frame history and feedback. Slang presets compile the first time you use them, which can take several seconds for large chains like CRT Royale; the game keeps running on its current shader until the new one is ready, and later launches load it instantly.
+
+A few presets use shader features phone GPUs reject, and fall back to no shader. Known examples: crt-hyllian, xbr-lv2 and crt-guest-dr-venom. Slang presets need OpenGL ES 3.
 
 ## Building a chain
 
-- **Add shader** -- picks from the catalog, grouped by category.
+- **Add shader** -- picks from the list above.
 - **Reorder** -- drag to change pass order. Order matters: an upscaler before a CRT produces a different look than the reverse.
 - **Remove** -- drops a pass from the chain.
 - **Live preview** -- the editor shows a sample frame so you can see the effect as you tune.

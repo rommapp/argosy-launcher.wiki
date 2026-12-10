@@ -68,6 +68,8 @@ On supported rooted Snapdragon handhelds, **Settings > Performance Profiles** ca
 - A profile holds a top speed for each CPU group and for the GPU. **New Profile** starts from the limits the device holds now. **Stock** leaves every limit at its top.
 - **Default Profile** applies to any game with nothing more specific.
 - In a game, the quick panel's **Performance** page edits the limits live. Save them as a profile and choose who uses it: this game, its core, its emulator or its platform. Argosy checks those in that order and falls back to the default.
+- **Auto** (new in v3.5.0) picks a target frame rate and finds the lowest clocks that hold it, learning each game's needs as you play. Above the target choices it shows the rate the game is running at now. Targets stop at the game's own frame rate, or 120 with black frame insertion on, and Auto holds still while a menu pauses the game.
+- Games on the built-in emulator get the same **Performance** page from v3.5.0.
 
 Argosy puts the device back the way it was when the game ends.
 

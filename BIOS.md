@@ -45,7 +45,8 @@ When RomM has the same file:
 Once downloaded, BIOS has to be placed where each emulator looks for it:
 
 - **Built-in emulator** -- Argosy copies required BIOS into the built-in libretro system directory every time you launch a game. You don't have to do anything.
-- **External emulators that scan a BIOS folder** (e.g. RetroArch) -- tap **Distribute** in Settings > BIOS Files. Argosy writes BIOS into each emulator's known folder path; the emulator picks them up the next time it scans. Filename mapping is handled automatically (RetroArch, for example, expects specific names and Argosy maps them by hash).
+- **External emulators that scan a BIOS folder** (e.g. RetroArch) -- tap **Distribute** in Settings > BIOS Files. Argosy writes BIOS into each emulator's known folder path; the emulator picks them up the next time it scans. Filename mapping is handled automatically (RetroArch, for example, expects specific names and Argosy maps them by hash). RetroArch gets BIOS for every platform that launches with it, and the built-in emulator is skipped while it is turned off.
+- **Before an external launch** -- from v3.5.0, Argosy also places any missing BIOS for the game's platform into the emulator's folder right before it launches, so you don't have to remember to Distribute first.
 - **External emulators that import BIOS through their own UI** (NetherSX2 is the common example -- see [NetherSX2 BIOS Troubleshooting](NetherSX2-BIOS-Troubleshooting)) -- Argosy cannot inject files into these apps. You need to point them at the Argosy BIOS folder from inside that emulator's own import flow.
 
 ## Original Xbox (hakuX)

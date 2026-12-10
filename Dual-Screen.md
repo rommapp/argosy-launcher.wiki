@@ -97,6 +97,8 @@ Tapping the track name in the presentation screen's status bar opens Now Playing
 
 DS, DSi and 3DS games played on the built-in emulator put the console's lower screen on your second display, with the top screen on the main one. It covers melonDS (DS, DSi) and Azahar (3DS), and needs no setting of its own: if dual-screen is active and a second display is present, the split happens on launch.
 
+The **GBA DS** core (new in v3.5.0) does the same for Game Boy, Game Boy Color and GBA games, drawing its second screen on the other display. Pick it in **Settings > Platforms > [Platform] > Core**. It is also a RetroArch core choice; RetroArch only loads cores installed through its own menu, so on a rooted device Argosy installs it for you, and otherwise it places the core in RetroArch's downloads folder and shows how to install it from RetroArch's **Install or Restore a Core**.
+
 Touch the lower display and the game receives it, so DS stylus input and 3DS touch controls land where you expect. While the split is running Argosy sets the core's screen layout itself, so a layout you picked in Core Options is not used for its duration. Single-screen games are untouched and keep whatever layout you set.
 
 ## Known limitations

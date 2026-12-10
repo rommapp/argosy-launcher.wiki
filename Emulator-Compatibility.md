@@ -17,6 +17,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Platform | Built-in Core | External Option | Notes |
 |----------|---------------|-----------------|-------|
 | Nintendo 3DS | Azahar | Azahar, Citra, Citra MMJ | New in v2.8.0. 64-bit devices only. Games must be decrypted. Alongside `.3ds`, `.cci`, `.cia`, `.cxi` and `.app`, the compressed dumps `.z3ds`, `.zcci` and `.zcxi` are recognised. No BIOS or firmware needed |
+| Windows 3.x, Windows 9x | DOSBox Pure | RetroArch (DOSBox Pure or DOSBox Core) | New in v3.5.0 as platforms of their own. `.dosz` and `.jsdos` files stay whole on download, the way DOSBox Pure reads them |
 | Nintendo Switch 2 | None | Eden NX2, Banana Native (experimental) | `.nup` files. Switch keys and firmware are not installed into Eden NX2 by Argosy; set them up in the emulator |
 | Original Xbox | None | hakuX | New in v2.6.0. No built-in core. hakuX 1.2 and newer need no BIOS (see [BIOS](BIOS)). Saves sync only on devices with a root access method (see [Save Sync](Save-Sync#original-xbox-saves)) |
 | Capcom Play System (CPS 1/2/3) | FBNeo | RetroArch (FBNeo, or FB Alpha 2012 CPS) | Syncs from RomM's cps1/cps2/cps3 platforms. Keep ROM sets zipped |
@@ -45,6 +46,8 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | armGBA (built-in core) | Game Boy, Game Boy Color, GBA | Downloaded from its author's GitHub releases rather than the Libretro buildbot. Pick it in **Settings > Platforms > [Platform] > Core** |
 | PokeDaisy | Game Boy, Game Boy Color, GBA, DS, 3DS | Opens on the device's main screen since it draws both screens itself. 3DS games need PokeDaisy 1.7 or newer and a decrypted `.3ds` or `.cci`. Start one 3DS game from PokeDaisy's own library first, so it downloads its 3DS part. 3DS saves sync |
 | Peanuts Native (experimental) | Nintendo Switch | Plays the builds (`.nup` files) Peanuts Native makes of your Switch games. Argosy finds them in the Switch ROM folder, or in the folder set by **Peanuts Build Folder** in the Switch platform's settings. A game with a build counts as installed while Peanuts Native is its emulator, and deleting the game's download keeps the build. Saves sync. See [Peanuts Native and Banana Native](#peanuts-native-and-banana-native) |
+| Joey64 | Nintendo 64 | New in v3.5.0. Saves sync, and carry over to and from RetroArch and the built-in Mupen64Plus-Next |
+| azahar-rf | Nintendo 3DS | New in v3.5.0. An Azahar build; launches and syncs saves the same way as Azahar |
 | ARMSX1 | PlayStation | Saves sync from v3.4.0, from its shared PSX Lab memory cards (see [Save Sync](Save-Sync#shared-memory-cards)) |
 | RetroArch newer cores (experimental) | PS2, PS3, PS Vita, Wii U, Xbox 360 and more | New in v3.4.0. RetroArch offers LRPS2, Play! and ARMSX2 (PS2), RPCS3 (PS3), Vita3K (PS Vita), Cemu (Wii U) and Xenia Edge (Xbox 360), plus Panda3DS and Citra 2018 (3DS), MesenCE, SkyEmu, NooDS, Emir, Geolith, Geargrafx and Gearlynx on their platforms. Your RetroArch build has to include the core. Saves for most of them don't sync yet (see [Save Sync](Save-Sync#which-emulators-sync)) |
 | Vita3K+ | PS Vita | New in v2.25.0. Launch has not been confirmed on real hardware yet |
