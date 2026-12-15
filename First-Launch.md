@@ -12,11 +12,11 @@ Argosy's first-run wizard walks you through everything it needs to get from a fr
 6. **Metadata providers** (optional). IGDB credentials and a RetroAchievements Web API key. See [RomM-less Mode](RomM-less-Mode#metadata-providers).
 7. **Platforms** (only with more than 10 platforms, or when built-in emulators are missing). Pick which platforms to sync. **Download built-in emulators** fetches the [Built-in Emulator](Built-in-Emulation) cores your platforms need up front.
 8. **Home app** and **Screens** (dual-screen devices only). Make Argosy the home app so both screens work together, then pick the screen for menus.
-9. **Is this your controller?** Pick the Xbox or Nintendo layout. With a controller connected, **Check your buttons** tests each button and offers Swap A/B, Swap X/Y and Swap Start/Select.
+9. **Is this your controller?** Pick the Xbox or Nintendo layout. With a controller connected, **Check your buttons** tests each button and offers Swap A/B, Swap X/Y and Swap Start/Select. **Your controls** then shows what each button does; the same page is in **Settings > Navigation > Controls**.
 10. **Theme**, **Home layout** and **Library** (optional). Pick how Argosy looks. **Skip customization** jumps to the end.
 11. **You're set.** A summary of your library, game folder, save sync and emulator downloads, with an offer to make Argosy your home app if it isn't already.
 
-After setup, **Building your Library** shows the first sync platform by platform. Choose **Browse while it finishes** to start using Argosy before it's done.
+After setup, **Building your Library** shows the first sync platform by platform. Choose **Browse while it finishes** to start using Argosy before it's done. Home then shows the **Unified Controls** tour once; see [Navigation](Navigation#controller-basics).
 
 ## Without a RomM server
 

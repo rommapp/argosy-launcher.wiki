@@ -71,7 +71,7 @@ Music from the Music page keeps playing when you start a game in the built-in em
 - **Flashback** brings back what you played on this date and in this month in earlier years.
 - **With your games** groups what you listened to by game, platform, genre and series.
 
-**Music for this game** in a game's More Options menu plays music picked from your listening history for that game. It appears once there is something to pick.
+**Music for this game** in a game's **Options** menu plays music picked from your listening history for that game. It appears once there is something to pick.
 
 ## On two screens
 

@@ -27,7 +27,7 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 
 ## Swapping screens and moving the controller
 
-- **Swap Screens** on the app bar, or holding **Select** on most screens, trades the control and presentation roles. A short press of Select keeps the screen's own action, such as opening the Library quick menu. **Settings > Navigation > Screen Swap** switches this around so a press swaps. While a game is running, Select keeps each screen's own action.
+- **Swap Screens** on the app bar, or holding **Select** on most screens, trades the control and presentation roles. A short press of Select keeps the screen's own action, such as opening a game's **Options**. **Settings > Navigation > Screen Swap** switches this around so a press swaps. While a game is running, Select keeps each screen's own action.
 - On the AYN Thor, swapping screens while a built-in game runs carries the game to the other screen without restarting it. A DS or 3DS game swapped to the Thor's lower screen shows both of its screens there.
 - The **monitor button** on the app bar sends controller input to any screen. Screen numbers appear on the screens themselves so you can tell them apart.
 

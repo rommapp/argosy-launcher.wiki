@@ -10,11 +10,9 @@ Argosy is built for handhelds, so most of the default styling is already tuned f
 - **Dark**
 - **System**: follows your Android theme.
 
-## Accent and secondary color
+## Accent color
 
-**Settings > Theme > Accent Color** and **Secondary Color** each expose a hue slider (0–360°). Tap to reset to the default accent. The app's highlight, focus, and button colors follow these values live, lifted where needed so they stay readable in both light and dark themes.
-
-**Settings > Theme > Accent Color Footer** tints the footer hint bar with your accent color.
+**Settings > Theme > Accent Color** exposes a hue slider (0-360 degrees). Tap to reset to the default accent. The app's highlight, focus, and button colors follow this value live, lifted where needed so it stays readable in both light and dark themes.
 
 ## Fonts, surfaces, and backdrops
 
@@ -37,18 +35,28 @@ The pack applies wherever Argosy shows an app icon: the Apps screen, the home sc
 
 - **Language**: English, French, Spanish, German, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Russian and Hindi. See [Languages](#languages) below.
 - **Reduced motion** cuts animations, video previews and looping effects, for smoother performance on slower devices.
-- **UI Scale**: 50% to 150% in 5% increments. Useful on very small or very large screens.
-- **Compact Footer**: a thinner control guide bar, for when you want the hints without the height.
+- **UI Scale**: **Compact**, **Default**, **Large** or **Extra Large**. Default is the size worked out for the screen. Useful on very small or very large screens.
+- **File Picker**: which browser opens when you choose a file or folder, **Argosy**'s own or the **System** one.
 - **Hide System Navigation Bar** and **Hide System Status Bar**: on by default. Turn either off to keep Android's navigation buttons or status bar visible in the launcher; games and video playback still hide both.
 - **Controller Grip**: shifts the interface up out of the area a clamp-on controller covers in portrait.
 - **Screen orientation** keeps Argosy and built-in games in **Landscape** or **Portrait**, whatever the device's rotation lock says. **Auto** follows the device. The same setting is on the quick settings panel.
 - **Status Bar**: show or hide the **Clock**, **Battery** and **Network** indicators. **Compact Status Bar** keeps only the icons and the clock, dropping the song title and the battery percentage.
 - **Presentation**: how the other screen shows the focused game on a multi-screen setup. See [Multi-Screen](Dual-Screen#the-presentation-screen).
 - **Lock Screen Art**: while Argosy is your home app, the lock screen shows your library, or the game you left running, through Argosy's animated lock screen. It replaces your lock screen wallpaper for good. See [Animated lock screen](#animated-lock-screen) below.
+- **Lock Screen Style**: how the lock screen shows your library. Appears once Argosy draws the lock screen.
+- **Overlay**: **Game overlay** and **Customize overlay**. See [Game overlay](#game-overlay) below.
 
 ### Animated lock screen
 
-With **Lock Screen Art** on and Argosy set as your home app, Argosy offers an animated wallpaper: rows of your box art scrolling across the lock screen, or the game you left running. At startup Argosy opens Android's wallpaper picker on **Argosy Library**; apply it there. If you skipped it, the **Animated Lock Screen** card in **Settings > Permissions** opens the same picker. Until it is applied, Argosy leaves your lock screen as it is. The animated lock screen also keeps your system theme colors steady, so they no longer change with every game you launch.
+With **Lock Screen Art** on and Argosy set as your home app, Argosy offers an animated wallpaper of your box art, or the game you left running. **Lock Screen Style** picks the look:
+
+| Style | What it shows |
+|-------|---------------|
+| **Still Mosaic** | Covers stay in place. Lowest battery use |
+| **Moving Mosaic** | Covers slide by. The default |
+| **Game Hall** | Covers pass on both sides of a hallway. Highest battery use |
+
+While a game is running, the lock screen shows that game instead: how long you have played this session, a fact such as **First time playing** or **Your longest session yet**, and the achievements you have earned over a progress bar, with a badge for any earned this session. Steam games show their Steam achievements here too. At startup Argosy opens Android's wallpaper picker on **Argosy Library**; apply it there. If you skipped it, the **Animated Lock Screen** card in **Settings > Permissions** opens the same picker. Until it is applied, Argosy leaves your lock screen as it is. The animated lock screen also keeps your system theme colors steady, so they no longer change with every game you launch.
 
 Opening Controller Grip gives it three settings:
 
@@ -60,6 +68,19 @@ Opening Controller Grip gives it three settings:
 
 Controller Grip only applies in portrait, and only on the device's own screen; a connected display or the dual-screen companion is never shifted.
 
+### Game overlay
+
+**Game overlay** draws a small readout over every game, in the built-in emulator and in other emulators alike. Turn it on in **Settings > Interface > Overlay**, or from the quick panel's **Performance** page during a game. Over other emulators it needs the **Display over other apps** permission.
+
+**Customize overlay** opens a picture of the screen where you lay it out:
+
+- **Applies to**: **All games**, or **This game** for a layout of its own. **Clear per-game layout** returns a game to the shared one.
+- **Look**: **Detail** (**Compact**, or **Expanded** with CPU, GPU and frame meters), **Style** (**Pill** or **Chips**) and **Drag to move**, which lets you move it by touch.
+- **Position**: where the **Stats** and **Performance** groups sit, in a corner or against a side of the screen.
+- **Readouts**: **Battery**, **Clock**, **Session time**, **Last save**, **FPS**, **CPU and GPU** and **Frame pacing**. Readouts that need root say so.
+
+The in-game menu keeps clear of the overlay while it is on screen.
+
 ## Performance Profiles (experimental)
 
 On supported rooted Snapdragon handhelds, **Settings > Performance Profiles** caps the CPU and GPU clocks while a game runs. The row is hidden on devices Argosy can't tune.
@@ -68,6 +89,9 @@ On supported rooted Snapdragon handhelds, **Settings > Performance Profiles** ca
 - A profile holds a top speed for each CPU group and for the GPU. **New Profile** starts from the limits the device holds now. **Stock** leaves every limit at its top.
 - **Default Profile** applies to any game with nothing more specific.
 - In a game, the quick panel's **Performance** page edits the limits live. Save them as a profile and choose who uses it: this game, its core, its emulator or its platform. Argosy checks those in that order and falls back to the default.
+- The **Performance Profiles** page lists every platform with the profile it uses.
+- A platform's settings page has a **Performance Profile** row. It shows **Uses default** until you pick one, and offers **Stock** and **No change** too.
+- A game's **Per-Game Settings** has a **Performance Profile** row that names the profile the game gets now and where it comes from, for example "from Platform". Pick **Inherit** to go back to that.
 - **Auto** (new in v3.5.0) picks a target frame rate and finds the lowest clocks that hold it, learning each game's needs as you play. Above the target choices it shows the rate the game is running at now. Targets stop at the game's own frame rate, or 120 with black frame insertion on, and Auto holds still while a menu pauses the game.
 - Games on the built-in emulator get the same **Performance** page from v3.5.0.
 
@@ -77,11 +101,13 @@ Argosy puts the device back the way it was when the game ends.
 
 **Settings > Interface > Library**:
 
-- **Layout**: Grid or List. List shows one row per game with its cover on the right, play time against HowLongToBeat, achievements, friends playing, save and download state, and a footer with platform, year, genre and ratings. Collections use the same rows.
-- **List Style**: Relaxed or Compact, for the List layout. Compact packs the rows tighter and draws a row's background only while it is focused.
-- **Grid Density**: Compact / Normal / Spacious. Controls how tight game tiles and list rows pack together.
+- **Layout**: Grid or List. List shows one row per game with its cover, play time, achievements, and save and download state.
+- **Grid Density**: Large / Medium / Small. How large covers are, which sets how many fit a row.
 - **Box Art**: 2D Cover / 3D Box. With 3D Box, games that have 3D box art show as a box in the grid. Grid layout only, and only shown once a game in your library has 3D box art. See [Home Screen Layouts](Home-Screen-Layouts#box-art) for where the box comes from.
-- **Default Region** and **Default Players**: the filters the Library opens with.
+- **Default Sort**, **Installed First** and **Favorites First**: how the Library is ordered when it opens.
+- **Default Platform**, **Default Filter**, **Default Region** and **Default Players**: the filters the Library opens with.
+
+**Library Settings**, opened from the **View** button at the top of the Library, changes the layout and density on the spot, and its **Buttons** row sets what the gamepad buttons do in the Library.
 
 ## Box Art styling
 
@@ -109,17 +135,18 @@ A few things stay in English on purpose. Core options for the built-in emulator 
 
 **Settings > Interface > Home Screen** is split into Layout, Content, and Background.
 
-**Layout** picks between the carousel, the auto grid, the custom grid and columns, and exposes the options belonging to whichever one is selected. See [Home Screen Layouts](Home-Screen-Layouts).
+**Layout** picks between the carousel, games, the custom grid and columns, and exposes the options belonging to whichever one is selected. See [Home Screen Layouts](Home-Screen-Layouts).
 
 Each custom grid page sets its own backdrop, which can be a picture, a GIF or a video file on the device. See [Page backdrop and music](Home-Screen-Layouts#page-backdrop-and-music).
 
 **Content**:
 
 - **Installed Games Only**: hide games you don't have downloaded, so the home screen reflects what you can actually play right now. Hidden under the custom grid, where you place every tile yourself.
-- **New Games in Recent**: how many unplayed games added in the last day show in the recent section. Carousel and auto grid only.
+- **New Games in Recent**: how many unplayed games added in the last day show in the recent section. Carousel and games only.
 - **NEW Badge**: where the NEW badge sits on home cards (Right / Left), or Hidden. Carousel only.
+- **Picks**: a row of games picked from your library. Carousel and games only; the columns layout has its own **Picks Column** switch.
 
-**Background** only appears under the carousel layout; the other layouts fill the screen, leaving nothing behind them to tune. **Video Wallpaper** appears under the carousel and columns layouts.
+**Background** only appears under the carousel and games layouts; the other layouts fill the screen, leaving nothing behind them to tune. **Video Wallpaper** appears under the carousel and columns layouts.
 
 - **Background**: cycles between Game Art and the backdrop Pattern. Only shown while the Theme backdrop is on; with it off the art layer always draws.
 - **Game Artwork**: use the focused game's cover as the background.
@@ -186,12 +213,13 @@ If your device doesn't have LEDs, this section is hidden.
 The **Controller** group in **Settings > Navigation** has:
 
 - **Controller Layout**: Auto, Xbox or Nintendo. The row shows what Argosy detected, for example **Detected: Nintendo**.
-- **Swap A/B**: swaps the confirm and cancel buttons both functionally and visually. The footer hints update to match, so prompts show the right icon for your physical layout.
+- **Button Icons**: **Position**, **Letters** or **Shapes**. See [Button icons and layout](Navigation#button-icons-and-layout).
+- **Swap A/B**: swaps the confirm and cancel buttons both functionally and visually. The button hints update to match, so prompts show the right icon for your physical layout.
 - **Swap X/Y**
 - **Swap Start/Select**
-- **Forget This Controller**: returns the controller to the default layout and button swaps. Shown once the controller has saved settings.
+- **Forget This Controller**: returns the controller to the default layout, button swaps and icons. Shown once the controller has saved settings.
 
-Argosy saves the layout and swaps per controller, and applies them to the controller you used last. Another controller of the same model picks up the same settings.
+Argosy saves the layout, icons and swaps per controller, and applies them to the controller you used last. Another controller of the same model picks up the same settings.
 
 Useful on devices whose physical buttons use the opposite convention from Android defaults.
 
@@ -200,6 +228,6 @@ Useful on devices whose physical buttons use the opposite convention from Androi
 The **Global Hotkeys** group in **Settings > Navigation** covers buttons that work outside Argosy:
 
 - **Accessibility Service**: the combos reach other apps through Argosy's accessibility service. The row shows **Needs accessibility** until you turn it on.
-- **Hold Home for game switcher**: hold the device's Home button in a game Argosy launched to open [Resume](Navigation#resume). Turn it off to leave Home to the device. Needs root.
-- **Quick Panel in Other Emulators**: hold Back in an emulator Argosy launched to open the quick panel. See [Navigation](Navigation#getting-around).
+- **Hold Home for Game Switcher**: hold the device's Home button in a game Argosy launched to open [Resume](Navigation#resume). Turn it off to leave Home to the device. Needs root.
+- **Quick Panel in Other Emulators**: hold Back in an emulator Argosy launched to open the quick panel. Needs the accessibility service. See [Navigation](Navigation#getting-around).
 - **Home and Back Combos**: controller combos that work as Home and Back while another app is open. **Home**: hold the combo for 2 seconds; tapping the guide button also goes Home. **Back**: hold the first buttons, then press the last. In a game, holding the Back combo for 3 seconds opens the quick panel instead.

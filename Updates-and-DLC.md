@@ -8,7 +8,7 @@ When you download a game that has more than one file on the server -- updates, D
 
 ## Managing files later
 
-For a downloaded game, open **Files** in the More Options menu (Select). The same picker opens in manage mode: files already on disk are checked, the base game is locked, and you adjust from there.
+For a downloaded game, open **Files** in the game's **Options** menu (Select). The same picker opens in manage mode: files already on disk are checked, the base game is locked, and you adjust from there.
 
 - **Check** a missing file to queue its download.
 - **Uncheck** a downloaded file to delete it from disk.

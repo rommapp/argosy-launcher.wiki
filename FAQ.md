@@ -4,11 +4,13 @@
 
 **Q: Touch requires double-tap to select games in Library**
 
-This is expected. In Library, the first tap highlights the game; the second opens Game Details. This mirrors the gamepad behavior where you navigate to a game, then press A to open it.
-
-Home works differently - it is built for getting into a game quickly, so confirming acts on what you have focused rather than opening Game Details first.
+This is expected. The first tap highlights the game; the second does what A does, which is **Play** unless you changed it in [Gamepad Buttons](Navigation#gamepad-buttons). A long press opens the game's **Options**. This mirrors the gamepad behavior where you navigate to a game, then press A.
 
 Argosy is designed gamepad-first for handheld devices. Touch works but isn't the primary interaction model.
+
+**Q: A launches games now. How do I open Game Details?**
+
+Press Y, or hold A. To make A open Game Details again, set **A** to **Details** in **Settings > Navigation > Gamepad Buttons**, for every screen or just one.
 
 **Q: I can't tell where the cursor is on the Game Details screen**
 
@@ -16,7 +18,7 @@ Game Details uses section-based navigation rather than a traditional cursor. The
 - Up/Down moves between sections
 - Left/Right moves within the current section
 
-The focus indicator isn't always obvious. Watch the footer hints - they show what actions are available for your current position. This is a known UX gap we're working on.
+The focus indicator isn't always obvious. **Settings > Navigation > Controls** lists what every button does.
 
 ## Downloads & Library
 
@@ -95,7 +97,7 @@ Vita3K requires games to be installed within it first. Argosy passes the game's 
 
 Switch emulators require encryption keys (`prod.keys`) and firmware dumped from your own Switch console. Argosy does not provide them.
 
-**Fix for Eden and Eden Duo:** upload `prod.keys` and the firmware `.zip` to RomM under the Switch platform, download them in Settings > BIOS Files, then press **Distribute**. See [BIOS](BIOS#switch-eden).
+**Fix for Eden and Eden Duo:** upload `prod.keys` and the firmware (a `.zip` or the loose `.nca` files) to RomM under the Switch platform, download them in Settings > BIOS Files, then press **Distribute**. See [BIOS](BIOS#switch-eden).
 
 **Fix for other Switch emulators, including Eden NX2:** place the keys in the emulator's keys directory. Each emulator has a different location - check that emulator's documentation.
 

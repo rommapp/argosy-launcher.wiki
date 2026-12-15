@@ -40,7 +40,7 @@ This means the common "just press A, play the thing I played yesterday" flow kee
 The variant picker opens when:
 
 - You launch from **Game Details** or **Library** and the game has more than one file available.
-- You pick **Select Variant** from the game's context menu (Select > More Options).
+- You pick **Select Variant** from the game's **Options** menu (Select).
 
 It does **not** open from the **Home** screen launch-to-play shortcut. Home always uses the resolved variant (pinned → last played → primary) so you can keep launching fast.
 

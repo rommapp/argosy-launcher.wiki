@@ -66,6 +66,10 @@ GameNative and DroidDeck are listed in **Settings > Managed Installers**, so you
 
 Each Steam game launches with **Auto** unless you choose otherwise. Auto uses the first installed launcher in this order: GameHub, then GameNative, then DroidDeck. To pin a game to one launcher, open the game's details menu and choose **Change Launcher**. A launcher you pin stays in place until you change it.
 
+## Steam achievements
+
+A Steam game's detail page lists its Steam achievements, each with the share of players who have it. They also show on Home, in recaps, and on the [lock screen](Customization#animated-lock-screen) while the game is running.
+
 ## Deleting
 
 **Delete** on a Steam game's detail page clears it from the installed list. The game stays in your Steam library. Files a launcher installed stay where they are; uninstall the game in that launcher to free the space. Games Argosy downloaded itself in earlier versions have their files removed.
@@ -78,7 +82,7 @@ Backups need a RomM account and a Steam sign-in in Argosy. Argosy adds a Steam g
 
 Argosy checks Steam Cloud 15 seconds after you launch a game and again when the session ends. It keeps a backup only when Steam Cloud changed since the last one. Neither check delays the launch.
 
-Open a game's details, then **More Options > Steam Cloud Backups** to see the backups on this device, delete one, or choose **Back Up Now**. If a backup reaches this device but the RomM upload fails, it stays on the device and the list says so.
+Open a game's details, then **Options > Steam Cloud Backups** to see the backups on this device, delete one, or choose **Back Up Now**. If a backup reaches this device but the RomM upload fails, it stays on the device and the list says so.
 
 Argosy only reads Steam Cloud. It never uploads anything to Steam, and GameNative, DroidDeck and GameHub still manage the save files themselves.
 

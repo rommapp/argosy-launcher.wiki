@@ -25,6 +25,10 @@ Sync quality depends on the emulator:
 - **PPSSPP** (standalone and Gold) syncs from the memory stick it is actually running from. Argosy recognises that stick by the settings file PPSSPP keeps on it, so an old `PSP` folder left elsewhere on the device is ignored, and if PPSSPP's storage moves to another of its usual locations Argosy follows it. A **Save Path** you set yourself in Argosy takes priority.
 - **ARMSX1** syncs PlayStation saves from its two shared PSX Lab memory cards, one game at a time; see [Shared memory cards](#shared-memory-cards).
 - **ARMSX3** syncs PS3 saves from its save data folder.
+- **ScummVM** games on the built-in emulator and RetroArch sync every save slot of a game together, as one save.
+- **SUPER ZSNES** syncs SNES saves once the game's folder has been picked inside the emulator; see [Playing Games](Playing-Games#in-game-external-emulators).
+- **Azahar** syncs saves for `.bcci`, `.bcxi` and `.bcia` games too.
+- **Peanuts Native** syncs from a **Saves** folder you picked, and for games kept only as a `.nup`.
 - **Other external emulators**: sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Save folder access blocked" for those, and you'll need to configure a save path the emulator can write to.
 - **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. See [Emulator Compatibility](Emulator-Compatibility#launching-a-game-with-any-app).
 
@@ -103,6 +107,15 @@ If Argosy can't move the save, it tells you with a notice titled "Couldn't move 
 
 If you're offline, changes queue locally and upload when the connection returns.
 
+A few things worth knowing:
+
+- An empty save file counts as no save, so it never replaces a real one.
+- Argosy waits for the emulator to finish writing before it collects a save at session end, and saves made while you play upload after the session ends.
+- The end of a session never writes the server's save over yours.
+- A save the server refuses as too large waits until it changes, with one notice.
+- Save states sync for games that have no save of their own.
+- A save is matched to its game by the ROM's name, never to a game with a similar title.
+
 ## Save slots
 
 A game can carry more than one save. **Save As** in the save manager names a new slot and switches to it, and the slot list lets you move between them.
@@ -134,7 +147,9 @@ When the server supports it (RomM 4.9 and newer), Argosy uses the server's per-d
 
 When a conflict prompt does appear, you pick the winning save directly from the list of candidates rather than a blind keep/overwrite choice.
 
-The **Save Sync** screen shows one card per game with every save slot for that game on it. Conflicts stay in their own list at the top until you resolve them.
+The **Save Sync** screen lists your games with their sync state, and saves not yet sent read **Not uploaded yet**. Your devices sit under the title, and **Scan RomM** looks for saves this device has not seen. Conflicts stay in their own group at the top until you resolve them.
+
+Press A on a game to open its save detail: beside the list on a wide screen, or as a panel on a 4:3 one. It shows one playthrough's save history at a time as a timeline, with a mark for each save's sync state. A game with more than one playthrough has a **Playthrough** choice to switch between them. A again opens the game.
 
 ### RetroAchievements hardcore conflict
 

@@ -3,7 +3,7 @@
 ## Starting a game
 
 **From Home:**
-Home is built for getting into a game quickly, so pressing A acts on what you have focused instead of opening Game Details first. It surfaces games you're likely to want:
+Home is built for getting into a game quickly, and surfaces games you're likely to want:
 
 - Recently played
 - Favorites
@@ -14,11 +14,13 @@ Depending on your [home layout](Home-Screen-Layouts) the focused thing may not b
 
 Launching a game from Home uses the resolved [variant](Variants) without prompting, so the most recent thing you played picks up where you left off.
 
-**From Library:**
-Press A to open Game Details. Library is for exploring and managing your full collection. From Game Details, press A to launch.
+**From Library or Collections:**
+Press A to play the focused game, Y or hold A to open Game Details, and Select for its **Options**. Library is for exploring and managing your full collection. These are the defaults; [Gamepad Buttons](Navigation#gamepad-buttons) changes what each button does, everywhere or per screen.
 
 **From Game Details:**
-Press Start to open the context menu for additional options: manage saves, select variant, file management, netplay, etc. The left-hand menu also has a **Per-Game Settings** entry for emulator, core, and path overrides (see below).
+Press A on **Play** to launch. Press Select, or hold A, to open **Options** for everything else: manage saves, select variant, file management, netplay, etc. The left-hand menu also has **Options**, and a **Per-Game Settings** entry for emulator, core, and path overrides (see below).
+
+Game Details shows a game's 3D box, or its whole cover uncropped when it has none, and all three HowLongToBeat times. Steam games list their Steam achievements here, and Home shows them too.
 
 Game Details also shows **Related Games**: titles from the same series and franchise, plus similar games by genre and era (re-sync your library to populate it).
 
@@ -38,6 +40,7 @@ Argosy picks an emulator based on your platform settings. To override it for a s
 - **Save Path**: where this game's save files live (file-based emulators only). For a game on the built-in emulator it shows the folder the launch actually saves into.
 - **Display Target**: which screen the game launches on (devices with more than one screen).
 - **File Extension**: preferred file type when a game has multiple formats.
+- **Performance Profile**: the CPU and GPU limits this game runs with, on devices that support [Performance Profiles](Customization#performance-profiles-experimental).
 - A shortcut to the platform's full settings page.
 
 Each row shows the platform-inherited default live, so you can see what the game would use before overriding anything. Overridden rows are marked and can be reset to inherit again. Changing the game's emulator resets its core to that emulator's default and clears its save location, since neither carries across emulators; the file extension, display target, and controller type overrides carry over.
@@ -84,11 +87,15 @@ Press Home to go back to Argosy. **Return to Argosy?** asks first; turn this off
 
 ## In-game (external emulators)
 
-Argosy launches the game, but the emulator handles controls and menus from there.
+Argosy launches the game, but the emulator handles controls and menus from there. Two things from Argosy still work over it: the [game overlay](Customization#game-overlay), and the quick panel when you hold the system Back key, once **Quick Panel in Other Emulators** is on (see [Navigation](Navigation#getting-around)).
+
+**SUPER ZSNES** (SNES) opens games, and writes their saves, only inside a folder it was given. Until you pick the game's folder in it, launching shows **Set Up SUPER ZSNES for Save Sync** with the steps (in SUPER ZSNES, **Game > Load > Pick Folder**, then the folder Argosy names) and **Play Now** to start anyway. That game's saves sync once the folder is picked.
 
 ## Games left open
 
 By default a game stays open in the background when you go back to Argosy, and launching it again picks up where you left it. Built-in games stay open on any device; games in other emulators stay open only on rooted devices.
+
+When you leave a game in another emulator, Argosy keeps its play session going for five minutes. Go back to the game within that time and the same session carries on; after it, the session ends and its save syncs.
 
 **Settings > Platforms > Close Games When Returning to Argosy** closes the game once its save has synced instead. Progress you haven't saved in the game is lost when it closes.
 

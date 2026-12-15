@@ -82,11 +82,21 @@ Standalone PS2 emulators are different. NetherSX2 imports its BIOS through its o
 
 ## Switch (Eden)
 
-Switch games need your console's `prod.keys` and a firmware dump. Upload both to RomM under the Switch platform, the firmware as a `.zip`. They appear in Settings > BIOS Files and download like any other firmware.
+Switch games need your console's `prod.keys` and a firmware dump. Upload both to RomM under the Switch platform, the firmware as a `.zip` or as its loose `.nca` files. They appear in Settings > BIOS Files and download like any other firmware. With no firmware `.zip` downloaded, Argosy installs the loose `.nca` files once every one your server lists is on the device.
 
 **Distribute** installs them into Eden: the keys go into Eden's `keys` folder and the firmware is unpacked into its system storage. If Eden is not installed, they go to Eden Duo instead. Argosy checks the keys against the firmware first; when they don't match, it shows "Keys don't match this firmware" and installs nothing.
 
 Eden NX2 and the other Switch emulators are not covered. Install keys and firmware from inside those emulators.
+
+## Neo Geo CD
+
+The built-in NeoCD core needs the Neo Geo CD BIOS. Upload it to RomM under the Neo Geo CD platform and download it from **Settings > BIOS Files**. Argosy places each file in the `neocd` folder of the built-in system directory, where NeoCD looks for it. NeoCD accepts `neocd_f.rom`, `neocd_sf.rom`, `front-sp1.bin`, `neocd_t.rom`, `neocd_st.rom`, `top-sp1.bin`, `neocd_z.rom`, `neocd_sz.rom`, `neocd.bin`, `ng-lo.rom`, `000-lo.lo` and `uni-bioscd.rom`.
+
+With none of them on the device, Neo Geo CD games start in FBNeo instead.
+
+## NAOMI, NAOMI 2 and Atomiswave
+
+These arcade boards run on Flycast. Their BIOS romsets (`naomi.zip`, `naomi2.zip`, `awbios.zip` and the game-specific ones such as `hod2bios.zip`, `f355bios.zip`, `f355dlx.zip` and `airlbios.zip`) go in the `dc` folder, and Argosy puts them there for the built-in core and for RetroArch.
 
 ## Where BIOS is stored
 

@@ -21,7 +21,7 @@ Cores are not bundled with the APK. Argosy downloads the appropriate core from t
 
     https://buildbot.libretro.com/nightly/android/latest/<abi>/
 
-armGBA (Game Boy, Game Boy Color, GBA) is the exception. Libretro does not build it, so Argosy downloads it from its author's latest GitHub release.
+arqGBA (Game Boy, Game Boy Color, GBA), formerly armGBA, is the exception. Libretro does not build it, so Argosy downloads it from its author's latest GitHub release. Updates keep working after the rename.
 
 If you launch a game for a platform that has no core installed yet, Argosy downloads the default core for that platform automatically before the game starts. You can also opt into bulk core downloads during first-run setup, or fetch cores ahead of time from **Settings > Built-in Emulator > Manage Cores**.
 
@@ -82,7 +82,9 @@ To switch cores:
 
 If you switch to a core that isn't installed yet, Argosy downloads it on the next launch.
 
-Game Boy, Game Boy Color and GBA can also use armGBA, and ScummVM games run on the built-in ScummVM core.
+Game Boy, Game Boy Color and GBA can also use arqGBA, and ScummVM games run on the built-in ScummVM core.
+
+Neo Geo CD runs on NeoCD, new in v3.6.0, which keeps a save for each game. It needs the Neo Geo CD BIOS (see [BIOS](BIOS#neo-geo-cd)). Without it, Neo Geo CD games start in FBNeo instead. As with PlayStation, this only happens while you have left the core on its default.
 
 Some systems have no alternative in the built-in emulator (e.g. GameCube uses Dolphin, PSP uses PPSSPP). In those cases the platform setting only exposes the one option.
 

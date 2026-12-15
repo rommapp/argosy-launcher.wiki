@@ -1,15 +1,17 @@
 # Home Screen Layouts
 
-Argosy has four home layouts -- **Carousel**, **Auto Grid**, **Custom Grid** and **Columns** -- and each one has its own options. A new install starts on **Columns**.
+Argosy has four home layouts -- **Carousel**, **Games**, **Custom Grid** and **Columns** -- and each one has its own options. A new install starts on **Columns**.
 
 ## Choosing a layout
 
-**Settings > Interface > Home Screen > Layout** opens with a live preview of the current layout, and below it a row of four tiles: **Carousel**, **Auto Grid**, **Custom Grid**, **Columns**. Move to the row and press Left/Right (or tap a tile) to switch; the preview updates as you go.
+**Settings > Interface > Home Screen > Layout** opens with a live preview of the current layout, and below it a row of four choices: **Carousel**, **Games**, **Custom Grid**, **Columns**. Move to the row and press Left/Right (or tap one) to switch; the preview updates as you go.
+
+On Home itself, **Home Settings** at the bottom of a game's **Options** menu opens the current layout's choices without leaving Home. A button set to **View Settings** in [Gamepad Buttons](Navigation#gamepad-buttons) opens them too, and their **Buttons** row sets what the gamepad buttons do on Home.
 
 Two things worth knowing before you start:
 
 - There is one layout setting, not one per screen. On a multi-screen setup, Home follows whichever layout you pick on whichever screen holds the controls. See [Multi-Screen](Dual-Screen).
-- Each layout keeps its own options. Switching to Auto Grid and back to Carousel does not discard how you had the carousel set up.
+- Each layout keeps its own options. Switching to Games and back to Carousel does not discard how you had the carousel set up.
 
 The rows underneath the selector change with the layout, so you only ever see the options that apply to the one you're using.
 
@@ -21,31 +23,30 @@ How covers are drawn, their shape, border and effects, is set in **Settings > In
 
 ## Carousel
 
-The original home screen: one rail of covers per section, with the focused game enlarged.
+One row of covers per section, with the focused game enlarged.
 
 | Option | Values | What it does |
 |--------|--------|--------------|
-| **Row Position** | Top / Center / Bottom | Where the rail sits vertically |
-| **Focus Anchor** | Leading / Center | Whether the focused cover sits at the start of the rail or in the middle of the screen |
-| **Resting Size** | 50%-100%, in 10% steps | How large unfocused covers are next to the focused one. The focused cover always fills the rail's height, so this is the only size knob |
-| **Push Neighbours** | On / Off | Whether the covers beside the focused one are pushed aside by it |
+| **Game Info** | Ratings / Ratings and Play | What shows beside the covers: the ratings and achievements, or those plus time played and when you last played |
 | **Platform Badge** | On / Off | Show the platform badge on covers |
-| **Reverse Order** | On / Off | Reverse the reading order of the rail |
+| **Games per Row** | 5 / 10 / 20 / 30 / 40 / All | How many games each row holds. 20 by default |
 
-Left/Right moves between games, Up/Down between platforms and sections.
+Left/Right moves between games, Up/Down between platforms and sections. **LT/RT** also step between rows, or **LB/RB** with **Quick Navigation** off.
 
-## Auto Grid
+## Games
 
-A grid that fills itself from your library, one home section at a time. Nothing to arrange.
+The games of one home section at a time, drawn the way the Library draws them. Nothing to arrange.
 
 | Option | Values | What it does |
 |--------|--------|--------------|
-| **Scroll Direction** | Vertical / Horizontal | Which way the grid scrolls |
-| **Columns** / **Rows** | 2-8 | How many lanes run across the axis you are *not* scrolling along. The row is labeled **Columns** when scrolling vertically and **Rows** when scrolling horizontally |
-| **Show Titles** | On / Off | Show the focused game's title above the grid |
-| **Show Every Game** | On / Off | Scroll a platform's whole library instead of stopping at View All |
+| **Layout** | Grid / List | Covers in a grid, or one row per game |
+| **Density** | Large / Medium / Small | How large covers are, which sets how many fit a row. Grid only |
+| **Scroll Direction** | Vertical / Horizontal | Which way the grid scrolls. Grid only |
+| **Show** | 5 / 10 / 20 / 30 / 40 / All | How many games a section shows. 20 by default |
+| **Titles Under Covers** | On / Off | Show each game's name under its cover. Grid only |
+| **Details Pane** | On / Off | Show the focused game's details beside the games |
 
-The D-pad moves within the section. The **shoulder buttons** switch sections, and so does pressing past the last lane on either side.
+The D-pad moves within the section. **LT/RT** switch sections (the shoulder buttons with **Quick Navigation** off).
 
 ## Custom Grid
 
@@ -55,7 +56,8 @@ A grid you arrange yourself, in pages of cells. A cell can hold a game, a collec
 
 Open edit mode any of three ways:
 
-- Hold **A** on a tile or an empty cell. With more than one screen attached, holding A on a game or app tile first offers the screens to play it on, with **Edit Home** below them.
+- Hold **A** on an empty cell or a tile that isn't a game. On a game tile, holding A does what [Gamepad Buttons](Navigation#gamepad-buttons) sets for it.
+- **Edit Home** in a game tile's **Options** menu.
 - **Edit Home** in the side menu.
 - **Settings > Interface > Home Screen > Edit Home**.
 
@@ -176,7 +178,7 @@ With **Look** set to **Stack**, a collection or Library link tile shows its game
 
 ### Pages
 
-Dots below the grid show how many pages there are and which one you're on. The **shoulder buttons** turn pages, as does running the cursor off the left or right edge. Swipe left or right by touch.
+Dots below the grid show how many pages there are and which one you're on. **LT/RT** turn pages (the shoulder buttons with **Quick Navigation** off), as does running the cursor off the left or right edge. Swipe left or right by touch.
 
 The last position in the set is an **Add a page** stub; confirming there moves you onto a new page. The page becomes real once something is placed on it, unless **Keep blank pages** is on. **Delete page** at the Page level of edit mode removes the page on screen. The last remaining page cannot be deleted.
 
@@ -214,10 +216,10 @@ A row of columns side by side, each one a theme of games. Each column heads its 
 
 | Option | Values | What it does |
 |--------|--------|--------------|
-| **Columns on Screen** | Auto / 3 / 5 / 7 | How many columns fit across the screen. Auto follows the screen's shape |
 | **Info Band** | On / Off | Title, facts and recent play of the focused game below the columns |
-| **Show Every Game** | On / Off | Each column holds all of its games instead of a short list |
+| **Games per Column** | 5 / 10 / 20 / 30 / 40 / All | How many games each column holds. 20 by default |
 | **Continue Column** | On / Off | Games you played most recently |
+| **Picks Column** | On / Off | Games picked from your library |
 | **Play It Again Column** | On / Off | Games you played this same week a year ago |
 | **Almost There Column** | On / Off | Games a few hours from their ending |
 | **Friends Playing Column** | On / Off | Games your friends are playing or played lately |
@@ -235,11 +237,12 @@ A row of columns side by side, each one a theme of games. Each column heads its 
 | Option | Layouts | What it does |
 |--------|---------|--------------|
 | **Installed Games Only** | All but Custom Grid | Only show downloaded games on home |
-| **New Games in Recent** | Carousel, Auto Grid | How many unplayed games added in the last day join the recent section: None, Up to 3, 5 or 10, or All |
+| **New Games in Recent** | Carousel, Games | How many unplayed games added in the last day join the recent section: None, Up to 3, 5 or 10, or All |
 | **NEW Badge** | Carousel | Where the NEW badge sits on home cards (Right / Left), or Hidden |
-| **Media Libraries** | Carousel, Auto Grid | A row for each library on your media server |
-| **Continue Watching** | Carousel, Auto Grid, Columns | Movies and episodes you are part way through |
-| **Next Up** | Carousel, Auto Grid, Columns | The next episode of each show you are watching |
+| **Picks** | Carousel, Games | A row of games picked from your library. Columns has its own **Picks Column** switch |
+| **Media Libraries** | Carousel, Games | A row for each library on your media server |
+| **Continue Watching** | Carousel, Games, Columns | Movies and episodes you are part way through |
+| **Next Up** | Carousel, Games, Columns | The next episode of each show you are watching |
 
 The media rows only show anything once a media server is connected. See [Media](Media).
 
@@ -247,7 +250,7 @@ The media rows only show anything once a media server is connected. See [Media](
 
 Not every row on the Home Screen settings page applies to every layout:
 
-- **Background** (game artwork, custom image, blur, saturation, opacity) only appears under **Carousel**. The grids and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from edit mode.
+- **Background** (game artwork, custom image, blur, saturation, opacity) only appears under **Carousel** and **Games**. Custom Grid and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from edit mode.
 - **Video Wallpaper** (playback delay, mute) appears under **Carousel** and **Columns**, and under any layout on a multi-screen setup with the second screen in use.
 - **Installed Games Only** is hidden under **Custom Grid**, because you place every tile yourself and the picker already lists installed games only.
 
