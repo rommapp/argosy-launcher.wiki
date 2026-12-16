@@ -70,7 +70,7 @@ Peanuts Native (Switch) and Banana Native (Switch 2) turn a game dump into a bui
 
 A game's emulator picker (**Per-Game Settings > Emulator** on its detail page) ends with **Other app...**. It lists every installed app, and the game launches with the one you pick. The rest of the platform keeps its emulator.
 
-Argosy does not know where an app picked this way keeps its saves, so those games don't sync saves. See [Save Sync](Save-Sync#which-emulators-sync).
+Argosy does not know where an app picked this way keeps its saves, so those games don't sync saves. To have Argosy launch it like a known emulator and sync its saves, check **Save as a custom emulator** before picking the app. See [Custom Emulators](Custom-Emulators).
 
 ## Emulator Options
 

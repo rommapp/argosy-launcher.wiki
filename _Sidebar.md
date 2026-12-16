@@ -43,6 +43,7 @@
 **Reference**
 - [Platform Limitations](Platform-Limitations)
 - [Emulator Compatibility](Emulator-Compatibility)
+- [Custom Emulators](Custom-Emulators)
 - [FAQ & Troubleshooting](FAQ)
 
 **Emulator Guides**

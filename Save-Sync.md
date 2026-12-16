@@ -30,7 +30,7 @@ Sync quality depends on the emulator:
 - **Azahar** syncs saves for `.bcci`, `.bcxi` and `.bcia` games too.
 - **Peanuts Native** syncs from a **Saves** folder you picked, and for games kept only as a `.nup`.
 - **Other external emulators**: sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Save folder access blocked" for those, and you'll need to configure a save path the emulator can write to.
-- **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. See [Emulator Compatibility](Emulator-Compatibility#launching-a-game-with-any-app).
+- **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. Saving the app as a custom emulator lets its saves sync; see [Custom Emulators](Custom-Emulators).
 
 ### PS2 folder memory cards
 
