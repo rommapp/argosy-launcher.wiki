@@ -230,4 +230,5 @@ The **Global Hotkeys** group in **Settings > Navigation** covers buttons that wo
 - **Accessibility Service**: the combos reach other apps through Argosy's accessibility service. The row shows **Needs accessibility** until you turn it on.
 - **Hold Home for Game Switcher**: hold the device's Home button in a game Argosy launched to open [Resume](Navigation#resume). Turn it off to leave Home to the device. Needs root.
 - **Quick Panel in Other Emulators**: hold Back in an emulator Argosy launched to open the quick panel. Needs the accessibility service. See [Navigation](Navigation#getting-around).
-- **Home and Back Combos**: controller combos that work as Home and Back while another app is open. **Home**: hold the combo for 2 seconds; tapping the guide button also goes Home. **Back**: hold the first buttons, then press the last. In a game, holding the Back combo for 3 seconds opens the quick panel instead.
+- **System Combos**: controller combos for Home, Back and screenshots. Home and Back work while another app is open. **Home**: hold the combo for 2 seconds; tapping the guide button also goes Home. **Back**: hold the first buttons, then press the last. In a game, holding the Back combo for 3 seconds opens the quick panel instead.
+- **Screenshot**: record any combo to take a screenshot over whatever app is in front. Unassigned until you record one.
