@@ -1,12 +1,12 @@
 # Virtual Controllers
 
-> **Experimental.** Virtual Controllers is new in v3.11.0. It needs a rooted device running 64-bit Android. Report anything that misbehaves at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
+> **Experimental.** Virtual Controllers is new in v3.11.0. It works on AYN, Retroid and AYANEO handhelds, and on any device rooted with Magisk, running 64-bit Android. Report anything that misbehaves at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
 Virtual Controllers lets you seat up to four controllers once in Argosy and play with them as players 1 to 4 in every supported emulator, with no controller setup inside each emulator. Argosy hands each real controller to games as one of four controllers named **Argosy P1** to **Argosy P4**, in the order you seated them and with your Argosy button mappings. If a seated controller disconnects during a game, the game pauses and the seat screen opens over it, so you can plug it back in or give the seat to someone else.
 
 ## Requirements
 
-- Root access.
+- An AYN, Retroid or AYANEO handheld, which Argosy can set up through the handheld's own system access, or any device rooted with Magisk.
 - A 64-bit Android system.
 
 On any other device the **Virtual Controllers** rows don't appear.
