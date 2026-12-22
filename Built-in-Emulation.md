@@ -9,7 +9,7 @@ Built-in emulation is separate from RetroArch. Settings, saves, and hotkeys for 
 - [Save States](Save-States) -- quick slot, numbered slots, sync behavior
 - [Rewind](Rewind) -- defaults, per-platform behavior, restrictions
 - [Hotkeys](Hotkeys) -- default bindings, configuration, Player 1 limit
-- [Video](Video) -- shaders, filters, aspect ratio, rotation, audio toggles
+- [Video](Video) -- shaders, filters, aspect ratio, rotation, frames, Immersion mode, audio toggles
 - [Custom Shader Chain](Custom-Shader-Chain) -- the chain editor and shader catalog
 - [Cheats](Cheats) -- CheatDB, variants, memory scanner
 - [Speedrun Mode](Speedrun) -- split tracking, timer panel, hotkeys
@@ -179,22 +179,24 @@ Without a Sunlight hotkey bound, each core uses its own solar controls instead.
 
 Without any setup, each controller takes the lowest free player port the first time you press a button on it in a game. A handheld's built-in controls leave Player 1 open while an external controller is connected that has no port yet, so the external controller ends up as Player 1.
 
-When a handheld's built-in controls are the only controller connected, they play as Player 1 for the session even if a different controller is saved in that seat. Your saved seats are not changed.
+When a game starts with only one controller connected, that controller plays as Player 1 and becomes the only saved seat. When a saved controller isn't connected at launch, the connected ones move up in their saved order for that session; the saved order itself stays as it is.
 
 To fix who plays as whom, open **Controller Order** from **Settings > Built-in Emulator > Controls**, or from the **Controls** tab of the in-game settings overlay. It opens full screen with four seats, all open:
 
 - On each controller in player order, press **A** or hold **LB + RB** together. Each one claims the next open seat, and the seat shows that controller's picture and battery. A handheld's own controls show the handheld itself, with two screens on a dual-screen device.
 - Press **A** on a controller that already has a seat when the order is right. That closes Controller Order.
-- Tap a filled seat to give it up.
-- **Y** clears every seat. **B** closes Controller Order.
+- Press **B** on a seated controller, or tap its seat, to give the seat up.
+- **Y** clears every seat. **B** on a controller without a seat closes Controller Order.
+
+A connected controller that nobody seats stays out of the game.
 
 Handhelds from AYN, Retroid and AYANEO count as built-in controls even in their Xbox controller mode.
 
-Your first claim replaces the saved order. Seats are saved per controller as you claim them and apply to every game until you clear them.
+Your first claim replaces the saved order. Seats are saved per controller as you claim them and apply to every game until you clear them. With [Virtual Controllers](Virtual-Controllers) on, the same seats apply in RetroArch and other supported emulators too.
 
 ### Prompt at launch
 
-When a game starts with more than two controllers connected, or with two external controllers and no built-in ones, and at least one of them has no saved seat, Argosy pauses the game and opens Controller Order first. Press **B** when the seats are right. The prompt does not appear in netplay sessions.
+When a game starts with two or more controllers connected, built-in controls included, and they aren't the same controllers as the last time seats were chosen, Argosy pauses the game and opens Controller Order first. It also asks again at the first launch after Argosy restarts or the device sleeps. Press **A** on a seated controller when the seats are right. **B** on a controller without a seat cancels the launch. The prompt does not appear in netplay sessions.
 
 ### Docked play
 

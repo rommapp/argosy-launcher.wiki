@@ -6,6 +6,7 @@
 
 **Using Argosy**
 - [Navigation](Navigation)
+- [Virtual Controllers](Virtual-Controllers)
 - [Playing Games](Playing-Games)
 - [Updates and DLC](Updates-and-DLC)
 - [Collections](Collections)

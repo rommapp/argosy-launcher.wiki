@@ -77,6 +77,12 @@ Trims the black or garbage edges older consoles produced around the visible imag
 
 **Frame** toggles a decorative frame around the emulator viewport; opening the frame config lets you pick the asset. When you browse frames in-game, any asset that isn't installed yet can be downloaded on the spot with X. **Black Frame Insertion** (available on 120Hz+ displays) inserts a black frame between rendered frames to reduce motion blur.
 
+## Immersion mode
+
+**Immersion mode** fills the empty bars beside the game with a blurred, dimmed copy of the game picture, so the screen has no black edges. It is off by default. Like the other rows here it can be set globally or per platform, and the in-game settings overlay has the same switch.
+
+A frame takes the same space, so Immersion mode is off while a **Frame** is set, and its row in Settings is locked. Set **Frame** to **None** to use it.
+
 ## Fast-forward speed
 
 Multiplier for the Fast Forward hotkey: 2x, 4x, or 8x. See [Hotkeys](Hotkeys) for the binding.
