@@ -29,7 +29,7 @@ Sync quality depends on the emulator:
 - **SUPER ZSNES** syncs SNES saves once the game's folder has been picked inside the emulator; see [Playing Games](Playing-Games#in-game-external-emulators).
 - **Azahar** syncs saves for `.bcci`, `.bcxi` and `.bcia` games too.
 - **WatermelonU** syncs Wii U saves the same way Cemu does.
-- **Pizza Boy SC** syncs Genesis saves. Its Master System and Game Gear saves stay on the device.
+- **Pizza Boy SC Basic** syncs Genesis saves. Its Master System and Game Gear saves stay on the device, and so do all saves from Pizza Boy SC Pro.
 - **Peanuts Native** syncs from a **Saves** folder you picked, and for games kept only as a `.nup`.
 - **Other external emulators**: sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Save folder access blocked" for those, and you'll need to configure a save path the emulator can write to.
 - **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. Saving the app as a custom emulator lets its saves sync; see [Custom Emulators](Custom-Emulators).

@@ -54,7 +54,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Joey64 | Nintendo 64 | New in v3.5.0. Saves sync, and carry over to and from RetroArch and the built-in Mupen64Plus-Next |
 | azahar-rf | Nintendo 3DS | New in v3.5.0. An Azahar build; launches and syncs saves the same way as Azahar |
 | WatermelonU | Wii U | New in v3.12.0. A version of Cemu that draws both screens. Saves sync the same way as Cemu |
-| Pizza Boy SC Pro, Pizza Boy SC Basic | Genesis, Master System, Game Gear | New in v3.12.0. Genesis saves sync; Master System and Game Gear saves don't |
+| Pizza Boy SC Pro, Pizza Boy SC Basic | Genesis, Master System, Game Gear | New in v3.12.0. Genesis saves from the Basic app sync. Master System and Game Gear saves don't, and neither do any from the Pro app |
 | Thread3D | Nintendo 3DS | New in v3.10.0. Saves sync the same way as Azahar |
 | ARMSX1 | PlayStation | Saves sync from v3.4.0, from its shared PSX Lab memory cards (see [Save Sync](Save-Sync#shared-memory-cards)) |
 | RetroArch newer cores (experimental) | PS2, PS3, PS Vita, Wii U, Xbox 360 and more | New in v3.4.0. RetroArch offers LRPS2, Play! and ARMSX2 (PS2), RPCS3 (PS3), Vita3K (PS Vita), Cemu (Wii U) and Xenia Edge (Xbox 360), plus Panda3DS and Citra 2018 (3DS), MesenCE, SkyEmu, NooDS, Emir, Geolith, Geargrafx and Gearlynx on their platforms. Your RetroArch build has to include the core. Saves for most of them don't sync yet (see [Save Sync](Save-Sync#which-emulators-sync)) |
