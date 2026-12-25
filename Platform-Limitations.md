@@ -63,9 +63,9 @@ Rewind is disabled on resource-intensive systems:
 
 - N64, PS1, PS2
 - Saturn, Dreamcast
-- PSP, NDS
+- PSP, NDS, 3DS
 
-Performance varies by device.
+See [Rewind](Rewind#default-state) for the full list. Performance varies by device.
 
 ### Dolphin and Flycast
 
@@ -75,7 +75,7 @@ automatic save state.
 
 Save states are off by default for both cores. They can restore audio and game logic
 while leaving the video black. An experimental toggle, **Settings > Built-in Emulator >
-A/V & Performance > Dolphin and Flycast Save States**, turns them back on for casual
+Saves > Dolphin and Flycast Save States**, turns them back on for casual
 games, from the next launch. Expect black screens or crashes when it is on.
 
 PSP, 3DS and CD-i have no save states in the built-in emulator. Other

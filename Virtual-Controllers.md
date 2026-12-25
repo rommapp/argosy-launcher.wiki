@@ -13,7 +13,7 @@ On any other device the **Virtual Controllers** rows don't appear.
 
 ## Turning it on
 
-Open **Settings > Navigation**. The **Virtual Controllers** group sits at the top. Turn on **Virtual Controllers**.
+Open **Settings > Controller**. The **Virtual Controllers** group is the last one on the page. Turn on **Virtual Controllers**.
 
 Before anything changes, Argosy checks your installed emulators and shows what each one needs (see [Emulator support](#emulator-support)). Select **Turn On** to start, or **Cancel** to leave it off.
 
@@ -77,11 +77,11 @@ If a seated controller disconnects during a game, the game pauses and the seat s
 
 ## Hotkeys and button mappings
 
-Built-in emulator [Hotkeys](Hotkeys) keep working through the virtual controllers. With **Limit hotkeys to Player 1** on, only the controller seated as P1 triggers them.
+Built-in emulator [Hotkeys](Hotkeys) keep working through the virtual controllers. With **Limit Hotkeys to Player 1** on, only the controller seated as P1 triggers them.
 
 ## Turning it off
 
-Turn off **Virtual Controllers** in **Settings > Navigation**. Argosy puts every emulator's own controller settings back and your controllers return to normal. Settings you changed in an emulator since Argosy set them are left as you made them.
+Turn off **Virtual Controllers** in **Settings > Controller**. Argosy puts every emulator's own controller settings back and your controllers return to normal. Settings you changed in an emulator since Argosy set them are left as you made them.
 
 If a game is running, the switch reads **Turns off when the game closes**, and Argosy restores the emulators once you exit the game. **Close Game and Turn Off** ends the game and does it straight away.
 

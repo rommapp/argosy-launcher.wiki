@@ -2,7 +2,7 @@
 
 Get set up in minutes. Access your entire game backup library on any Android device with a beautiful, familiar UI. Sync and share progress across all your devices.
 
-> **Documentation Version**: Synced with v3.7.0
+> **Documentation Version**: Synced with v3.12.0
 
 ## Quick Start
 
@@ -22,7 +22,7 @@ Argosy is an Android launcher designed for emulation-focused handheld devices. I
 - Streaming of games not on the device, from a RomM server that offers it. See [RomM Integration](RomM-Integration)
 - RetroAchievements integration with offline support
 - Optional [Jellyfin](Media) connection, putting your films and shows beside your games
-- A [Music](Music) page for your Navidrome library and RomM game soundtracks
+- A [Music](Music) page for your Navidrome or Jellyfin music and RomM game soundtracks
 - Extensive customization: themes, [home layouts](Home-Screen-Layouts) including Columns, and [gamepad buttons](Navigation#gamepad-buttons) you set per screen
 
 ## Requirements

@@ -50,9 +50,9 @@ A large platform you rarely change can be left out of full syncs with **Skip in 
 
 ## Music
 
-On RomM 5.0+ servers, Argosy can browse the music your server hosts for each game. Open **Settings > Audio > Music > Browse Server Music** to browse tracks by game, stream previews, and download tracks into the background music playlist. The same browser backs the **RomM Music** option when assigning UI sounds, filtered there to short clips. On older servers these entries are hidden.
+On RomM 5.0+ servers, Argosy can browse the music your server hosts for each game. Open **Settings > Audio > Browse Server Music** to browse tracks by game, stream previews, and download tracks into the background music playlist. The same browser backs the **RomM Music** option when assigning UI sounds, filtered there to short clips. On older servers these entries are hidden.
 
-Game soundtracks also appear as albums on the [Music](Music) page, beside a Navidrome library if you connect one.
+Game soundtracks also appear as albums on the [Music](Music) page, beside a Navidrome or Jellyfin library if you connect one.
 
 Downloaded tracks land in the device's public Music folder under `Music/RomM/<Platform>/<Game>/`, where other music apps can see them. See [Storage and Paths](Storage-and-Paths).
 
@@ -64,7 +64,7 @@ Games download on-demand when you launch them, or batch-download from Collection
 
 When your RomM server has emulator streaming set up, you can play a game that isn't on this device by streaming it from a server box.
 
-- **Settings > RomM > Games not on this device** picks **Download** or **Stream**. With **Stream**, games stream when the server can run them and download otherwise. The row only appears when streaming is available, and the choice is per RomM account.
+- **Settings > RomM > Games Not on This Device** picks **Download** or **Stream**. With **Stream**, games stream when the server can run them and download otherwise. The row only appears when streaming is available, and the choice is per RomM account.
 - Game menus on Home, in the Library and in game details offer **Stream on [box]**, or **Resume stream** while that game's stream is running.
 - Before the stream starts you pick a save and a state to start from. **Join** joins another player's open session as a second player.
 - The stream controls have **Save state**, **Load state**, **Next disc**, **Save and exit**, and **Leave session** for a session you joined.

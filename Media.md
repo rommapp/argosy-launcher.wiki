@@ -12,7 +12,7 @@ Media is entirely optional. Argosy works exactly as before if you never connect 
 2. Argosy shows a **Quick Connect code**. Open Jellyfin on any device where you are already signed in, go to your user menu, choose **Quick Connect**, and type the code. Argosy signs in when you approve it.
 3. **Sync Library** pulls your libraries in. Run it again whenever you have added a lot to the server.
 
-If your server has Quick Connect turned off, **Sign In With Password** takes a username and password instead.
+If your server has Quick Connect turned off, **Sign In with Password** takes a username and password instead.
 
 If your server requires a client certificate (mTLS), import a `.p12` or `.pfx` file under **Client Certificate** and turn on **Use for Jellyfin**. It is the same certificate RomM uses; see [RomM Integration](RomM-Integration#connection).
 
@@ -20,13 +20,24 @@ If your server requires a client certificate (mTLS), import a `.p12` or `.pfx` f
 
 Your Jellyfin libraries appear in the library grid next to your consoles, and each one can have its own row on the home screen. Search covers games and media together, so one query finds both.
 
+### The Media page
+
+**Media** in the navigation menu opens your films and shows on a page of their own. The **Up Next** tab has what you are part way through and the next episode of each show you are watching. After it comes one tab per library. LT/RT switch tabs, or LB/RB with **Quick Navigation** off.
+
+- **A** plays the focused title and **Y** opens its details.
+- **Select**, or holding **A**, opens **Options**, with **Start Over**, **Mark Watched**, **Favorite** and **Download**.
+- **Search** at the top finds a title.
+- **X** opens **Filter**. Sort by title, release year, rating or recently added, and choose the same sort again to reverse it. **Show** narrows the list, for example to unwatched titles or favorites, and **Genre** takes more than one genre.
+
+### Details
+
 Opening a film or show gives you a detail page with its artwork, description, cast, and titles like it. A show adds a season list; picking a season lists its episodes.
 
 From the detail page:
 
 - **A** plays. It reads **Resume** when you are part way through something, and **Play** otherwise.
-- **Y** favourites a film or show, or marks an episode watched or unwatched.
-- Holding **A** on something you are part way through offers **Start Over** as well as resuming.
+- **Y** makes it a favorite.
+- **Select**, or holding **A**, opens **Options**. **Start Over** is there when you are part way through.
 
 ## Playing
 
@@ -73,7 +84,7 @@ Downloaded titles play with the server switched off or out of reach.
 Media reaches the home screen three ways:
 
 - **Library rows** -- one row per Jellyfin library, drawn in whichever home layout you use.
-- **Next Up** and **Continue Watching** -- the next episode of a show you are working through, and anything you are part way into. Both can be turned off in **Settings > Interface > Home Screen**.
+- **Next Up** and **Continue Watching** -- the next episode of a show you are working through, and anything you are part way into. Both can be turned off in **Settings > Presentation > Home Screen**.
 - **Favourites** -- a favourited film or show sits in your favourites row with your games.
 
 You can also pin a title to the **Custom Grid**, where it can play in the tile itself. See [Home Screen Layouts](Home-Screen-Layouts).

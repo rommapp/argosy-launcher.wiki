@@ -15,30 +15,30 @@ The screen, controller and customization pages follow as usual. There is no sign
 
 ## Metadata providers
 
-**Settings > Metadata providers** holds the services that identify games and supply their details and art. The same page appears in the wizard.
+**Settings > Metadata Providers** holds the services that identify games and supply their details and art. The same page appears in the wizard.
 
 | Provider | What it does |
 |----------|--------------|
 | Hasheous | Identifies games by their file hash. No account needed. On by default |
 | libretro-thumbnails | Box art found by game name, used when IGDB has no cover. No account needed. On by default |
-| IGDB | Adds descriptions, genres, release years and screenshots. Needs a **Client ID** and **Client secret** from your own Twitch developer application (register one at dev.twitch.tv). **Status** checks them |
-| RetroAchievements | A **Web API key** finds games and art by their RetroAchievements hash |
+| IGDB | Adds descriptions, genres, release years and screenshots. Needs a **Client ID** and **Client Secret** from your own Twitch developer application (register one at dev.twitch.tv). **Status** checks them |
+| RetroAchievements | A **Web API Key** finds games and art by their RetroAchievements hash |
 
 Your IGDB credentials stay on this device.
 
 The **Library** group on the same page has:
 
-- **Refresh metadata** looks up games on this device that have no match yet.
-- **Scan for games** looks through your game folder for files that aren't in your library yet. It asks how far to go. **Find new games** only adds new files. **Find new games and update matched games** also looks up every game on this device again and replaces its details; games you matched by hand stay as they are.
+- **Refresh Metadata** looks up games on this device that have no match yet.
+- **Scan for Games** looks through your game folder for files that aren't in your library yet. It asks how far to go. **Find New Games** only adds new files. **Find New Games and Update Matched Games** also looks up every game on this device again and replaces its details; games you matched by hand stay as they are.
 - **Missing ROMs** appears when games have lost their file. See [Missing ROMs](#missing-roms).
 
 A scan also imports BIOS files from your game folder. See [BIOS](BIOS#bios-files-on-this-device).
 
-If a game on this device was matched to the wrong title, open its details and choose **Match a different game** to search IGDB yourself. This needs IGDB credentials.
+If a game on this device was matched to the wrong title, open its **Options** menu and choose **Match a Different Game** to search IGDB yourself. This needs IGDB credentials.
 
 ## Missing ROMs
 
-When a scan finds that a game's file is gone, the game leaves Home and the Library and is listed under **Settings > Metadata providers > Missing ROMs**. If the scan can't read the game folder at all, or finds none of your games' files, it marks nothing missing, since an unmounted SD card looks the same.
+When a scan finds that a game's file is gone, the game leaves Home and the Library and is listed under **Settings > Metadata Providers > Missing ROMs**. If the scan can't read the game folder at all, or finds none of your games' files, it marks nothing missing, since an unmounted SD card looks the same.
 
 A file you moved to another folder inside the game folder is picked up again by the next scan, as long as its file name is unchanged. On the Missing ROMs page:
 
@@ -62,6 +62,6 @@ Without a server, **Library Sync** and **Save Sync** are hidden from the drawer.
 
 ## Using it beside RomM
 
-A device signed in to RomM can also scan for local games. **Scan for games** skips a file whose title matches a game from RomM, so no game appears twice. Each platform shows once in the Library with local and RomM games together, and both share that platform's emulator settings.
+A device signed in to RomM can also scan for local games. **Scan for Games** skips a file whose title matches a game from RomM, so no game appears twice. Each platform shows once in the Library with local and RomM games together, and both share that platform's emulator settings.
 
 When a RomM library sync finds a game you already have locally, it links the two instead of adding a copy. A match needs the same platform and the same file hash, title ID or file name. The game keeps its play time, favorite, status and saves, and picks up RomM's title and metadata. A file that matches more than one local game is left unlinked.

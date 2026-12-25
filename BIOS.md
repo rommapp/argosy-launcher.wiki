@@ -12,17 +12,17 @@ Every platform your server holds firmware for is listed, including platforms you
 
 Go to **Settings > BIOS Files**. You'll see:
 
-- A summary card with totals ("N of M BIOS files downloaded") and top-level **Download Missing** and **Distribute** actions.
+- A summary card with totals ("N of M BIOS files downloaded") and top-level **Download** and **Distribute** actions. The download button counts the files still missing, and reads **Redownload** once you have them all.
 - A per-platform list showing "downloaded / total" counts. Platforms with all files present get a green checkmark; incomplete ones show a memory-chip icon.
 - Expanding a platform reveals the individual firmware files -- name, size, and whether each one is downloaded.
 
-Tap **Download Missing** (global or per-platform) to fetch BIOS from your RomM server. Files are verified against the RomM-reported MD5 hash; a mismatched download is discarded and retried.
+Tap **Download** (global or per-platform) to fetch BIOS from your RomM server. Files are verified against the RomM-reported MD5 hash; a mismatched download is discarded and retried.
 
 Firmware removed from your RomM server drops off this list at the next library sync, and so does firmware RomM reports as missing from its folder. A file you already downloaded stays on your device and in the list while RomM reports it missing, so a short outage on the server doesn't take it away.
 
 ## BIOS files on this device
 
-Argosy can also import BIOS files you already have, with or without a RomM server. Select **Find BIOS files on this device** in **Settings > BIOS Files**. The same search runs after every scan for games (see [RomM-less Mode](RomM-less-Mode)).
+Argosy can also import BIOS files you already have, with or without a RomM server. Select **Find BIOS Files on This Device** in **Settings > BIOS Files**. The same search runs after every scan for games (see [RomM-less Mode](RomM-less-Mode)).
 
 Argosy looks in three places inside your game folder:
 

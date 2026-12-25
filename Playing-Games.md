@@ -18,7 +18,11 @@ Launching a game from Home uses the resolved [variant](Variants) without prompti
 Press A to play the focused game, Y or hold A to open Game Details, and Select for its **Options**. Library is for exploring and managing your full collection. These are the defaults; [Gamepad Buttons](Navigation#gamepad-buttons) changes what each button does, everywhere or per screen.
 
 **From Game Details:**
-Press A on **Play** to launch. Press Select, or hold A, to open **Options** for everything else: manage saves, select variant, file management, netplay, etc. The left-hand menu also has **Options**, and a **Per-Game Settings** entry for emulator, core, and path overrides (see below).
+Press A on **Play** to launch. Press Select, or hold A, to open **Options** for everything else: manage saves, select a version, manage files, and **Per-Game Settings** for emulator, core, and path overrides (see below). **X** makes the game a favorite.
+
+A menu at the side of the page lists its sections, such as Overview, Play Time, Screenshots and Achievements. LT/RT step through them, or LB/RB with **Quick Navigation** off. Only sections the game has something for are listed.
+
+**Play Time** shows how long and on how many days you have played the game. Its **Calendar** tab marks those days; pick one to see its sessions, with their start time, length and device. The **Hours** tab shows when in the week you usually play it. Below are when you first played it, how many sessions you had, and your average and longest session.
 
 Game Details shows a game's 3D box, or its whole cover uncropped when it has none, and all three HowLongToBeat times. Steam games list their Steam achievements here, and Home shows them too.
 
@@ -34,7 +38,7 @@ Launching a game that is still open in the background brings it straight back, w
 
 ## Emulator selection and Per-Game Settings
 
-Argosy picks an emulator based on your platform settings. To override it for a single game, open Game Details and select **Per-Game Settings** from the left-hand menu. The modal covers:
+Argosy picks an emulator based on your platform settings. To override it for a single game, open Game Details, press Select for **Options**, and choose **Per-Game Settings**. The modal covers:
 
 - **Emulator** and **Core**: override the platform assignment for this game.
 - **Save Path**: where this game's save files live (file-based emulators only). For a game on the built-in emulator it shows the folder the launch actually saves into.

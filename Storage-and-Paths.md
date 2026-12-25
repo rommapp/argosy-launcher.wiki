@@ -41,7 +41,7 @@ When Argosy finds Magisk or a running Shizuku on the device, it asks to use it t
 
 ## Per-game save path
 
-A single game can override the platform's save path: open the game's details and pick **Per-Game Settings > Save Path** (file-based emulators only). The per-game path wins over the platform override and the emulator default, and can be reset to inherit again. It is tied to the game's current emulator, so changing the game's emulator resets it.
+A single game can override the platform's save path: open the game's **Options** menu and pick **Per-Game Settings > Save Path** (file-based emulators only). The per-game path wins over the platform override and the emulator default, and can be reset to inherit again. It is tied to the game's current emulator, so changing the game's emulator resets it.
 
 For a game on the built-in emulator, the row shows the folder the launch saves into: the game's own path if you set one, otherwise beside the ROM when that option is on, otherwise the platform or global save folder.
 
@@ -59,7 +59,7 @@ Deleting a game never removes its music by default. To delete downloaded soundtr
 
 ## Media directory
 
-Downloaded films and shows are kept in Argosy's own app storage by default. **Settings > Media > Media Location** points them somewhere else -- an SD card is the usual reason. Media is stored apart from your games and does not follow the ROM path.
+Downloaded films and shows are kept in Argosy's own app storage by default. **Settings > Jellyfin > Media Location** points them somewhere else -- an SD card is the usual reason. Media is stored apart from your games and does not follow the ROM path.
 
 Downloaded media counts toward the Storage hub the same way games do, so you can see what it is using and clear it from there. See [Media](Media).
 
@@ -92,8 +92,8 @@ Running it again also fills in anything missing from apps it added earlier, so a
   Highlight a category and delete just that; updates, DLC, and soundtracks re-download
   from your library. Deleting the Base game removes the whole game, with the option
   to keep or also remove its soundtrack. Each game also shows which drive it is on and
-  whether RomM has it. The platform list sorts by **Platform order** or **Largest first**,
-  and a platform's game list by **Largest first**, **A to Z** or **Least recently played**.
+  whether RomM has it. The platform list sorts by **Platform Order** or **Largest First**,
+  and a platform's game list by **Largest First**, **A to Z** or **Least Recently Played**.
 - **Local-only** lists games on this device that RomM does not have. LT and RT switch
   between **All**, **Internal**, **SD card** and **Unknown** to filter by drive.
 - **Caches & System** lists every cache (cover art, save/state, screenshots, extracted

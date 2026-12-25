@@ -28,6 +28,8 @@ Sync quality depends on the emulator:
 - **ScummVM** games on the built-in emulator and RetroArch sync every save slot of a game together, as one save.
 - **SUPER ZSNES** syncs SNES saves once the game's folder has been picked inside the emulator; see [Playing Games](Playing-Games#in-game-external-emulators).
 - **Azahar** syncs saves for `.bcci`, `.bcxi` and `.bcia` games too.
+- **WatermelonU** syncs Wii U saves the same way Cemu does.
+- **Pizza Boy SC** syncs Genesis saves. Its Master System and Game Gear saves stay on the device.
 - **Peanuts Native** syncs from a **Saves** folder you picked, and for games kept only as a `.nup`.
 - **Other external emulators**: sync works only if the emulator stores saves in a path Argosy can access. Some emulators store saves in private directories (especially on Android 11+); Argosy will show "Save folder access blocked" for those, and you'll need to configure a save path the emulator can write to.
 - **Games launched with Other app...** skip save sync, since Argosy does not know where that app keeps saves. Saving the app as a custom emulator lets its saves sync; see [Custom Emulators](Custom-Emulators).
@@ -81,6 +83,8 @@ Save Sync itself and its settings (below) are shared across every account on the
 
 Either way, Argosy backs up the save on disk before it writes over it, and cancels the write if the backup fails.
 
+Save states work a little differently. If you made a newer state by opening the emulator yourself, Argosy keeps it and uses it, with Secure Saves on or off.
+
 ## Moving a game to another emulator
 
 When you change the emulator or core a game launches with, its save follows it. Before the game starts, Argosy converts your active save into the format the new emulator uses and puts it where that emulator looks for it. A PS2 game moving from NetherSX2 to the built-in core keeps its progress this way, and so does a Wii game moving between the built-in Dolphin core and standalone Dolphin.
@@ -118,21 +122,38 @@ A few things worth knowing:
 
 ## Save slots
 
-A game can carry more than one save. **Save As** in the save manager names a new slot and switches to it, and the slot list lets you move between them.
+This section and the next are for RomM servers older than 5.5. Newer servers use [snapshots](#snapshot-save-sync).
+
+A game can carry more than one save. Open **Manage Cached Saves** from the game's **Options** menu. **New Slot** names a new slot, and the slot list lets you move between them.
 
 A slot you create is kept from the moment you make it, before anything has been written into it, so the name stays in the list and your next save lands in it. Empty slots are local to the device -- there is nothing to sync until something is saved.
 
 ## Archival saves
 
-Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Save As** to promote it into the active slot. At that point it becomes part of normal cross-device sync.
+Saves uploaded from older clients (before slot-based syncing) appear in the save manager under **Archived** rather than as your active autosave. You can preview each one, restore it, and use **Copy to Slot** to put it in a slot. At that point it becomes part of normal cross-device sync.
 
 To free space, delete an older version from a slot's history, or every archived save at once from the **Archived** slot. This removes the copies on this device only. When a copy was never uploaded, the dialog says this device holds the only one.
 
 ## Snapshot save sync
 
-Snapshot save sync is not available until RomM 5.5. Argosy turns it on by itself once your server supports it; there is no setting to change.
+Snapshot save sync needs RomM 5.5 or newer. Argosy turns it on by itself once your server supports it; there is no setting to change.
 
-With it on, each save Argosy syncs becomes a snapshot: the save together with its save states, kept on the server in order. The save manager then shows **channels** in place of save slots. A channel is a named line of saves for one game, and **New channel** starts another, for example a second playthrough. Pick a channel and choose **Activate** to play from it on this device. Opening a snapshot shows which device made it and when, and lets you activate it, fork a new channel from it, or pin it so it is never cleaned up. **Timeline** lays every channel out side by side so you can walk back through older saves.
+With it on, each save Argosy syncs becomes a snapshot: the save together with its save states, kept on the server in order. The save manager then shows **channels** in place of save slots. A channel is a named line of saves for one game, and **New channel** starts another, for example a second playthrough.
+
+Open **Manage Cached Saves** from the game's **Options** menu. Your channels are under **Mine**, with **Backups** and **Community** below them. The panel beside the list shows the highlighted save and its states:
+
+- **Apply save** makes that save the one you play from on this device. The save in use reads **Active save** instead.
+- **A** on a channel opens its older saves.
+- **X**, or holding **A**, opens **Options**. There you can copy a save to another channel, start a new channel from it, or pin it so it is never cleaned up. **Use this channel**, **Rename**, **Share** and **Delete** act on the whole channel.
+- **Y** opens the **Timeline**, which lays every channel out side by side so you can walk back through older saves.
+
+### Saves for each version
+
+When a game has more than one [version](Variants), each version keeps its own saves and states. With several versions on the device, a **Version** row at the top of the save manager picks whose saves you see, and Play starts the version you picked.
+
+- Two versions can use the same save spot in an emulator. Argosy keeps the first version's save before it starts the other. A version with no save of its own starts from the one on the device.
+- A version whose file is not on RomM keeps its saves on this device only.
+- On servers older than RomM 5.5, only the main version's saves sync.
 
 When the save on this device and the server's save have both changed since they last matched, Argosy asks before the game starts:
 
@@ -178,7 +199,7 @@ Go to **Settings > Platforms > [Platform] > Storage & Sync**:
 
 An overridden path shows a "(custom)" suffix. For RetroArch platforms these fields are read-only information pulled from `retroarch.cfg`.
 
-A single game can also override its save path via **Per-Game Settings > Save Path** on the game's detail page (file-based emulators only). The per-game path takes precedence over the platform override, and sync reads and writes that game's saves there. It is tied to the game's current emulator; changing the game's emulator resets it.
+A single game can also override its save path via **Per-Game Settings > Save Path** in the game's **Options** menu (file-based emulators only). The per-game path takes precedence over the platform override, and sync reads and writes that game's saves there. It is tied to the game's current emulator; changing the game's emulator resets it.
 
 ## Sync status
 

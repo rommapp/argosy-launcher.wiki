@@ -78,7 +78,7 @@ SwanStation is new in v3.1.0. It takes the same BIOS files as Beetle PSX HW, and
 To switch cores:
 
 - **For a whole platform** -- **Settings > Platforms > [Platform] > Core**. Affects every game on that platform that doesn't have a per-game override.
-- **For a single game** -- open the game's details, select **Per-Game Settings** from the left-hand menu, and change the Core row. Overrides the platform default for that game only.
+- **For a single game** -- open the game's **Options** menu, select **Per-Game Settings**, and change the Core row. Overrides the platform default for that game only.
 
 If you switch to a core that isn't installed yet, Argosy downloads it on the next launch.
 
@@ -111,26 +111,20 @@ If you already played PS2 games through NetherSX2, ARMSX2 (standalone) or anothe
 
 PC-FX (Mednafen PC-FX), Philips CD-i (SAME CDi) and Atari Jaguar (Virtual Jaguar) were added in v2.8.0. As with every newly added libretro core, treat them as **unstable** until they have been through real-device testing, and report crashes or rendering issues at [GitHub Issues](https://github.com/rommapp/argosy-launcher/issues).
 
-## In-Game Status Bar
+## DS screen layout
 
-A small status bar can sit over the game while you play. It is off by default and configured at the root of **Settings > Built-in Emulator**:
+**Settings > Platforms > DS** has a **Screen Layout** group that sets how a DS game arranges its two screens. **Upright** and **Sideways** each keep their own layout, one for each way you hold the device. Bind **Next Screen Layout** in [Hotkeys](Hotkeys) to switch layouts while you play.
 
-- **In-Game Status Bar** -- the master toggle. The rows below only appear while it is on.
-- **Status Bar Corner** -- Top Left, Top Right, Bottom Left, or Bottom Right.
-- **Show Battery**
-- **Show Clock**
-- **Show Session Time** -- time since this session started.
-- **Show FPS** -- presented frames per second, hidden while fast-forwarding.
-- **Show Last Save State** -- how long ago a save state was written.
+## Game overlay
 
-New in v2.6.0 and untested on hardware, so report it if the bar overlaps game content or does not appear at all.
+**Game overlay** and **Customize overlay** in **Settings > Built-in Emulator** put a small readout over the game, such as the battery, clock or FPS. They are the same settings as in **Settings > Interface**. See [Game overlay](Customization#game-overlay).
 
 ## Per-Game Settings
 
 Core options and controller mappings can be overridden for a single game, leaving your global defaults untouched. The two are independent: a game can use custom controls with global core settings, or custom core settings with global controls -- neither implies the other.
 
 - **Core options** -- in the in-game settings overlay, open the **Core Options** tab and turn on **Game-specific settings**. Changing an option then forks it to this game only; options you leave alone keep inheriting your global defaults.
-- **Controller mapping** -- open the **Controls** tab and turn on **Game-specific controls**, then use **Input Mapping** to remap buttons for this game only. The same toggle also scopes the per-port controller type below.
+- **Controller mapping** -- open the **Controls** tab and turn on **Game-Specific Controls**, then use **Input Mapping** to remap buttons for this game only. The same toggle also scopes the per-port controller type below.
 
 Per-game overrides are stored against the game and persist across relaunches. Turn the toggle off to fall back to your global settings.
 
@@ -138,11 +132,11 @@ Per-game overrides are stored against the game and persist across relaunches. Tu
 
 Some cores let a single port accept more than one kind of controller -- a PlayStation core offering standard pad, analog, or Multitap, or an N64 core offering controller vs. mouse. Where a port has more than one option, the in-game settings overlay's **Controls** tab shows a **Player N Controller** row for it. The choices and their labels come straight from that core's own advertised device list, so they vary by core, and the row does not appear at all for a port where the running core only advertises one device.
 
-Changing a port's controller type is stored the same way as the rest of your emulator settings: globally by default, or per-game when **Game-specific controls** is on (see [Per-Game Settings](#per-game-settings) above). Each core keeps its own choice, so switching a system to a different core never carries over a controller type that core does not have. Reassigning a running core's input device can hang some cores, so a change made in-game is saved but shows **Applies next time you launch** -- it takes effect on the next launch rather than immediately.
+Changing a port's controller type is stored the same way as the rest of your emulator settings: globally by default, or per-game when **Game-Specific Controls** is on (see [Per-Game Settings](#per-game-settings) above). Each core keeps its own choice, so switching a system to a different core never carries over a controller type that core does not have. Reassigning a running core's input device can hang some cores, so a change made in-game is saved but shows **Applies next time you launch** -- it takes effect on the next launch rather than immediately.
 
 You can also set the controller type before playing, in **Settings > Built-in Emulator > Controls** with a platform picked in the header instead of the global settings. A **Player N Controller** row appears for each port where the platform's selected core offers more than one device, listing that core's own devices: for example light guns and the Arkanoid paddle on NES, the Super Scope on SNES, 6-button pads and multitaps on Genesis, DualShock and neGcon on PlayStation, or the Wii Remote with a Nunchuk, Classic Controller or MotionPlus on Wii. Cores that only take a standard pad show no row. A choice made here also applies the next time a game starts.
 
-Holding a trigger button counts as pulling that trigger all the way, so the Wii Classic Controller's L and R work in Dolphin.
+Triggers that sense how far you press them send that to the core, so a half-pressed trigger counts as half in games that read it. A trigger you bound to a hotkey is not sent to the game. On controllers whose triggers are plain buttons, holding one counts as pulling it all the way, so the Wii Classic Controller's L and R work in Dolphin.
 
 ## Select as Back
 
@@ -160,11 +154,11 @@ Games that read tilt or rotation use your device's own motion sensors in these b
 | Azahar | 3DS games that use the gyroscope |
 | Dolphin | Wii games, through the Wii Remote's motion |
 
-**Motion controls** in **Settings > Built-in Emulator > Controls** turns this on or off, globally or per platform. The in-game settings overlay's **Controls** tab has the same switch. It is on by default and shows for Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS and Wii. With it off, a core that has stick controls for tilt (Dolphin, VBA-M) uses those instead. Motion is never sent during netplay.
+**Motion Controls** in **Settings > Built-in Emulator > Controls** turns this on or off, globally or per platform. The in-game settings overlay's **Controls** tab has the same switch. It is on by default and shows for Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS and Wii. With it off, a core that has stick controls for tilt (Dolphin, VBA-M) uses those instead. Motion is never sent during netplay.
 
 ### Gyro aim
 
-On Wii, turning the device moves the Wii Remote's aim. **Gyro aim sensitivity**, **Invert gyro aim horizontally** and **Invert gyro aim vertically** sit under **Motion controls**. Bind **Recenter Gyro Aim** in [Hotkeys](Hotkeys) to make the way the device points now the center of the aim.
+On Wii, turning the device moves the Wii Remote's aim. **Gyro Aim Sensitivity**, **Invert Gyro Aim Horizontally** and **Invert Gyro Aim Vertically** sit under **Motion Controls**. Bind **Recenter Gyro Aim** in [Hotkeys](Hotkeys) to make the way the device points now the center of the aim.
 
 ### Sunlight
 

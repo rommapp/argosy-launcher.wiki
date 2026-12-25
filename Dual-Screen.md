@@ -6,9 +6,9 @@ Argosy works with any number of screens: the second display on a dual-screen han
 
 Every attached screen holds one role:
 
-- **Primary**: menus open here and the controller drives it.
+- **Control**: menus open here and the controller drives it.
 - **Presentation**: shows what you are looking at, with no controls of its own: the focused game's art and details, play time and storage breakdowns, and friends' activity.
-- **App Screen**: apps you launch open here.
+- **App Screen**: games and apps sent to this screen open here, with no launcher.
 - **Off**: Argosy puts nothing on this screen.
 
 Built-in screens are assigned by panel size and external screens by plug order. External monitors show Argosy content, not a mirror of the handheld.
@@ -18,7 +18,8 @@ Built-in screens are assigned by panel size and external screens by plug order. 
 Everything lives in **Settings > Displays**:
 
 - **Enable Dual-screen Mode**: turns on the second screen. With it off, Argosy runs on one screen only.
-- **Control Screen**: which screen menus open on: Auto, the companion screen, or the main screen. The other one becomes the presentation screen.
+- **Control Screen**: which screen menus open on: **Auto** or one of the screens by number. The other one becomes the presentation screen.
+- **Navigation Menu**: the screen the side menu opens on. The controller keeps driving the control screen.
 - **App Dock** sets which screen holds the bar of pinned apps under Home: **Control screen** or **Presentation screen**. On the presentation screen the dock responds to touch only.
 - **Match Game Screen Sizes** (AYN Thor): a DS game in the built-in emulator shows both screens at the same size, meeting at the hinge.
 - **Screen Layout**: a map of every attached screen, drawn where it sits on the device. Pick a screen to give it a role.
@@ -27,22 +28,22 @@ Each combination of attached screens remembers its own layout, so plugging a mon
 
 ## Swapping screens and moving the controller
 
-- **Swap Screens** on the app bar, or holding **Select** on most screens, trades the control and presentation roles. A short press of Select keeps the screen's own action, such as opening a game's **Options**. **Settings > Navigation > Screen Swap** switches this around so a press swaps. While a game is running, Select keeps each screen's own action.
+- **Swap Screens** on the app bar, or holding **Select** on most screens, trades the control and presentation roles. A short press of Select keeps the screen's own action, such as opening a game's **Options**. **Settings > Shortcuts > Screen Swap** switches this around so a press swaps. While a game is running, Select keeps each screen's own action.
 - On the AYN Thor, swapping screens while a built-in game runs carries the game to the other screen without restarting it. A DS or 3DS game swapped to the Thor's lower screen shows both of its screens there.
 - The **monitor button** on the app bar sends controller input to any screen. Screen numbers appear on the screens themselves so you can tell them apart.
 
 ## The presentation screen
 
-**Settings > Interface > Presentation** controls how the other screen shows the focused game:
+**Settings > Displays > Presentation Screen** controls how the other screen shows the focused game:
 
-- **Layout**: Cinematic, Journal, or Logo Only (the game's clear logo).
-- **Shade**: Gradient, Solid, Blur, or None, with a strength setting.
+- **Layout**: Cinematic or Logo Only (the game's clear logo).
+- **Shade**: Gradient, Solid, Blur, or None, with **Shade Strength**. Gradient also has **Background Blur**.
 - **Cover Art**: Cover, 3D Box, or Title Only. Shown for the Cinematic layout. **3D Box** draws a box from the cover and spine scans, then falls back to RomM's 3D box image and then the cover; see [RomM Integration](RomM-Integration#artwork-and-media).
 - **Stats**: which details appear: developer, release year, players, genre, ratings, difficulty, play time, time to beat, achievements, and friends playing.
 
-When you move to another game, the background fades to the new one, and the cover and details fade in once you stop. Paging quickly through games only changes the background. On the Logo Only layout, a game's logo bobs gently while it is on screen; a game with no logo image shows its title, which stays still. With **Reduced motion** on (Settings > Interface), every change is instant.
+When you move to another game, the background fades to the new one, and the cover and details fade in once you stop. Paging quickly through games only changes the background. On the Logo Only layout, a game's logo bobs gently while it is on screen; a game with no logo image shows its title, which stays still. With **Reduced Motion** on (Settings > Interface), every change is instant.
 
-With **Show Video Wallpaper** on, the presentation screen plays the focused game's gameplay video from RomM, or its YouTube trailer when RomM has none. It doesn't play for a game that is running or with Reduced motion on.
+With **Show Video Wallpaper** on, the presentation screen plays the focused game's gameplay video from RomM, or its YouTube trailer when RomM has none. It doesn't play for a game that is running or with Reduced Motion on.
 
 The presentation screen follows Home, Library and Collections, showing the focused game or collection. On the **Save Sync** screen it shows the highlighted game's play history instead: a calendar with the days you saved, when in the week you usually play, and how much you've played it on each device.
 
@@ -52,7 +53,7 @@ While you edit one platform's settings, the presentation screen shows that platf
 
 **Settings > Displays > Display Targets** sets the defaults:
 
-- **Games**: the screen games open on unless a platform or game says otherwise: Presentation, Primary, or App Screen when one is set in Screen Layout.
+- **Games**: the screen games open on unless a platform or game says otherwise: Presentation, Control, or App Screen when one is set in Screen Layout.
 - **Apps**: the screen apps open on. It starts on the App Screen when there is one, otherwise Presentation.
 - **By Platform and App**: every platform and app, grouped under the screen it opens on now. Press A on one to pick its screen or **Use default**, and Y to reset it. LB and RB jump between screens.
 

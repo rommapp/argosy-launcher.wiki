@@ -9,7 +9,7 @@ QuayPass lets you "pass" other Argosy players you're physically near. When two h
 When you pass someone, they see a check-in card with:
 
 - your **username**
-- your **avatar**: a doodle you draw, or your initials if you haven't set one
+- your **avatar**: a doodle you draw in **Settings > Social > Edit Avatar Doodle**, or your initials if you haven't set one. Friends see the same doodle in their friends list, on your reviews and in [Netplay](Netplay)
 - a short **greeting** message you can set
 - the **game you last played**
 
@@ -33,7 +33,7 @@ From a check-in card you can send that traveler a friend request. Incoming and o
 
 ## Turning it on and off
 
-QuayPass is opt-in. Enable it under **Settings → Social → QuayPass**; when it's off, Argosy does no Bluetooth passing at all.
+QuayPass is opt-in. Enable it under **Settings > Social > QuayPass**; when it's off, Argosy does no Bluetooth passing at all.
 
 ## What to report
 

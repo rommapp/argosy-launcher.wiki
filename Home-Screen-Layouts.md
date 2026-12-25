@@ -4,7 +4,7 @@ Argosy has four home layouts -- **Carousel**, **Games**, **Custom Grid** and **C
 
 ## Choosing a layout
 
-**Settings > Interface > Home Screen > Layout** opens with a live preview of the current layout, and below it a row of four choices: **Carousel**, **Games**, **Custom Grid**, **Columns**. Move to the row and press Left/Right (or tap one) to switch; the preview updates as you go.
+**Settings > Presentation > Home Screen** opens with a live preview of the current layout, and below it a row of four choices: **Carousel**, **Games**, **Custom Grid**, **Columns**. Move to the row and press Left/Right (or tap one) to switch; the preview updates as you go.
 
 On Home itself, **Home Settings** at the bottom of a game's **Options** menu opens the current layout's choices without leaving Home. A button set to **View Settings** in [Gamepad Buttons](Navigation#gamepad-buttons) opens them too, and their **Buttons** row sets what the gamepad buttons do on Home.
 
@@ -19,7 +19,7 @@ The rows underneath the selector change with the layout, so you only ever see th
 
 **Box Art** sits right under the layout selector and applies to all of Home: **2D Cover** draws flat covers, **3D Box** shows RomM's own 3D box image for every game that has one, and the flat cover for the rest. With **2D Cover**, a game with no cover shows its 3D box image instead. The title appears only when no image loads. The row only appears once at least one game in your library has 3D box art, or while it is already set to 3D Box. See [RomM Integration](RomM-Integration#artwork-and-media) for where the art comes from.
 
-How covers are drawn, their shape, border and effects, is set in **Settings > Interface > Box Art**. See [Customization](Customization#box-art-styling).
+How covers are drawn, their shape, border and effects, is set in **Settings > Presentation > Box Art**. See [Customization](Customization#box-art-styling).
 
 ## Carousel
 
@@ -54,12 +54,12 @@ A grid you arrange yourself, in pages of cells. A cell can hold a game, a collec
 
 ### Edit mode (experimental)
 
-Open edit mode any of three ways:
+Open edit mode any of these ways:
 
 - Hold **A** on an empty cell or a tile that isn't a game. On a game tile, holding A does what [Gamepad Buttons](Navigation#gamepad-buttons) sets for it.
 - **Edit Home** in a game tile's **Options** menu.
 - **Edit Home** in the side menu.
-- **Settings > Interface > Home Screen > Edit Home**.
+- **Settings > Presentation > Home Screen > Edit Home**.
 
 Edit mode has three levels. **LT** and **RT** switch between them:
 
@@ -212,34 +212,40 @@ On a multi-screen setup, the edit mode's controls appear on the other screen. Se
 
 ## Columns
 
-A row of columns side by side, each one a theme of games. Each column heads its games with the theme name and a short reason, such as "A year ago this week". The focused column's border follows the **Border Style** and **Border Thickness** in **Settings > Interface > Box Art**. A game that's running is marked in its column.
+A row of columns side by side, each one a theme of games. Each column heads its games with the theme name and a short reason, such as "A year ago this week". The focused column's border follows the **Border Style** and **Border Thickness** in **Settings > Presentation > Box Art**. A game that's running is marked in its column.
 
 | Option | Values | What it does |
 |--------|--------|--------------|
 | **Info Band** | On / Off | Title, facts and recent play of the focused game below the columns |
 | **Games per Column** | 5 / 10 / 20 / 30 / 40 / All | How many games each column holds. 20 by default |
-| **Continue Column** | On / Off | Games you played most recently |
-| **Picks Column** | On / Off | Games picked from your library |
-| **Play It Again Column** | On / Off | Games you played this same week a year ago |
-| **Almost There Column** | On / Off | Games a few hours from their ending |
-| **Friends Playing Column** | On / Off | Games your friends are playing or played lately |
-| **Just Added Column** | On / Off | Games added to the library this week |
-| **Gathering Dust Column** | On / Off | Games you played, then left alone for months |
-| **Favorites Column** | On / Off | Your favorites |
-| **Pinned Collection Columns** | On / Off | A column for each pinned collection |
-| **Most Played Genre Column** | On / Off | Games in the genre you play most |
+| **Columns** | A checklist | Which columns show. The row counts how many you picked |
 | **Platform Columns** | On / Off | A column for each platform after the picked columns |
+
+The **Columns** checklist holds:
+
+| Column | What it shows |
+|--------|---------------|
+| **Continue Column** | Games you played most recently |
+| **Picks Column** | Games picked from your library |
+| **Play It Again Column** | Games you played this same week a year ago |
+| **Almost There Column** | Games a few hours from their ending |
+| **Friends Playing Column** | Games your friends are playing or played lately |
+| **Just Added Column** | Games added to the library this week |
+| **Gathering Dust Column** | Games you played, then left alone for months |
+| **Favorites Column** | Your favorites |
+| **Pinned Collection Columns** | A column for each pinned collection |
+| **Most Played Genre Column** | Games in the genre you play most |
 
 ## Content rows
 
-**Settings > Interface > Home Screen > Content** decides what else home shows:
+The **Content** group in **Settings > Presentation > Home Screen** decides what else home shows:
 
 | Option | Layouts | What it does |
 |--------|---------|--------------|
 | **Installed Games Only** | All but Custom Grid | Only show downloaded games on home |
 | **New Games in Recent** | Carousel, Games | How many unplayed games added in the last day join the recent section: None, Up to 3, 5 or 10, or All |
 | **NEW Badge** | Carousel | Where the NEW badge sits on home cards (Right / Left), or Hidden |
-| **Picks** | Carousel, Games | A row of games picked from your library. Columns has its own **Picks Column** switch |
+| **Picks** | Carousel, Games | A row of games picked from your library. Columns has its own **Picks Column** |
 | **Media Libraries** | Carousel, Games | A row for each library on your media server |
 | **Continue Watching** | Carousel, Games, Columns | Movies and episodes you are part way through |
 | **Next Up** | Carousel, Games, Columns | The next episode of each show you are watching |
@@ -250,8 +256,8 @@ The media rows only show anything once a media server is connected. See [Media](
 
 Not every row on the Home Screen settings page applies to every layout:
 
-- **Background** (game artwork, custom image, blur, saturation, opacity) only appears under **Carousel** and **Games**. Custom Grid and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from edit mode.
-- **Video Wallpaper** (playback delay, mute) appears under **Carousel** and **Columns**, and under any layout on a multi-screen setup with the second screen in use.
+- **Background** (game art, backdrop or custom image, plus blur, saturation and opacity) only appears under **Carousel** and **Games**. Custom Grid and Columns fill the screen, so there is nothing behind them for those rows to tune. A Custom Grid page sets its backdrop per page instead, from edit mode.
+- **Video Wallpaper** (playback delay, mute, style) appears under **Carousel** and **Columns**, and under any layout on a multi-screen setup with the second screen in use.
 - **Installed Games Only** is hidden under **Custom Grid**, because you place every tile yourself and the picker already lists installed games only.
 
 See [Customization](Customization) for the background rows themselves.

@@ -18,11 +18,13 @@ Open the in-game menu with the menu hotkey. **Save State** and **Load State** le
 
 If RomM save sync is enabled, quick-slot and numbered-slot states sync to the server alongside battery saves, so you can resume on another device. Sync happens on exit; if you're offline, states queue locally and upload when the connection returns. The newest quick save is also carried as the auto state, so your most recent moment travels with your saves rather than only the numbered slots.
 
+States you made in RomM's web player load here too, when both sides use the same core. A state from another core shows "This state was saved by a different core and can't load here".
+
 ## Restores and auto-resume
 
 Restoring a save from the save manager always wins: the next launch loads exactly what you restored, and any lingering auto-resume state that would override it is cleared. Auto-resume only applies when you haven't made an explicit choice.
 
-A newer save from another device wins too. When a launch downloads a save that is newer than this device's auto-resume state, Argosy clears the older state, so the game boots on the downloaded save instead of resuming from before it. Turn off **Prefer Newer Server Save** (Built-in Emulator > Saving, or per platform) to keep resuming the local state.
+A newer save from another device wins too. When a launch downloads a save that is newer than this device's auto-resume state, Argosy clears the older state, so the game boots on the downloaded save instead of resuming from before it. Turn off **Prefer Newer Server Save** (**Settings > Built-in Emulator > Saves**, or a platform's **Built-in Saves**) to keep resuming the local state.
 
 ## Deleting states
 
@@ -38,4 +40,4 @@ Hardcore mode requires a clean run, so **Quick Save**, **Quick Load**, and **Man
 
 ## Netplay interaction
 
-During a netplay session, save states are disabled entirely for guests; hosts can save but not load. See [Netplay](Netplay) for the full list of in-session restrictions.
+During a netplay session, save states are disabled entirely for guests; hosts can save with the Quick Save hotkey but not load. See [Netplay](Netplay) for the full list of in-session restrictions.

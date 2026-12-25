@@ -11,10 +11,8 @@ Rewind is on by default. On heavier systems the continuous cost of serializing s
 - GameCube, N64, N64DD
 - PS1, PS2
 - Saturn, Dreamcast
-- PSP, NDS, DSi
+- PSP, NDS, DSi, 3DS
 - 3DO, Jaguar, Jaguar CD
-
-To try rewind on one of these anyway, set a per-platform override in **Settings > Platforms > [Platform] > Built-in A/V & Performance**.
 
 ## Configuration
 

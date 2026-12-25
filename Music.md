@@ -1,6 +1,6 @@
 # Music
 
-The **Music** page plays your music library from a Navidrome server and the game soundtracks on your RomM server, side by side. It appears in the nav bar and the sidebar once at least one of them is connected.
+The **Music** page plays your music from a Navidrome or Jellyfin server and the game soundtracks on your RomM server, side by side. It appears in the nav bar and the sidebar once at least one of them is connected.
 
 For the launcher's own background music and the quick panel's music page, see [Customization](Customization#music-player).
 
@@ -13,6 +13,8 @@ Navidrome is set up in **Settings > Navidrome**:
 3. **Connection** shows whether Argosy reached the server. Select it to check again.
 
 **Sign Out** makes this device forget the login. Your music and playlists stay on the server.
+
+Jellyfin music needs nothing extra once you are signed in under **Settings > Jellyfin** and your server has a music library with something in it. See [Media](Media#connecting-a-server).
 
 RomM soundtracks need nothing extra. With a RomM server connected, each game's soundtrack shows up as an album.
 
@@ -28,7 +30,7 @@ Open a column to see its albums and tracks. In a playlist, **Play all** starts f
 
 ## Playlists
 
-Playlists from Navidrome and RomM appear together. A playlist with the same name on both servers shows as one list.
+Playlists from Navidrome, Jellyfin and RomM appear together. A playlist with the same name on more than one server shows as one list.
 
 - **Add to playlist** adds tracks to a playlist, or **New playlist...** creates one.
 - **Rename playlist**, **Reorder**, **Reset order** and **Delete playlist** are in a playlist's options. Deleting removes it from every server it is on. Its tracks stay in your library.
@@ -61,7 +63,7 @@ While music is queued, the [Resume](Navigation#resume) page shows a player card 
 
 Music from the Music page keeps playing when you start a game in the built-in emulator. In another emulator it keeps playing only when **Quick Panel in Other Emulators** and its accessibility service are on, so you can pause or skip it from the quick panel. See [Navigation](Navigation#getting-around). The launcher's own background music still stops for games.
 
-**Music volume during games** in **Settings > Audio > Music** sets how loud it plays under the game. The row shows while **Background Music** is on.
+**Music Volume During Games** in **Settings > Audio** sets how loud it plays under the game. The row shows while **Background Music** is on.
 
 ## Your listening
 

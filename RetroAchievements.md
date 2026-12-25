@@ -47,9 +47,9 @@ Press A on an achievement (or tap it) in Game Details, the in-game **Achievement
 
 Before you launch a RetroAchievements game you last played more than a week ago, Argosy shows what you unlocked that session and where you left off. Press A to start the game or B to cancel.
 
-On the first Home screen of each month, a recap of the month before shows your play time, top games, unlocks and awards. Double-press Select on Home to open it again, or use **Last Month's Recap** in **Settings > Play Time**. Both recaps can be turned off in settings. Games you mark **Private** are left out of the monthly recap and of Play Time stats.
+On the first Home screen of each month, a recap of the month before shows your play time, top games, unlocks and awards. Double-press Select on Home to open it again, or use **Last Month's Recap** in **Settings > Play Time**. **Pre-launch Recaps** and **Monthly Recap** in **Settings > Interface** turn them off. Games you mark **Private** are left out of the monthly recap and of Play Time stats.
 
-To remove a game's play records, highlight it in **Settings > Play Time > Play by game** and press **Y** (or tap the highlighted row). Its play history is removed from this device and the sessions are never synced back. RomM keeps its own copy of sessions it already received.
+To remove a game's play records, highlight it in **Settings > Play Time > Top Games** and press **Y** (or tap the highlighted row). Its play history is removed from this device and the sessions are never synced back. RomM keeps its own copy of sessions it already received.
 
 A game's play time everywhere in Argosy counts your sessions from every device signed in to the same RomM account, once they sync down.
 

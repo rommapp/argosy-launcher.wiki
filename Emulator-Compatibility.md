@@ -18,6 +18,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 |----------|---------------|-----------------|-------|
 | Neo Geo CD | NeoCD (FBNeo without the BIOS) | RetroArch (NeoCD, FBNeo or Geolith) | NeoCD is new in v3.6.0 and needs the Neo Geo CD BIOS (see [BIOS](BIOS#neo-geo-cd)) |
 | NAOMI 2 | Flycast | Flycast, or RetroArch (Flycast) | New in v3.6.0. Runs like NAOMI and Atomiswave, with the BIOS in the `dc` folder (see [BIOS](BIOS#naomi-naomi-2-and-atomiswave)) |
+| Arduboy | None | RetroArch (Ardens or Arduous) | RetroArch-only, no built-in core |
 | Cannonball | None | RetroArch (Cannonball) | New in v3.6.0. RetroArch-only, no built-in core |
 | Nintendo 3DS | Azahar | Azahar, Citra, Citra MMJ | New in v2.8.0. 64-bit devices only. Games must be decrypted. Alongside `.3ds`, `.cci`, `.cia`, `.cxi` and `.app`, the compressed dumps `.z3ds`, `.zcci` and `.zcxi` are recognised. No BIOS or firmware needed |
 | Windows 3.x, Windows 9x | DOSBox Pure | RetroArch (DOSBox Pure or DOSBox Core) | New in v3.5.0 as platforms of their own. `.dosz` and `.jsdos` files stay whole on download, the way DOSBox Pure reads them |
@@ -37,7 +38,7 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Commodore PET | None | RetroArch (VICE xpet) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 | PC-8800 | None | RetroArch (QUASI88) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
 | Mega Duck | None | RetroArch (SameDuck) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
-| CD-i | None | RetroArch (SAME CDi) | New in v2.5.0. RetroArch-only, no built-in core; the core is untested by us |
+| CD-i | SAME CDi | RetroArch (SAME CDi) | Built-in core since v2.8.0. Needs a BIOS (see [BIOS](BIOS#platforms-that-need-bios-in-the-built-in-emulator)) |
 
 ## Recently Added Emulators
 
@@ -52,6 +53,8 @@ Argosy supports built-in Libretro emulation plus many external emulators. Some h
 | Peanuts Native (experimental) | Nintendo Switch | Plays the builds (`.nup` files) Peanuts Native makes of your Switch games. Argosy finds them in the Switch ROM folder, or in the folder set by **Peanuts Build Folder** in the Switch platform's settings. A game with a build counts as installed while Peanuts Native is its emulator, and deleting the game's download keeps the build. Saves sync. See [Peanuts Native and Banana Native](#peanuts-native-and-banana-native) |
 | Joey64 | Nintendo 64 | New in v3.5.0. Saves sync, and carry over to and from RetroArch and the built-in Mupen64Plus-Next |
 | azahar-rf | Nintendo 3DS | New in v3.5.0. An Azahar build; launches and syncs saves the same way as Azahar |
+| WatermelonU | Wii U | New in v3.12.0. A version of Cemu that draws both screens. Saves sync the same way as Cemu |
+| Pizza Boy SC Pro, Pizza Boy SC Basic | Genesis, Master System, Game Gear | New in v3.12.0. Genesis saves sync; Master System and Game Gear saves don't |
 | Thread3D | Nintendo 3DS | New in v3.10.0. Saves sync the same way as Azahar |
 | ARMSX1 | PlayStation | Saves sync from v3.4.0, from its shared PSX Lab memory cards (see [Save Sync](Save-Sync#shared-memory-cards)) |
 | RetroArch newer cores (experimental) | PS2, PS3, PS Vita, Wii U, Xbox 360 and more | New in v3.4.0. RetroArch offers LRPS2, Play! and ARMSX2 (PS2), RPCS3 (PS3), Vita3K (PS Vita), Cemu (Wii U) and Xenia Edge (Xbox 360), plus Panda3DS and Citra 2018 (3DS), MesenCE, SkyEmu, NooDS, Emir, Geolith, Geargrafx and Gearlynx on their platforms. Your RetroArch build has to include the core. Saves for most of them don't sync yet (see [Save Sync](Save-Sync#which-emulators-sync)) |
@@ -69,7 +72,7 @@ Peanuts Native (Switch) and Banana Native (Switch 2) turn a game dump into a bui
 
 ## Launching a game with any app
 
-A game's emulator picker (**Per-Game Settings > Emulator** on its detail page) ends with **Other app...**. It lists every installed app, and the game launches with the one you pick. The rest of the platform keeps its emulator.
+A game's emulator picker (**Per-Game Settings > Emulator** in its **Options** menu) ends with **Other app...**. It lists every installed app, and the game launches with the one you pick. The rest of the platform keeps its emulator.
 
 Argosy does not know where an app picked this way keeps its saves, so those games don't sync saves. To have Argosy launch it like a known emulator and sync its saves, check **Save as a custom emulator** before picking the app. See [Custom Emulators](Custom-Emulators).
 
@@ -77,7 +80,7 @@ Argosy does not know where an app picked this way keeps its saves, so those game
 
 **Settings > Platforms > [Platform] > Emulator Options** shows an external emulator's own config files and the values in them, along with its data folder and how Argosy reads it. An emulator whose config files Argosy does not read shows **Not supported**.
 
-Changing a value needs root. The **Editing** row shows whether it is available. Before the first change, Argosy asks to close the emulator, since progress not saved in a running game is lost. **Undo change** under a changed setting puts it back.
+Changing a value needs root. The **Editing** row shows whether it is available. Before the first change, Argosy asks to close the emulator, since progress not saved in a running game is lost. **Undo Change** under a changed setting puts it back.
 
 ## Save Sync
 

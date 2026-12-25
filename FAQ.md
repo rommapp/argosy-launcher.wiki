@@ -14,9 +14,9 @@ Press Y, or hold A. To make A open Game Details again, set **A** to **Details** 
 
 **Q: I can't tell where the cursor is on the Game Details screen**
 
-Game Details uses section-based navigation rather than a traditional cursor. The screen is divided into sections (info, screenshots, achievements) and:
-- Up/Down moves between sections
-- Left/Right moves within the current section
+Game Details is split into sections, such as Overview, Screenshots and Achievements, listed in a menu at the side:
+- LT/RT step from section to section, or LB/RB with **Quick Navigation** off
+- The D-pad moves within the current section
 
 The focus indicator isn't always obvious. **Settings > Navigation > Controls** lists what every button does.
 

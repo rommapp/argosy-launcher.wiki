@@ -14,7 +14,7 @@ For most of these cores the renderer is one of the core's own options, so a chan
 
 Where a core has a Vulkan renderer, Argosy starts it on Vulkan if the device supports Vulkan 1.1. On a device without Vulkan 1.1 the core runs on its non-Vulkan renderer, usually OpenGL, whatever the row is set to.
 
-To change it for a single game, open the game's details, select **Per-Game Settings** from the left-hand menu, and change the **Backend** row. **Inherit** follows the platform's choice, which it shows in brackets.
+To change it for a single game, open the game's **Options** menu, select **Per-Game Settings**, and change the **Backend** row. **Inherit** follows the platform's choice, which it shows in brackets.
 
 ### GPU Driver
 
@@ -26,7 +26,7 @@ The driver can be set at three levels, and the most specific one wins:
 
 - **Everywhere** -- in **A/V & Performance** with no platform selected.
 - **Per platform** -- with a platform selected in the header, or from **Settings > Platforms > [Platform] > Built-in A/V & Performance**. A platform override shows the global choice as **Global: ...** underneath, and the reset button returns the platform to it.
-- **Per game** -- **Per-Game Settings > GPU Driver** on the game's details. **Inherit** follows the platform.
+- **Per game** -- **Per-Game Settings > GPU Driver** in the game's **Options** menu. **Inherit** follows the platform.
 
 The row explains itself when a driver choice doesn't apply:
 

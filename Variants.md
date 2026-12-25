@@ -40,7 +40,7 @@ This means the common "just press A, play the thing I played yesterday" flow kee
 The variant picker opens when:
 
 - You launch from **Game Details** or **Library** and the game has more than one file available.
-- You pick **Select Variant** from the game's **Options** menu (Select).
+- You pick **Select Version** from the game's **Options** menu (Select).
 
 It does **not** open from the **Home** screen launch-to-play shortcut. Home always uses the resolved variant (pinned → last played → primary) so you can keep launching fast.
 
@@ -52,6 +52,10 @@ The picker shows every variant Argosy knows about for the game, labeled with reg
 - **Not downloaded**: tap to queue a download; the game launches automatically when finished.
 
 You can also pin a variant as the default from this screen, which makes it the top choice in the resolution order above.
+
+## Saves for each version
+
+Each version keeps its own saves and states, so a translation never picks up the save of the original. The **Version** row in the save manager shows the saves of one version at a time. See [Save Sync](Save-Sync#saves-for-each-version) for what syncs to RomM.
 
 ## Local file scan
 
